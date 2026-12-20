@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "profile_id": "legacy-motorboy-sensor-thresholds-unmapped",
+  "make": null,
+  "model": null,
+  "model_year": null,
+  "ecu_part_number": null,
+  "verification_status": "reference_only",
+  "threshold_source": "Legacy MotorBoy prototype constants only; no source manual, ECU identity, model applicability, units validation, or service data was established.",
+  "applicability_warning": "UNMAPPED REFERENCE ONLY. Not a Honda/PCX/motorcycle profile. Do not apply to any vehicle, diagnose a fault, replace parts, or use for calibration.",
+  "thresholds": {
+    "eot_implausible_low_c": -30,
+    "eot_implausible_high_c": 150,
+    "cold_compare_below_c": 40,
+    "cold_delta_max_c": 5,
+    "warm_min_c": 60,
+    "tp_closed_max_pct": 5,
+    "tp_wide_open_min_pct": 70,
+    "map_engine_off_min_kpa": 90,
+    "map_idle_max_kpa": 50,
+    "o2_min_voltage_swing_v": 0.2
+  }
+}
