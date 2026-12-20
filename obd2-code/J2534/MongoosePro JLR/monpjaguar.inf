@@ -1,0 +1,104 @@
+; MONPJAGUAR.INF
+; Copyright (c) 2011 Drew Technologies, Inc.  All rights reserved.
+;
+;   THIS CODE AND INFORMATION IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY
+;   KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+;   IMPLIED WARRANTIES OF MERCHANTABILITY AND/OR FITNESS FOR A PARTICULAR
+;   PURPOSE.
+;
+; Driver installation for Windows 2000, XP, Server 2003, Vista, Server 2008 (x86 and x64).
+;
+
+[Version]
+Signature="$Windows NT$"
+Class=VehiclePassThru
+ClassGuid={FB1CF0C4-B412-451f-9F04-DF7537A5003C}
+Provider=%DREWTECH%
+CatalogFile=monpjaguar.cat
+DriverVer=09/26/2012,1.1.0.0
+
+
+; ================= Class section =====================
+
+[ClassInstall32]
+AddReg           = PassThruClassReg
+
+[PassThruClassReg]
+HKR,,,0,%PassThruClassName%
+
+; ================= Device section =====================
+
+[Manufacturer]
+%MfgName%=DeviceList,NTAMD64
+
+; For Win2K
+[DeviceList]
+%USB\VID_18E1&PID_0104.DeviceDesc%=DriverInstall,USB\VID_18E1&PID_0104
+
+; For XP and later
+[DeviceList.NTAMD64]
+%USB\VID_18E1&PID_0104.DeviceDesc%=DriverInstall,USB\VID_18E1&PID_0104
+
+[DriverInstall.NT]
+CopyFiles = DriverInstall.Files.NT
+
+[DriverInstall.NT.Services]
+AddService=dtmonpro, 0x00000002, DriverServiceInst
+
+[DriverServiceInst]
+DisplayName		= %MonProFord.SvcDesc%
+ServiceType		= 1 ; SERVICE_KERNEL_DRIVER
+StartType		= 3 ; SERVICE_DEMAND_START
+ErrorControl	= 1	; SERVICE_ERROR_NORMAL
+ServiceBinary	= %12%\dtmonpro.sys
+;AddReg          = DriverInstall.AddReg
+LoadOrderGroup	= Base
+
+[DriverInstall.Files.NT]
+dtmonpro.sys
+
+[SourceDisksNames]
+1=%Disk_Description%,,,
+
+[SourceDisksFiles]
+dtmonpro.sys = 1
+
+[DestinationDirs]
+DefaultDestDir=12
+
+; ================= WDF Coinstaller installation =====================
+
+[DestinationDirs]
+CoInstaller_CopyFiles = 11
+
+[DriverInstall.NT.CoInstallers]
+AddReg=CoInstaller_AddReg
+CopyFiles=CoInstaller_CopyFiles
+
+[CoInstaller_CopyFiles]
+WdfCoInstaller01009.dll
+
+[SourceDisksFiles]
+WdfCoInstaller01009.dll=1
+
+[CoInstaller_AddReg]
+HKR,,CoInstallers32,0x00010000, "WdfCoInstaller01009.dll,WdfCoInstaller"
+
+[DriverInstall.NT.Wdf]
+KmdfService = dtmonpro, dtmonpro_wdfsect
+[dtmonpro_wdfsect]
+KmdfLibraryVersion = 1.9
+
+; ================= Strings =====================
+
+[Strings]
+USB\VID_18E1&PID_0104.DeviceDesc="MongoosePro JLR J2534 Interface"
+
+DREWTECH          = "Drew Technologies, Inc."
+MfgName           = "Drew Technologies, Inc."
+Disk_Description  = "MongoosePro JLR Installation Disk"
+PassThruClassName = "Vehicle PassThru Interfaces"
+MonProFord.SvcDesc = "MongoosePro JLR USB Device Driver (dtmonpro)"
+OurVendorWebsite  = "http://www.drewtech.com"
+MonProDocs         = "http://www.drewtech.com"
+

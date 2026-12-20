@@ -1,0 +1,24 @@
+Sun Dec 20 01:42:34 2026
+Version: 1.13 for Windows
+
+Initializing All Modules...
+---------------------------
+Initializing Allegro... OK
+Installing Timers... OK
+Installing Keyboard... OK
+Installing Mouse... OK
+Loading Preferences... OK
+Trying Windowed Graphics Mode... OK
+Loading Data File... OK
+Initializing Serial Module... OK
+Opening COM1... Error!
+
+Displaying Main Menu...
+-----------------------
+Main Menu Closed
+
+Shutting Down All Modules...
+----------------------------
+Shutting Down Serial Module... OK
+Unloading Data File... OK
+Shutting Down Allegro... OK

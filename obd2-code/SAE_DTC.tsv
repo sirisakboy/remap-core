@@ -1,0 +1,195 @@
+# TunerPro standard OBD2 trouble code descriptions (SAE J2012 generic codes).
+#
+# One code per line: <code><TAB><description>. Lines starting with '#' are comments.
+# This file is replaced when TunerPro is updated. To add manufacturer-specific codes or
+# change a description, put the same format in UserDTC.tsv in the OBD folder of your
+# TunerPro Files folder instead; it takes precedence over this file. Codes found in
+# neither file are described by their range (e.g. "Powertrain (generic): ignition
+# system or misfire").
+#
+P0010	"A" Camshaft Position Actuator Circuit (Bank 1)
+P0011	"A" Camshaft Position - Timing Over-Advanced or System Performance (Bank 1)
+P0012	"A" Camshaft Position - Timing Over-Retarded (Bank 1)
+P0013	"B" Camshaft Position - Actuator Circuit (Bank 1)
+P0014	"B" Camshaft Position - Timing Over-Advanced or System Performance (Bank 1)
+P0016	Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor A)
+P0017	Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor B)
+P0018	Crankshaft Position - Camshaft Position Correlation (Bank 2 Sensor A)
+P0020	"A" Camshaft Position Actuator Circuit (Bank 2)
+P0021	"A" Camshaft Position - Timing Over-Advanced or System Performance (Bank 2)
+P0030	HO2S Heater Control Circuit (Bank 1 Sensor 1)
+P0036	HO2S Heater Control Circuit (Bank 1 Sensor 2)
+P0050	HO2S Heater Control Circuit (Bank 2 Sensor 1)
+P0068	MAP/MAF - Throttle Position Correlation
+P0087	Fuel Rail/System Pressure - Too Low
+P0088	Fuel Rail/System Pressure - Too High
+P0100	Mass or Volume Air Flow Circuit
+P0101	Mass or Volume Air Flow Circuit Range/Performance
+P0102	Mass or Volume Air Flow Circuit Low Input
+P0103	Mass or Volume Air Flow Circuit High Input
+P0105	Manifold Absolute Pressure/Barometric Pressure Circuit
+P0106	Manifold Absolute Pressure/Barometric Pressure Circuit Range/Performance
+P0107	Manifold Absolute Pressure/Barometric Pressure Circuit Low Input
+P0108	Manifold Absolute Pressure/Barometric Pressure Circuit High Input
+P0110	Intake Air Temperature Circuit
+P0111	Intake Air Temperature Circuit Range/Performance
+P0112	Intake Air Temperature Circuit Low Input
+P0113	Intake Air Temperature Circuit High Input
+P0115	Engine Coolant Temperature Circuit
+P0116	Engine Coolant Temperature Circuit Range/Performance
+P0117	Engine Coolant Temperature Circuit Low Input
+P0118	Engine Coolant Temperature Circuit High Input
+P0120	Throttle/Pedal Position Sensor/Switch "A" Circuit
+P0121	Throttle/Pedal Position Sensor/Switch "A" Circuit Range/Performance
+P0122	Throttle/Pedal Position Sensor/Switch "A" Circuit Low Input
+P0123	Throttle/Pedal Position Sensor/Switch "A" Circuit High Input
+P0125	Insufficient Coolant Temperature for Closed Loop Fuel Control
+P0128	Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)
+P0130	O2 Sensor Circuit (Bank 1 Sensor 1)
+P0131	O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)
+P0132	O2 Sensor Circuit High Voltage (Bank 1 Sensor 1)
+P0133	O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)
+P0134	O2 Sensor Circuit No Activity Detected (Bank 1 Sensor 1)
+P0135	O2 Sensor Heater Circuit (Bank 1 Sensor 1)
+P0136	O2 Sensor Circuit (Bank 1 Sensor 2)
+P0137	O2 Sensor Circuit Low Voltage (Bank 1 Sensor 2)
+P0138	O2 Sensor Circuit High Voltage (Bank 1 Sensor 2)
+P0139	O2 Sensor Circuit Slow Response (Bank 1 Sensor 2)
+P0140	O2 Sensor Circuit No Activity Detected (Bank 1 Sensor 2)
+P0141	O2 Sensor Heater Circuit (Bank 1 Sensor 2)
+P0150	O2 Sensor Circuit (Bank 2 Sensor 1)
+P0151	O2 Sensor Circuit Low Voltage (Bank 2 Sensor 1)
+P0152	O2 Sensor Circuit High Voltage (Bank 2 Sensor 1)
+P0153	O2 Sensor Circuit Slow Response (Bank 2 Sensor 1)
+P0154	O2 Sensor Circuit No Activity Detected (Bank 2 Sensor 1)
+P0155	O2 Sensor Heater Circuit (Bank 2 Sensor 1)
+P0156	O2 Sensor Circuit (Bank 2 Sensor 2)
+P0157	O2 Sensor Circuit Low Voltage (Bank 2 Sensor 2)
+P0158	O2 Sensor Circuit High Voltage (Bank 2 Sensor 2)
+P0160	O2 Sensor Circuit No Activity Detected (Bank 2 Sensor 2)
+P0161	O2 Sensor Heater Circuit (Bank 2 Sensor 2)
+P0171	System Too Lean (Bank 1)
+P0172	System Too Rich (Bank 1)
+P0174	System Too Lean (Bank 2)
+P0175	System Too Rich (Bank 2)
+P0190	Fuel Rail Pressure Sensor "A" Circuit
+P0191	Fuel Rail Pressure Sensor "A" Circuit Range/Performance
+P0192	Fuel Rail Pressure Sensor "A" Circuit Low
+P0193	Fuel Rail Pressure Sensor "A" Circuit High
+P0200	Injector Circuit/Open
+P0201	Injector Circuit/Open - Cylinder 1
+P0202	Injector Circuit/Open - Cylinder 2
+P0203	Injector Circuit/Open - Cylinder 3
+P0204	Injector Circuit/Open - Cylinder 4
+P0205	Injector Circuit/Open - Cylinder 5
+P0206	Injector Circuit/Open - Cylinder 6
+P0207	Injector Circuit/Open - Cylinder 7
+P0208	Injector Circuit/Open - Cylinder 8
+P0217	Engine Coolant Over Temperature Condition
+P0219	Engine Overspeed Condition
+P0220	Throttle/Pedal Position Sensor/Switch "B" Circuit
+P0221	Throttle/Pedal Position Sensor/Switch "B" Circuit Range/Performance
+P0222	Throttle/Pedal Position Sensor/Switch "B" Circuit Low
+P0223	Throttle/Pedal Position Sensor/Switch "B" Circuit High
+P0230	Fuel Pump Primary Circuit
+P0234	Turbocharger/Supercharger "A" Overboost Condition
+P0299	Turbocharger/Supercharger "A" Underboost Condition
+P0300	Random/Multiple Cylinder Misfire Detected
+P0301	Cylinder 1 Misfire Detected
+P0302	Cylinder 2 Misfire Detected
+P0303	Cylinder 3 Misfire Detected
+P0304	Cylinder 4 Misfire Detected
+P0305	Cylinder 5 Misfire Detected
+P0306	Cylinder 6 Misfire Detected
+P0307	Cylinder 7 Misfire Detected
+P0308	Cylinder 8 Misfire Detected
+P0309	Cylinder 9 Misfire Detected
+P0310	Cylinder 10 Misfire Detected
+P0311	Cylinder 11 Misfire Detected
+P0312	Cylinder 12 Misfire Detected
+P0325	Knock Sensor 1 Circuit (Bank 1 or Single Sensor)
+P0326	Knock Sensor 1 Circuit Range/Performance (Bank 1 or Single Sensor)
+P0327	Knock Sensor 1 Circuit Low (Bank 1 or Single Sensor)
+P0328	Knock Sensor 1 Circuit High (Bank 1 or Single Sensor)
+P0330	Knock Sensor 2 Circuit (Bank 2)
+P0332	Knock Sensor 2 Circuit Low (Bank 2)
+P0335	Crankshaft Position Sensor "A" Circuit
+P0336	Crankshaft Position Sensor "A" Circuit Range/Performance
+P0337	Crankshaft Position Sensor "A" Circuit Low
+P0338	Crankshaft Position Sensor "A" Circuit High
+P0339	Crankshaft Position Sensor "A" Circuit Intermittent
+P0340	Camshaft Position Sensor "A" Circuit (Bank 1 or Single Sensor)
+P0341	Camshaft Position Sensor "A" Circuit Range/Performance (Bank 1 or Single Sensor)
+P0342	Camshaft Position Sensor "A" Circuit Low (Bank 1 or Single Sensor)
+P0343	Camshaft Position Sensor "A" Circuit High (Bank 1 or Single Sensor)
+P0351	Ignition Coil "A" Primary/Secondary Circuit
+P0352	Ignition Coil "B" Primary/Secondary Circuit
+P0353	Ignition Coil "C" Primary/Secondary Circuit
+P0354	Ignition Coil "D" Primary/Secondary Circuit
+P0355	Ignition Coil "E" Primary/Secondary Circuit
+P0356	Ignition Coil "F" Primary/Secondary Circuit
+P0357	Ignition Coil "G" Primary/Secondary Circuit
+P0358	Ignition Coil "H" Primary/Secondary Circuit
+P0400	Exhaust Gas Recirculation Flow
+P0401	Exhaust Gas Recirculation "A" Flow Insufficient Detected
+P0402	Exhaust Gas Recirculation "A" Flow Excessive Detected
+P0403	Exhaust Gas Recirculation "A" Control Circuit
+P0404	Exhaust Gas Recirculation "A" Control Circuit Range/Performance
+P0410	Secondary Air Injection System
+P0411	Secondary Air Injection System Incorrect Flow Detected
+P0420	Catalyst System Efficiency Below Threshold (Bank 1)
+P0421	Warm Up Catalyst Efficiency Below Threshold (Bank 1)
+P0430	Catalyst System Efficiency Below Threshold (Bank 2)
+P0440	Evaporative Emission System
+P0441	Evaporative Emission System Incorrect Purge Flow
+P0442	Evaporative Emission System Leak Detected (small leak)
+P0443	Evaporative Emission System Purge Control Valve "A" Circuit
+P0446	Evaporative Emission System Vent Control Circuit
+P0449	Evaporative Emission System Vent Valve/Solenoid Circuit
+P0451	Evaporative Emission System Pressure Sensor/Switch "A" Circuit Range/Performance
+P0452	Evaporative Emission System Pressure Sensor/Switch "A" Circuit Low
+P0453	Evaporative Emission System Pressure Sensor/Switch "A" Circuit High
+P0455	Evaporative Emission System Leak Detected (large leak)
+P0456	Evaporative Emission System Leak Detected (very small leak)
+P0457	Evaporative Emission System Leak Detected (fuel cap loose/off)
+P0460	Fuel Level Sensor "A" Circuit
+P0480	Fan 1 Control Circuit
+P0500	Vehicle Speed Sensor "A"
+P0505	Idle Air Control System
+P0506	Idle Air Control System RPM Lower Than Expected
+P0507	Idle Air Control System RPM Higher Than Expected
+P0520	Engine Oil Pressure Sensor/Switch Circuit
+P0560	System Voltage
+P0562	System Voltage Low
+P0563	System Voltage High
+P0600	Serial Communication Link
+P0601	Internal Control Module Memory Check Sum Error
+P0602	Control Module Programming Error
+P0603	Internal Control Module Keep Alive Memory (KAM) Error
+P0604	Internal Control Module Random Access Memory (RAM) Error
+P0605	Internal Control Module Read Only Memory (ROM) Error
+P0606	Control Module Processor
+P0700	Transmission Control System (MIL Request)
+P0705	Transmission Range Sensor "A" Circuit (PRNDL Input)
+P0715	Input/Turbine Speed Sensor "A" Circuit
+P0720	Output Shaft Speed Sensor Circuit
+P0730	Incorrect Gear Ratio
+P0740	Torque Converter Clutch Solenoid Circuit/Open
+P0741	Torque Converter Clutch Solenoid Circuit Performance/Stuck Off
+P0750	Shift Solenoid "A"
+P0755	Shift Solenoid "B"
+P2096	Post Catalyst Fuel Trim System Too Lean (Bank 1)
+P2097	Post Catalyst Fuel Trim System Too Rich (Bank 1)
+P2135	Throttle/Pedal Position Sensor/Switch "A" / "B" Voltage Correlation
+P2138	Throttle/Pedal Position Sensor/Switch "D" / "E" Voltage Correlation
+P2187	System Too Lean at Idle (Bank 1)
+P2188	System Too Rich at Idle (Bank 1)
+P2195	O2 Sensor Signal Biased/Stuck Lean (Bank 1 Sensor 1)
+P2196	O2 Sensor Signal Biased/Stuck Rich (Bank 1 Sensor 1)
+U0001	High Speed CAN Communication Bus
+U0073	Control Module Communication Bus "A" Off
+U0100	Lost Communication With ECM/PCM "A"
+U0101	Lost Communication With TCM
+U0121	Lost Communication With Anti-Lock Brake System (ABS) Control Module
+U0140	Lost Communication With Body Control Module
+U0155	Lost Communication With Instrument Panel Cluster (IPC) Control Module

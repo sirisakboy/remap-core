@@ -1,0 +1,2339 @@
+# ==========================================================================
+# TunerPro Language File — English (en)
+# ==========================================================================
+#
+# To translate TunerPro into another language:
+#   1. Copy this file and rename it (e.g., lang_de.txt for German)
+#   2. Replace the text on the RIGHT side of each = sign with your translation
+#   3. Do NOT change the text on the LEFT side (those are the string keys)
+#   4. Place the translated file in the lang\ folder next to the EXE
+#   5. Set the language in TunerPro Preferences (or edit settings JSON)
+#
+# Rules:
+#   - Lines starting with # are comments (ignored)
+#   - Blank lines are ignored
+#   - Use \n for newlines within a string
+#   - Use \t for tab characters (used in menu items before keyboard shortcuts)
+#   - Keep & characters in menu text — they define the keyboard accelerator
+#     (the letter after & is underlined and can be pressed with Alt)
+#   - Keep keyboard shortcut text after \t exactly as-is (e.g., \tCtrl + O)
+#   - Strings with %s, %d, %u etc. are format placeholders — keep them in
+#     the same order in your translation
+#
+# ==========================================================================
+
+
+# ==========================================================================
+# Main Menu — File
+# ==========================================================================
+Menu.File = &File
+Menu.File.OpenBin = &Open Bin...\tCtrl + O
+Menu.File.ImportBin = Import Bin
+Menu.File.ImportBin.FromSRecord = From S-Record (S19, PTP, etc)...
+Menu.File.SaveBin = &Save Bin\tCtrl + S
+Menu.File.SaveBinAs = Save Bin &As...
+Menu.File.CloseBin = &Close Bin
+Menu.File.PatchBin = Patch Bin
+Menu.File.PatchBin.FromSRecord = From S-Record...
+Menu.File.RecentBins = Recent Bins
+Menu.File.OpenWorkspace = Open &Workspace...
+Menu.File.SaveWorkspace = Save Wor&kspace
+Menu.File.SaveWorkspaceAs = Save Works&pace As...
+Menu.File.CloseWorkspace = C&lose Workspace
+Menu.File.RecentWorkspaces = Recent Workspaces
+Menu.File.ExportDataToFile = Export Data To Text File...
+Menu.File.Exit = E&xit\tAlt + F4
+
+# ==========================================================================
+# Main Menu — XDF
+# ==========================================================================
+Menu.XDF = &XDF
+Menu.XDF.SelectXDF = &Select XDF...\tCtrl + E
+Menu.XDF.SaveXDF = Save &XDF\tCtrl + T
+Menu.XDF.SaveXDFAs = Save XDF &As...
+Menu.XDF.NewXDF = New XDF
+Menu.XDF.RecentXDFs = Recent XDFs
+Menu.XDF.Import = Import
+Menu.XDF.Import.FromECU = From ECU file...
+Menu.XDF.Import.FromCSV = From Delimited File (CSV, etc)...
+Menu.XDF.Import.FromTDF = From TDF file...
+Menu.XDF.Import.FromVDF = From VDF file...
+Menu.XDF.Import.FromRDT = From RDT file...
+Menu.XDF.Import.FromCEE = From CEE file...
+Menu.XDF.Import.FromA2L = From A2L file...
+Menu.XDF.Import.FromDCM = From DCM/DAMOS file...
+Menu.XDF.EditXDFHeader = View/Edit XDF Header Info\tCtrl + F2
+Menu.XDF.EditItemXDFInfo = &View/Edit Parameter XDF Info...\tF2
+Menu.XDF.BulkEdit = XDF Parameter Bulk Edit...
+Menu.XDF.NewItem = Create &New XDF Parameter\tCtrl + N
+Menu.XDF.DeleteItem = &Delete Selected XDF Parameter\tCtrl + D
+Menu.XDF.OpenNextEditor = Open Next Bin Editor
+Menu.XDF.OpenPrevEditor = Open Previous Bin Editor
+
+# ==========================================================================
+# Main Menu — View
+# ==========================================================================
+Menu.View = &View
+Menu.View.Toolbars = Toolbars
+Menu.View.Toolbars.Basic = Basic
+Menu.View.Toolbars.Tools = Tools
+Menu.View.Toolbars.View = View
+Menu.View.Toolbars.Vis = Visibility Levels
+Menu.View.Toolbars.XDF = XDF Editor
+Menu.View.Toolbars.Emu = Emulation
+Menu.View.Toolbars.TuneBank = Tune Bank
+Menu.View.Toolbars.DA = Data Acquisition
+Menu.View.Toolbars.DALog = Data Acquisition  Log
+Menu.View.Toolbars.DASndCmd = Data Acquisition Send Command
+Menu.View.Toolbars.Plugins = Plug-ins
+Menu.View.Toolbars.PluginButtons = Plug-in Buttons
+Menu.View.ShowItemTree = Show Parameter Tree\tF6
+Menu.View.ItemSummary = Parameter Summary List\tF7
+Menu.View.ItemComments = Parameter Comments\tF10
+Menu.View.ShowGraph = Show Graph\tF11
+Menu.View.AppColorProfile = App Color Profile
+Menu.View.AppColorProfile.Light = Light
+Menu.View.AppColorProfile.Dark = Dark
+Menu.View.AppColorProfile.Custom = Custom
+Menu.View.ADXColorTheme = ADX Color Theme
+Menu.View.ADXColorTheme.Light = Light
+Menu.View.ADXColorTheme.Dark = Dark
+Menu.View.ADXColorTheme.Custom = Custom
+
+# ==========================================================================
+# Main Menu — Compare
+# ==========================================================================
+Menu.Compare = &Compare
+Menu.Compare.LoadBins = &Load Compare Bins...\tCtrl + F1
+Menu.Compare.Bin1 = Bin 1 (No Bin)\tCtrl + 1
+Menu.Compare.Bin2 = Bin 2 (No Bin)\tCtrl + 2
+Menu.Compare.Bin3 = Bin 3 (No Bin)\tCtrl + 3
+Menu.Compare.Bin4 = Bin 4 (No Bin)\tCtrl + 4
+
+# ==========================================================================
+# Main Menu — Acquisition
+# ==========================================================================
+Menu.Acq = &Acquisition
+Menu.Acq.LoadDef = Load Definition File...
+Menu.Acq.SaveDef = Save Definition
+Menu.Acq.SaveDefAs = Save Definition As...
+Menu.Acq.ImportDef = Import Definition
+Menu.Acq.ImportDef.FromADS = From ADS...
+Menu.Acq.ImportDef.FromEFILive = From EFILive V4...
+Menu.Acq.EditDef = Edit Definition...
+Menu.Acq.NewDef = New Definition...
+Menu.Acq.RecentDefs = Recent Definitions
+Menu.Acq.StartStopScan = Start/Stop Data Scan\tCtrl + F4
+Menu.Acq.ToggleTracing = Toggle Data Tracing\tCtrl + L
+Menu.Acq.PortAssign = Port Assignments...
+Menu.Acq.LoadLog = Load Log File...
+Menu.Acq.ExportLog = Export Log File...
+Menu.Acq.CloseLog = Close Log File
+Menu.Acq.CloseDef = Close Definition
+Menu.Acq.PlaybackSpeed = Playback Speed
+Menu.Acq.Speed400 = 400%
+Menu.Acq.Speed200 = 200%
+Menu.Acq.Speed100 = 100%
+Menu.Acq.Speed50 = 50%
+Menu.Acq.Speed25 = 25%
+Menu.Acq.SpeedCustom = Custom...
+Menu.Acq.Play = Play/Pause\tAlt + Space
+Menu.Acq.Record = Record\tCtrl + Alt + Space
+Menu.Acq.Stop = Stop\tCtrl + Space
+Menu.Acq.Pause = Pause\tSpace
+Menu.Acq.Fwd10 = Jump Forward 10 Samples\t]
+Menu.Acq.Bwd10 = Jump Backward 10 Samples\t[
+Menu.Acq.Fwd1 = Jump Forward 1 Sample
+Menu.Acq.Bwd1 = Jump Backward 1 Sample
+Menu.Acq.Tag = Start/End Tag\tCtrl+Shift+Space
+Menu.Acq.PrevTag = Previous Tag\tCtrl + [
+Menu.Acq.NextTag = Next Tag\tCtrl + ]
+Menu.Acq.ManageTags = Tags...
+Menu.Acq.Dash = Show Dash...\tCtrl + Shft + 1
+Menu.Acq.Lists = Show Data Lists...\tCtrl + Shft + 2
+Menu.Acq.Histos = Show History Tables...\tCtrl + Shft + 3
+Menu.Acq.Monitors = Show Monitors...\tCtrl + Shft + 4
+Menu.Acq.TroubleCodes = Show Trouble Codes (DTCs)...\tCtrl + Shft + 5
+
+# ==========================================================================
+# Main Menu — Tools
+# ==========================================================================
+Menu.Tools = &Tools
+Menu.Tools.Emulation = &Emulation
+Menu.Tools.Emu.Upload = Upload Current Bin To Hardware
+Menu.Tools.Emu.Download = Download Bin From Hardware
+Menu.Tools.Emu.DownloadToFile = Download Bin to File
+Menu.Tools.Emu.Verify = Verify Hardware Against Current Bin
+Menu.Tools.Emu.EnableLive = Enable Live Tuning\tF3
+Menu.Tools.HWUtils = Hardware Utilities
+Menu.Tools.HWUtils.APADData = AutoProm A/D Data...\tCtrl + P
+Menu.Tools.HWUtils.PromIO = Moates PROM I/O...\tCtrl + B
+Menu.Tools.HWUtils.AddrWatch = Address Watch Utility...\tCtrl + W
+Menu.Tools.HWUtils.OnboardLog = Moates Onboard Logging...\tAlt + L
+Menu.Tools.ParamFinder = &Parameter Finder...\tCtrl + F
+Menu.Tools.DiffTool = Difference Tool...\tCtrl + T
+Menu.Tools.BinStacker = &Bin Stacker/Splitter...\tF5
+Menu.Tools.WinCalc = Windows Calculator
+Menu.Tools.Advanced = &Advanced
+Menu.Tools.Adv.2DViewer = &2D Data Viewer...\tCtrl + G
+Menu.Tools.Adv.3DViewer = &3D Data Viewer...\tCtrl + Shift + G
+Menu.Tools.Adv.HexEditor = Hex Editor...\tCtrl + H
+Menu.Tools.InitHW = Initialize Tuning Hardware
+Menu.Tools.ReleaseHW = Release Tuning Hardware
+Menu.Tools.CustomTools = Custom Tools
+Menu.Tools.EditCustomTools = Edit Custom Tools...
+Menu.Tools.Plugins = Plug-&ins
+Menu.Tools.Plugins.Configure = &Configure...
+Menu.Tools.Plugins.None = (No plug-in commands)
+Menu.Tools.Prefs = &Preferences...
+
+# ==========================================================================
+# Main Menu — Window
+# ==========================================================================
+Menu.Window = &Window
+Menu.Window.Cascade = &Cascade
+Menu.Window.Tile = &Tile
+Menu.Window.Tile.Vert = &Vertically
+Menu.Window.Tile.Horiz = &Horizontally
+Menu.Window.CloseAll = Close &All Editors
+Menu.Window.SaveAll = &Save All Editors
+Menu.Window.CloseActive = Close Active Editor
+Menu.Window.SaveActive = Save Active Editor
+Menu.Window.CancelActive = Cancel Active Editor
+
+# ==========================================================================
+# Main Menu — Help
+# ==========================================================================
+Menu.Help = &Help
+Menu.Help.Topics = Help Topics...\tF12
+Menu.Help.Registration = Registration...
+Menu.Help.Website = Website...
+Menu.Help.Splash = Splash...
+Menu.Help.SysCheck = System Check
+Menu.Help.Plugins = Plug-ins...
+Menu.Help.CheckUpdates = Check Internet For Updates...
+Menu.Help.About = &About...
+
+# ==========================================================================
+# Context Menu — Scalar/Flag Editor
+# ==========================================================================
+Menu.SC.ConstFlag = ConstFlagEditor
+Menu.SC.ShowRawHex = Show Raw Hex
+Menu.SC.ShowCalcValues = Show Calculated Values
+
+# ==========================================================================
+# Context Menu — Table Editor
+# ==========================================================================
+Menu.SC.TableEditor = TableEditor
+Menu.SC.ShowRawHex2 = Show Raw Hex
+Menu.SC.ShowCalcValues2 = Show Calculated Values
+Menu.SC.ColorCells = Color Cells
+Menu.SC.CopySelection = Copy Selection\tCtrl + C
+Menu.SC.PasteAtCursor = Paste Starting At Cursor\tCtrl + V
+Menu.SC.SelectAll = Select All\tCtrl + A
+
+# ==========================================================================
+# Context Menu — Item Lists
+# ==========================================================================
+Menu.SC.ItemLists = ItemLists
+Menu.SC.EditItemXDF = Edit Parameter XDF info\tF2
+Menu.SC.EditBinItem = Edit Parameter in Bin
+Menu.SC.InsertNewItem = Insert New XDF Parameter\tCtrl + N
+Menu.SC.DeleteItem = Delete Parameter from XDF\tCtrl + D
+Menu.SC.CopyParam = Copy XDF Parameter to Clipboard\tCtrl + C
+Menu.SC.PasteParam = Paste XDF Parameter from Clipboard\tCtrl + V
+
+# ==========================================================================
+# Context Menu — Workspace
+# ==========================================================================
+Menu.SC.Workspace = Workspace
+Menu.SC.Preferences = Preferences...
+
+# ==========================================================================
+# 3D Graph Menu
+# ==========================================================================
+Menu.G3D.Graph = Graph
+Menu.G3D.Close = Close
+Menu.G3D.View = View
+Menu.G3D.Wireframe = Wire Frame
+Menu.G3D.Autorange = Auto-range
+Menu.G3D.HeightColor = Height Color
+Menu.G3D.ShowAllPts = Show All Points
+Menu.G3D.ShowCompare = Show Compare Bins
+Menu.G3D.ResetPersp = Reset Perspective
+Menu.G3D.SeriesView = 2D Series View
+Menu.G3D.SeriesByCol = Series By Column
+Menu.G3D.AlwaysOnTop = Always On Top
+
+# ==========================================================================
+# 2D Graph Menu
+# ==========================================================================
+Menu.G2D.Graph = Graph
+Menu.G2D.Close = Close
+Menu.G2D.View = View
+Menu.G2D.Autorange = Auto-range
+Menu.G2D.ShowAllPts = Show All Points
+Menu.G2D.ShowCompare = Show Compare Bins
+Menu.G2D.AlwaysOnTop = Always On Top
+
+# ==========================================================================
+# Trace Visual Menu
+# ==========================================================================
+Menu.Trace.Menu = Menu
+Menu.Trace.Trace = Trace
+Menu.Trace.HitCounts = Hit Counts
+Menu.Trace.Exit = Exit
+
+# ==========================================================================
+# Compare Mode Menu
+# ==========================================================================
+Menu.CmpMode.Mode = Mode
+Menu.CmpMode.Absolute = Absolute
+Menu.CmpMode.Difference = Difference (Edit - Compare)
+Menu.CmpMode.Percentage = Percentage (Edit / Compare * 100) - 100
+
+# ==========================================================================
+# Dialog — About Box (IDD_ABOUTBOX)
+# ==========================================================================
+Dlg.About.Caption = About
+Dlg.About.AppTitle = Application
+Dlg.About.Copyright = Copyright (C) Mark Mansur
+Dlg.About.OK = OK
+Dlg.About.Version = Version
+Dlg.About.Website = Click here to visit the TunerPro website
+Dlg.About.BuildVersion = Build
+
+# ==========================================================================
+# Dialog — Bin Stacker (IDD_BIN_STACKER)
+# ==========================================================================
+Dlg.BinStack.Caption = Bin Stacker/Splitter
+Dlg.BinStack.Append = Append
+Dlg.BinStack.Cancel = Cancel
+Dlg.BinStack.Stack = Stack
+Dlg.BinStack.Split = Split
+Dlg.BinStack.LoadLayout = Load Layout...
+Dlg.BinStack.SaveLayout = Save Layout As...
+Dlg.BinStack.ChipSize = Chip Size
+Dlg.BinStack.BinSize = Bin Size
+Dlg.BinStack.OutputFile = Output File
+Dlg.BinStack.BlockSize = Block Size
+Dlg.BinStack.LayoutParams = Layout Parameters (Sizes in Bytes)
+Dlg.BinStack.Mode = Mode
+Dlg.BinStack.EndJustify = End Justify Bin in Block
+Dlg.BinStack.Fill = Fill (0x)
+
+# ==========================================================================
+# Dialog — Scalar Editor (IDD_CONSTANT_EDITOR)
+# ==========================================================================
+Dlg.Scalar.Copy = Copy
+Dlg.Scalar.Save = Save
+Dlg.Scalar.Cancel = Cancel
+Dlg.Scalar.MapName = Map Name:
+Dlg.Scalar.Units = Units
+Dlg.Scalar.CompareBin = Compare Bin
+
+# ==========================================================================
+# Dialog — Preferences/General (IDD_PREF_PS_GENERAL)
+# ==========================================================================
+Dlg.PrefGen.LoadLastXDF = Load Last XDF at Startup
+Dlg.PrefGen.LoadLastBIN = Load Last BIN at Startup
+Dlg.PrefGen.KeepEditors = Keep Editors Open After Update
+Dlg.PrefGen.ShowUnits = Show Units In Parameter Summary
+Dlg.PrefGen.EditLogging = Enable Edit Logging
+Dlg.PrefGen.ListTracking = Item List Tracking
+Dlg.PrefGen.WarnOnClose = Warn of Changes on Editor Close
+Dlg.PrefGen.ApplyOnSave = Apply Open Editor Changes on Bin Save
+Dlg.PrefGen.PromptSync = Prompt Before Synchronizing Groups
+Dlg.PrefGen.ShowFileAddr = Displayed Addresses Include Offset
+Dlg.PrefGen.ColorCells = Color Table Cells
+Dlg.PrefGen.ReverseRows = Reverse Rows
+Dlg.PrefGen.ReverseCols = Reverse Columns
+Dlg.PrefGen.GraphOnTop = Graph window always on top
+Dlg.PrefGen.Color3D = Color 3D Graph
+Dlg.PrefGen.Wireframe3D = Wireframe 3D Graph
+Dlg.PrefGen.AutoRange2D = Auto-range 2D
+Dlg.PrefGen.AutoRange3D = Auto-range 3D
+Dlg.PrefGen.General = General
+Dlg.PrefGen.TEOptions = Table Editor Options
+Dlg.PrefGen.Graphing = Graphing
+Dlg.PrefGen.DisplayData = Display Data
+Dlg.PrefGen.CompareMode = Compare Mode
+Dlg.PrefGen.FileAssoc = File Associations
+Dlg.PrefGen.PtSelRad = Point Selection Radius
+
+# ==========================================================================
+# Preferences/General PropView rows, values and messages (not dialog controls)
+# ==========================================================================
+Pref.Gen.ColSetting = Setting
+Pref.Gen.ColValue = Value
+Pref.Gen.True = True
+Pref.Gen.False = False
+Pref.Gen.SetByWorkspace = Set by workspace
+Pref.Gen.Group.Display = Display
+Pref.Gen.Group.Floating = Floating Windows
+Pref.Gen.Group.Localization = Localization
+Pref.Gen.LoadLastWorkspace = Load Last Workspace at Startup
+Pref.Gen.ColorCompareDiff = Color Items with Compare Differences
+Pref.Gen.ColorEdited = Color Edited Items
+Pref.Gen.CheckUpdates = Check for Updates at Startup
+Pref.Gen.ShowCalculated = Show Calculated Values
+Pref.Gen.GraphOnTop = Graph Window Always on Top
+Pref.Gen.AutoGraph = Auto-Graph Table/Function on Activate
+Pref.Gen.FloatMinMax = Show Minimize/Maximize Buttons on Floating Windows
+Pref.Gen.Language = Language (restart required)
+Pref.Gen.LegacyCodePage = Text Encoding of Older Definitions
+Pref.Gen.Compare.Absolute = Absolute
+Pref.Gen.Compare.Difference = Diff. (Edit - Compare)
+Pref.Gen.Compare.Percentage = Percentage (Edit/Compare)
+Pref.Gen.CodePage.Automatic = Automatic
+Pref.Gen.CodePage.1252 = Western European (1252)
+Pref.Gen.CodePage.1250 = Central European (1250)
+Pref.Gen.CodePage.1251 = Cyrillic (1251)
+Pref.Gen.CodePage.1253 = Greek (1253)
+Pref.Gen.CodePage.1254 = Turkish (1254)
+Pref.Gen.CodePage.1255 = Hebrew (1255)
+Pref.Gen.CodePage.1256 = Arabic (1256)
+Pref.Gen.CodePage.1257 = Baltic (1257)
+Pref.Gen.CodePage.874 = Thai (874)
+Pref.Gen.CodePage.932 = Japanese (932)
+Pref.Gen.CodePage.936 = Chinese Simplified (936)
+Pref.Gen.CodePage.949 = Korean (949)
+Pref.Gen.CodePage.950 = Chinese Traditional (950)
+Msg.Pref.LanguageChanged = Language changed. Please restart TunerPro for the change to take effect.
+Msg.Pref.RestartRequired = Restart Required
+
+# ==========================================================================
+# Dialog — Preferences/Colors (IDD_PREF_PS_COLORS)
+# ==========================================================================
+Dlg.PrefClr.BinStackGrp = Bin Stacker Colors
+Dlg.PrefClr.BS.Highlight = Highlight Color
+Dlg.PrefClr.BS.HighlightText = Highlighted Text Color
+Dlg.PrefClr.BS.EditBkgnd = Editable Cell Background Color
+Dlg.PrefClr.BS.NonEditBkgnd = Non-Editable Cell Background Color
+Dlg.PrefClr.BS.SelOutline = Selected Cell Outline Color
+Dlg.PrefClr.BS.GridLine = Grid Line Color
+Dlg.PrefClr.BS.EditText = Editable Text Color
+Dlg.PrefClr.TEGrp = Table Editor Colors
+Dlg.PrefClr.TE.Highlight = Highlight Color
+Dlg.PrefClr.TE.HighlightText = Highlighted Text Color
+Dlg.PrefClr.TE.EditBkgnd = Editable Cell Background Color
+Dlg.PrefClr.TE.NonEditBkgnd = Non-Editable Cell Background Color
+Dlg.PrefClr.TE.SelOutline = Selected Cell Outline Color
+Dlg.PrefClr.TE.GridLine = Grid Line Color
+Dlg.PrefClr.TE.EditText = Editable Text Color
+Dlg.PrefClr.WorkspaceBkgnd = Workspace Background Color
+Dlg.PrefClr.TE.EditedText = Edited Text Color
+Dlg.PrefClr.TE.HighValue = High Value Color
+Dlg.PrefClr.TE.LowValue = Low Value Color
+Dlg.PrefClr.TreeBkgnd = Item Tree Background Color
+Dlg.PrefClr.TreeText = Item Tree Text Color
+Dlg.PrefClr.TreeDiff = Item Tree Compare Diff Color
+Dlg.PrefClr.SummaryBkgnd = Item Summary Background Color
+Dlg.PrefClr.SummaryText = Item Summary Text Color
+Dlg.PrefClr.ResetDefaults = Reset to Defaults
+
+# ==========================================================================
+# Dialog — Preferences/Default Defs (IDD_PREF_PS_DEFAULT_DEFS)
+# ==========================================================================
+Dlg.PrefDef.EnableDefaults = Enable Default Definition Loading
+Dlg.PrefDef.PromptForDef = Prompt for definition when ID not recognized
+Dlg.PrefDef.PromptWhenFound = Prompt before loading a matching definition
+Dlg.PrefDef.Save = Save
+Dlg.PrefDef.AddNew = Add New
+Dlg.PrefDef.Delete = Delete
+Dlg.PrefDef.IDOffset = ID Byte Offset
+Dlg.PrefDef.IDByte = ID Byte
+Dlg.PrefDef.DefFile = Definition file for editing this Mask ID
+
+# ==========================================================================
+# Dialog — Preferences/Data Acq & Emulation (IDD_PREF_PS_DA_EMU)
+# ==========================================================================
+Dlg.PrefDAEmu.ConfigDAPlugin = Configure Plug-in Component
+Dlg.PrefDAEmu.PortAssign = Port Assignment...
+Dlg.PrefDAEmu.LoadLastADX = Load Last Data Acq. Def at Start
+Dlg.PrefDAEmu.WarnMismatch = Warn of ADX/XDF Link Mismatch
+Dlg.PrefDAEmu.ConfigEmuPlugin = Configure Plug-in Component
+Dlg.PrefDAEmu.DetectHW = Detect Hardware At Startup
+Dlg.PrefDAEmu.UploadWhole = Upload Whole Tables
+Dlg.PrefDAEmu.RealtimeGraph = Real-Time Graph && Slider Uploads
+Dlg.PrefDAEmu.AudibleConfirm = Audible Update Confirmation
+Dlg.PrefDAEmu.DAGrp = Data Acquisition && Logging
+Dlg.PrefDAEmu.EmuGrp = Emulation
+Dlg.PrefDAEmu.IntType = Interface Type
+Dlg.PrefDAEmu.EmuPlugin = Tuning Hardware Plug-in Component:
+Dlg.PrefDAEmu.DAPlugin = Default Data Acq. I/O Plug-in
+Dlg.PrefDAEmu.PromptTagDesc = Prompt for tag description
+
+# ==========================================================================
+# Dialog — Compare Selection (IDD_COMPARE_SELECTION)
+# ==========================================================================
+Dlg.Compare.Caption = Select Compare Bins
+Dlg.Compare.OK = OK
+Dlg.Compare.Cancel = Cancel
+Dlg.Compare.Bin1 = Bin 1
+Dlg.Compare.Bin2 = Bin 2
+Dlg.Compare.Bin3 = Bin 3
+Dlg.Compare.Bin4 = Bin 4
+Dlg.Compare.Enable = Enable
+
+# ==========================================================================
+# Dialog — Registration (IDD_REGISTRATION)
+# ==========================================================================
+Dlg.Reg.Caption = Registration
+Dlg.Reg.Register = Register
+Dlg.Reg.Close = Close
+Dlg.Reg.InfoLabel = Registration Info:
+Dlg.Reg.Thanks = Thank you for choosing to register! please follow the steps below to register this product.
+Dlg.Reg.Step1 = 1. Paypal the registration fee using the button at right. Please ensure your email, postal address, and phone number are included in your PayPal details.
+Dlg.Reg.Step2 = 2. You will be emailed an unlock key. Browse to it below and click click "Register".
+Dlg.Reg.Step3 = 3. Enjoy your newly registered software!
+Dlg.Reg.Disclosure = The information you provide to register will not be used for anything other than customer tracking. You will not receive spam, your information will not be sold or used in any other way.
+Dlg.Reg.SendPayment = Send Payment
+Dlg.Reg.BrowseKey = Browse for Key File...
+
+# ==========================================================================
+# Dialog — Registration Info (IDD_REGINFO)
+# ==========================================================================
+Dlg.RegInfo.Caption = Registration info
+Dlg.RegInfo.Close = Close
+Dlg.RegInfo.RegTo = Registered To:
+
+# ==========================================================================
+# Dialog — Nag (IDD_NAG_DIALOG)
+# ==========================================================================
+Dlg.Nag.Caption = Unregistered...
+Dlg.Nag.Continue = Continue...
+Dlg.Nag.ContinueIn = Continue in
+Dlg.Nag.UnregMsg = This is an unregistered copy of this software. If you enjoy it, please register!
+Dlg.Nag.Register = Register
+Dlg.Nag.Warning = Note that registration is optional. TunerPro RT is fully functional when unregistered and will not expire. Please make sure TunerPro works with your vehicle and meets your needs before registering!
+
+# ==========================================================================
+# Dialog — AutoProm A/D UI (IDD_AUTOPROM_AD_UI)
+# ==========================================================================
+Dlg.APAD.Caption = AutoProm A/D Data Interface
+Dlg.APAD.Close = Close
+Dlg.APAD.Chan1 = Channel 1
+Dlg.APAD.Chan2 = Channel 2
+Dlg.APAD.Chan3 = Channel 3
+Dlg.APAD.SampleRate = Sample Rate
+Dlg.APAD.Hz = Hz
+Dlg.APAD.EditConfig = Edit Channel Configuration
+
+# ==========================================================================
+# Dialog — Item Finder (IDD_ITEM_FINDER)
+# ==========================================================================
+Dlg.Finder.Caption = Find Items...
+Dlg.Finder.Search = Search
+Dlg.Finder.Close = Close
+Dlg.Finder.Find = Find
+Dlg.Finder.Value = Value
+Dlg.Finder.FoundCount = Items Found:
+
+# ==========================================================================
+# Dialog — RAM To File (IDD_RAM_TO_FILE)
+# ==========================================================================
+Dlg.RTF.Caption = Emulator RAM to file...
+Dlg.RTF.OK = OK
+Dlg.RTF.Cancel = Cancel
+Dlg.RTF.ChipSize = Chip Size
+Dlg.RTF.EmuType = Emulator Type
+Dlg.RTF.Advanced = Advanced
+Dlg.RTF.OutputFile = Output File
+
+# ==========================================================================
+# Dialog — 2D Data Viewer (IDD_2DDATAVIEWER)
+# ==========================================================================
+Dlg.2DV.Caption = Graphical Table Finder
+Dlg.2DV.Signed = Signed
+Dlg.2DV.LSBFirst = LSB First
+Dlg.2DV.Float = Floating Point
+Dlg.2DV.Close = Close
+Dlg.2DV.ViewportZoom = Viewport Zoom
+Dlg.2DV.StartAddr = Viewport Start Address
+Dlg.2DV.EndAddr = End Address
+
+# ==========================================================================
+# Dialog — Difference Tool (IDD_DIFFERENCE_TOOL)
+# ==========================================================================
+Dlg.Diff.Caption = Difference Tool
+Dlg.Diff.LimitToDefined = Limit search to defined items only
+Dlg.Diff.Search = Search
+Dlg.Diff.Close = Close
+Dlg.Diff.CopyRtoL = Copy Selections from Right to Left
+Dlg.Diff.CopyLtoR = Copy Selections from Left to Right
+Dlg.Diff.Between = Find Differences Between
+Dlg.Diff.And = and
+Dlg.Diff.StartAddr = Start Address (Hex)
+Dlg.Diff.End = End
+Dlg.Diff.Count = 0 Differences
+Dlg.Diff.Filter = Filter:
+Dlg.Diff.ExpandAll = Expand All
+Dlg.Diff.CollapseAll = Collapse All
+
+# ==========================================================================
+# Dialog — Bit/Flag Editor (IDD_BIT_EDITOR)
+# ==========================================================================
+Dlg.Flag.Save = Save
+Dlg.Flag.Cancel = Cancel
+Dlg.Flag.Set = Set
+Dlg.Flag.Compare = Compare
+
+# ==========================================================================
+# Dialog — Internet Update (IDD_INTERNET_UPDATE)
+# ==========================================================================
+Dlg.Update.Caption = Check For Updates
+Dlg.Update.Close = Close
+Dlg.Update.Check = Check For Updates
+Dlg.Update.URL = Click here for TunerPro download link, changelist, and history
+
+# ==========================================================================
+# Dialog — New XDF Object (IDD_NEW_XDF_OBJECT)
+# ==========================================================================
+Dlg.NewXDF.Caption = Create New XDF Object
+Dlg.NewXDF.Scalar = Scalar
+Dlg.NewXDF.Flag = Flag/Switch
+Dlg.NewXDF.Table = Table
+Dlg.NewXDF.Function = Function
+Dlg.NewXDF.Patch = Patch
+Dlg.NewXDF.InsertAtSel = Insert at selection
+Dlg.NewXDF.OK = OK
+Dlg.NewXDF.Cancel = Cancel
+Dlg.NewXDF.Type = Type
+
+# ==========================================================================
+# Dialog — 3D Data Viewer (IDD_3DDATAVIEWER)
+# ==========================================================================
+Dlg.3DV.Caption = 3D Data Viewer
+Dlg.3DV.LSBFirst = LSB First
+Dlg.3DV.Signed = Signed
+Dlg.3DV.Float = Floating Point
+Dlg.3DV.Close = Close
+Dlg.3DV.Rows = Rows
+Dlg.3DV.Cols = Cols
+Dlg.3DV.Address = Address
+
+# ==========================================================================
+# Dialog — Table Editor Toolbar (IDD_TABLE_EDITOR_TOOLBAR)
+# ==========================================================================
+Dlg.TEToolbar.Execute = Execute
+Dlg.TEToolbar.Function = Function:
+Dlg.TEToolbar.Value = Value:
+Dlg.TEToolbar.Coef = Coef. (0.0-1.0):
+
+# ==========================================================================
+# Dialog — Item Tree View (IDD_ITEMTREEVIEW)
+# ==========================================================================
+Dlg.Tree.ViewBy = View By:
+Dlg.Tree.Filter = Filter:
+
+# ==========================================================================
+# Dialog — Trace Parameters (IDD_TRACE_PARAMS)
+# ==========================================================================
+Dlg.Trace.Caption = Trace Parameters
+Dlg.Trace.OK = OK
+Dlg.Trace.Cancel = Cancel
+Dlg.Trace.Addressing = Addressing
+Dlg.Trace.Rows = Rows
+Dlg.Trace.Cols = Columns
+Dlg.Trace.StartAddr = Start Address (Hex)
+Dlg.Trace.Colors = Colors (Dec)
+Dlg.Trace.MinHit = Min Hit Count
+Dlg.Trace.MaxHit = Max Hit Count
+Dlg.Trace.AddrInfo = Addressing is absolute. For a 32KB bin in bank 0, the start address would be 0x78000
+
+# ==========================================================================
+# Dialog — Hit Count (IDD_HITCOUNT)
+# ==========================================================================
+Dlg.HitCount.Caption = Hit Counts
+
+# ==========================================================================
+# Dialog — Preferences/Shortcuts (IDD_PREF_PS_SHORTCUTS)
+# ==========================================================================
+Dlg.PrefKeys.SelectCombo = Select New Combination
+Dlg.PrefKeys.ClearCombo = Clear Combination
+Dlg.PrefKeys.RestoreDefaults = Restore Defaults
+Dlg.PrefKeys.Filter = Filter:
+
+# ==========================================================================
+# Preferences/Keyboard list headers, messages and command names
+# ==========================================================================
+Pref.Keys.ColCommand = Command
+Pref.Keys.ColShortcut = Keyboard Shortcut
+Msg.Pref.KeyInUse = Key combination is in use already.
+Msg.Pref.InvalidCombo = Invalid combo
+Keys.Cmd.OpenBin = Open Bin
+Keys.Cmd.SaveBin = Save Bin
+Keys.Cmd.SaveBinAs = Save Bin As
+Keys.Cmd.CloseBin = Close Bin
+Keys.Cmd.RecentBin1 = Recent Bin 1
+Keys.Cmd.RecentBin2 = Recent Bin 2
+Keys.Cmd.RecentBin3 = Recent Bin 3
+Keys.Cmd.RecentBin4 = Recent Bin 4
+Keys.Cmd.RecentBin5 = Recent Bin 5
+Keys.Cmd.RecentBin6 = Recent Bin 6
+Keys.Cmd.RecentBin7 = Recent Bin 7
+Keys.Cmd.RecentBin8 = Recent Bin 8
+Keys.Cmd.OpenWorkspace = Open Workspace
+Keys.Cmd.SaveWorkspace = Save Workspace
+Keys.Cmd.SaveWorkspaceAs = Save Workspace As
+Keys.Cmd.CloseWorkspace = Close Workspace
+Keys.Cmd.RecentWorkspace1 = Recent Workspace 1
+Keys.Cmd.RecentWorkspace2 = Recent Workspace 2
+Keys.Cmd.RecentWorkspace3 = Recent Workspace 3
+Keys.Cmd.RecentWorkspace4 = Recent Workspace 4
+Keys.Cmd.RecentWorkspace5 = Recent Workspace 5
+Keys.Cmd.RecentWorkspace6 = Recent Workspace 6
+Keys.Cmd.RecentWorkspace7 = Recent Workspace 7
+Keys.Cmd.RecentWorkspace8 = Recent Workspace 8
+Keys.Cmd.PrintBinDataToFile = Print Bin Data to File
+Keys.Cmd.SelectXDF = Select XDF
+Keys.Cmd.SaveXDF = Save XDF
+Keys.Cmd.SaveXDFAs = Save XDF As
+Keys.Cmd.NewXDF = New XDF
+Keys.Cmd.RecentXDF1 = Recent XDF 1
+Keys.Cmd.RecentXDF2 = Recent XDF 2
+Keys.Cmd.RecentXDF3 = Recent XDF 3
+Keys.Cmd.RecentXDF4 = Recent XDF 4
+Keys.Cmd.RecentXDF5 = Recent XDF 5
+Keys.Cmd.RecentXDF6 = Recent XDF 6
+Keys.Cmd.RecentXDF7 = Recent XDF 7
+Keys.Cmd.RecentXDF8 = Recent XDF 8
+Keys.Cmd.ImportXDFFromECU = Import XDF from ECU
+Keys.Cmd.EditXDFHeader = Edit XDF Header
+Keys.Cmd.EditXDFParameterDefinition = Edit XDF Parameter Definition
+Keys.Cmd.BulkEditXDFItems = Bulk edit XDF items
+Keys.Cmd.NewXDFParameter = New XDF Parameter
+Keys.Cmd.InsertXDFParameterCopy = Insert XDF Parameter Copy
+Keys.Cmd.DeleteXDFParameter = Delete XDF Parameter
+Keys.Cmd.OpenNextBinEditor = Open Next Bin Editor
+Keys.Cmd.OpenPreviousBinEditor = Open Previous Bin Editor
+Keys.Cmd.ShowParameterTree = Show Parameter Tree
+Keys.Cmd.ShowParameterSummary = Show Parameter Summary
+Keys.Cmd.ShowParameterComments = Show Parameter Comments
+Keys.Cmd.ShowTableGraph = Show Table Graph
+Keys.Cmd.LoadCompareBins = Load Compare Bins
+Keys.Cmd.Activate1stCompareBin = Activate 1st Compare Bin
+Keys.Cmd.Activate2ndCompareBin = Activate 2nd Compare Bin
+Keys.Cmd.Activate3rdCompareBin = Activate 3rd Compare Bin
+Keys.Cmd.Activate4thCompareBin = Activate 4th Compare Bin
+Keys.Cmd.Increment = Increment
+Keys.Cmd.Decrement = Decrement
+Keys.Cmd.IncrementCoarse = Increment (Coarse)
+Keys.Cmd.DecrementCoarse = Decrement (Coarse)
+Keys.Cmd.LoadAcquisitionDefinition = Load Acquisition Definition
+Keys.Cmd.SaveAcquisitionDefinition = Save Acquisition Definition
+Keys.Cmd.SaveAcquisitionDefinitionElsewhere = Save Acquisition Definition elsewhere
+Keys.Cmd.RecentADX1 = Recent ADX 1
+Keys.Cmd.RecentADX2 = Recent ADX 2
+Keys.Cmd.RecentADX3 = Recent ADX 3
+Keys.Cmd.RecentADX4 = Recent ADX 4
+Keys.Cmd.RecentADX5 = Recent ADX 5
+Keys.Cmd.RecentADX6 = Recent ADX 6
+Keys.Cmd.RecentADX7 = Recent ADX 7
+Keys.Cmd.RecentADX8 = Recent ADX 8
+Keys.Cmd.ImportADXFromADS = Import ADX from ADS
+Keys.Cmd.EditAcquisitionDefinition = Edit Acquisition Definition
+Keys.Cmd.NewAcquisitionDefinition = New Acquisition Definition
+Keys.Cmd.CloseAcquisitionDefinition = Close Acquisition Definition
+Keys.Cmd.StartStopDataScan = Start/Stop Data Scan
+Keys.Cmd.ToggleDataTracing = Toggle Data Tracing
+Keys.Cmd.ShowTroubleCodes = Show Trouble Codes
+Keys.Cmd.LoadAcquisitionLog = Load Acquisition Log
+Keys.Cmd.ExportAcquisitionLog = Export Acquisition Log
+Keys.Cmd.LogPlaybackSpeed400 = Log Playback Speed 400%
+Keys.Cmd.LogPlaybackSpeed200 = Log Playback Speed 200%
+Keys.Cmd.LogPlaybackSpeed100 = Log Playback Speed 100%
+Keys.Cmd.LogPlaybackSpeed50 = Log Playback Speed 50%
+Keys.Cmd.LogPlaybackSpeed25 = Log Playback Speed 25%
+Keys.Cmd.LogPlaybackSpeedCustom = Log Playback Speed Custom
+Keys.Cmd.AcquisitionLogPlay = Acquisition Log Play
+Keys.Cmd.AcquisitionLogRecord = Acquisition Log Record
+Keys.Cmd.AcquisitionLogStop = Acquisition Log Stop
+Keys.Cmd.AcquisitionLogPause = Acquisition Log Pause
+Keys.Cmd.JumpForward10Samples = Jump Forward 10 Samples
+Keys.Cmd.JumpBackward10Samples = Jump Backward 10 Samples
+Keys.Cmd.JumpForward1Sample = Jump Forward 1 Sample
+Keys.Cmd.JumpBackward1Sample = Jump Backward 1 Sample
+Keys.Cmd.StartEndTag = Start/End Tag
+Keys.Cmd.TagWhileHeld = Tag While Held
+Keys.Cmd.PreviousTag = Previous Tag
+Keys.Cmd.NextTag = Next Tag
+Keys.Cmd.ManageTags = Tags...
+Keys.Cmd.ShowAcquisitionDataDash = Show Acquisition Data Dash
+Keys.Cmd.ShowAcquisitionDataLists = Show Acquisition Data Lists
+Keys.Cmd.ShowAcquisitionHistoryTables = Show Acquisition History Tables
+Keys.Cmd.ShowAcquisitionMonitors = Show Acquisition Monitors
+Keys.Cmd.ShowTroubleCodesDTCs = Show Trouble Codes (DTCs)
+Keys.Cmd.UploadBinToEmulator = Upload Bin To Emulator
+Keys.Cmd.DownloadBinFromEmulator = Download Bin From Emulator
+Keys.Cmd.DownloadBinFromEmulatorToFile = Download Bin From Emulator To File
+Keys.Cmd.VerifyEmulatorContentsAgainstCurrentBin = Verify Emulator Contents Against Current Bin
+Keys.Cmd.EnableEmulation = Enable Emulation
+Keys.Cmd.MoatesPROMIO = Moates PROM I/O
+Keys.Cmd.AutoPromADDataMonitor = AutoProm A/D Data Monitor
+Keys.Cmd.MoatesOnboardLoggingUtility = Moates Onboard Logging Utility
+Keys.Cmd.AddressWatchUtility = Address Watch Utility
+Keys.Cmd.InitializeAttachedHardware = Initialize Attached Hardware
+Keys.Cmd.ReleaseAttachedHardware = Release Attached Hardware
+Keys.Cmd.OpenParameterFinder = Open Parameter Finder
+Keys.Cmd.OpenDifferenceTool = Open Difference Tool
+Keys.Cmd.OpenBinStackerSplitter = Open Bin Stacker/Splitter
+Keys.Cmd.LaunchWindowsCalculator = Launch Windows Calculator
+Keys.Cmd.Open2DDataViewer = Open 2D Data Viewer
+Keys.Cmd.Open3DDataViewer = Open 3D Data Viewer
+Keys.Cmd.OpenHexEditor = Open Hex Editor
+Keys.Cmd.Preferences = Preferences
+Keys.Cmd.CascadeWindows = Cascade Windows
+Keys.Cmd.TileWindowsVertically = Tile Windows Vertically
+Keys.Cmd.TileWindowsHorizontally = Tile Windows Horizontally
+Keys.Cmd.CloseAllWindows = Close All Windows
+Keys.Cmd.SaveAllEditors = Save All Editors
+Keys.Cmd.SaveActiveEditor = Save Active Editor
+Keys.Cmd.CloseActiveEditor = Close Active Editor
+Keys.Cmd.CancelActiveEditor = Cancel Active Editor
+Keys.Cmd.HelpTopics = Help Topics
+
+# ==========================================================================
+# Dialog — Patch Editor (IDD_PATCH_EDITOR)
+# ==========================================================================
+Dlg.Patch.ApplyPatch = Apply Patch
+Dlg.Patch.RevertPatch = Revert Patch
+Dlg.Patch.Apply = Apply
+Dlg.Patch.Cancel = Cancel
+Dlg.Patch.CurDataState = Current Data State:
+Dlg.Patch.CompareBinState = Compare Bin State
+
+# ==========================================================================
+# Dialog — Preferences/Custom Tools (IDD_PREF_PS_CUSTTOOLS)
+# ==========================================================================
+Dlg.PrefTools.New = New
+Dlg.PrefTools.Delete = Delete
+Dlg.PrefTools.Edit = Edit
+
+# ==========================================================================
+# Dialog — Edit Custom Tool (IDD_PREF_EDIT_CUST_TOOL)
+# ==========================================================================
+Dlg.EditTool.Caption = Edit Custom Tools Information
+Dlg.EditTool.OK = OK
+Dlg.EditTool.Cancel = Cancel
+Dlg.EditTool.ToolPath = Tool Path
+Dlg.EditTool.MenuText = Menu Text
+Dlg.EditTool.CmdLine = Cmd Line Params
+Dlg.EditTool.AvailMacros = Available Cmd Line Macros
+Dlg.EditTool.Macro1 = $(CurBinPath) = path to currently loaded bin
+Dlg.EditTool.KeyShortcut = Keyboard Shortcut
+Dlg.EditTool.Select = Select
+Dlg.EditTool.Macro2 = $(UserFiles) = path to TunerPro user files (Documents)
+Dlg.EditTool.Example = Example: -in:$(CurBinpath) -out:$(UserFiles)Out.bin
+Dlg.EditTool.Resolution = Resolution
+
+# ==========================================================================
+# Dialog — Plugin Info (IDD_PLUGININFO)
+# ==========================================================================
+Dlg.PluginInfo.Caption = About Plug-ins
+
+# ==========================================================================
+# Dialog — DA Playback Custom (IDD_DA_PLAYBACK_CUSTOM)
+# ==========================================================================
+Dlg.Playback.Caption = Custom Playback Speed
+Dlg.Playback.OK = OK
+Dlg.Playback.Cancel = Cancel
+Dlg.Playback.Multiplier = Speed Multiplier
+
+# ==========================================================================
+# Dialog — CSV to XDF Importer (IDD_CSV_TO_XDF_IMPORTER)
+# ==========================================================================
+Dlg.CSV.Caption = Import XDF from delimited text
+Dlg.CSV.IDHeader = Field ID Header Present
+Dlg.CSV.Import = Import
+Dlg.CSV.Cancel = Cancel
+Dlg.CSV.InputFile = Input File
+Dlg.CSV.Delimiter = Delimiter
+Dlg.CSV.FieldOrder = Field Order
+Dlg.CSV.Available = Available
+Dlg.CSV.ColOrder = CSV Column Order
+Dlg.CSV.IgnoreFirst = Ignore First Row
+Dlg.CSV.Up = Up
+Dlg.CSV.Down = Down
+
+# ==========================================================================
+# Dialog — Adjustment Toolbox (IDD_ADJUSTMENT_TOOLBOX)
+# ==========================================================================
+Dlg.Adjust.Caption = Adjustment Toolbox
+Dlg.Adjust.Execute = Execute
+Dlg.Adjust.Function = Function:
+Dlg.Adjust.Value = Value:
+
+# ==========================================================================
+# Dialog — Preferences Grid View (IDD_PREF_GRIDVIEW)
+# ==========================================================================
+Dlg.Prefs.Caption = TunerPro Preferences
+Dlg.Prefs.OK = OK
+Dlg.Prefs.Cancel = Cancel
+Dlg.Prefs.Apply = Apply
+
+# ==========================================================================
+# Dialog — Port Assignment (IDD_PORT_ASSIGNMENT)
+# ==========================================================================
+Dlg.PortAssign.Caption = Port Assignment
+Dlg.PortAssign.Plugin = Plugin:
+Dlg.PortAssign.Configure = Configure...
+Dlg.PortAssign.COMPort = COM Port:
+Dlg.PortAssign.SkipPort = Don't use this port
+Dlg.PortAssign.Info = Select a port above to assign a plugin and COM port. Leave plugin or COM port unassigned to skip the port for this session.
+Dlg.PortAssign.OK = OK
+Dlg.PortAssign.Cancel = Cancel
+Msg.PortAssign.PluginNotInstalled = (not installed)
+Msg.PortAssign.DefaultNotInstalled = Authored default plug-in not installed:
+Msg.Channels.Title = Data Channels
+Msg.Channels.NoDefinition = Load an acquisition definition before selecting data channels.
+Msg.Channels.StopFirst = Stop data acquisition and log playback before changing data channels.
+Msg.Channels.NoProvider = None of the installed data acquisition interfaces offer data channels.
+Msg.Channels.UIFailed = The interface couldn't show its data channel selection.
+Msg.Hardware.Busy = TunerPro is working with the emulation hardware. Try again when it finishes.
+Msg.PluginLane.Title = TunerPro
+Msg.PluginLane.NotResponding = %s isn't responding
+Msg.PluginLane.NotRespondingGeneric = A plug-in isn't responding
+Msg.PluginLane.Detail = TunerPro is waiting for this plug-in to finish what it was asked to do. You can keep waiting, or stop waiting and carry on without its answer.\n\nStopping the wait doesn't end the plug-in's work, and TunerPro won't use the plug-in again until it responds. If it never does, restart TunerPro.
+Msg.PluginLane.KeepWaiting = Keep waiting
+Msg.PluginLane.StopWaiting = Stop waiting
+
+# ==========================================================================
+# Panel — Trouble Codes (IDD_DA_TROUBLECODES)
+# ==========================================================================
+Dlg.DTC.Port = Source:
+Dlg.DTC.Read = &Read Codes
+Dlg.DTC.Clear = &Clear Codes...
+Dlg.DTC.Copy = C&opy
+Dlg.DTC.CodesLabel = Trouble codes:
+Dlg.DTC.ReadinessLabel = Readiness monitors:
+Msg.DTC.Title = Trouble Codes
+Msg.DTC.Intro = Read the vehicle's trouble codes and emissions readiness through the definition's data acquisition interface. This works whether or not a scan is running.
+Msg.DTC.Working = Talking to the vehicle...
+Msg.DTC.NoDefinition = Load an acquisition definition to read trouble codes through its interface.
+Msg.DTC.Busy = Trouble codes are already being read.
+Msg.DTC.BusyStart = Trouble codes are being read. Start the scan when that finishes.
+Msg.DTC.StopPlayback = Stop log playback to read trouble codes.
+Msg.DTC.Stopping = Data acquisition is stopping. Try again in a moment.
+Msg.DTC.StopLogging = Stop logging before clearing trouble codes.
+Msg.DTC.PortNotActive = That port isn't part of the running scan.
+Msg.DTC.NotSupported = The data acquisition interface for this port can't read trouble codes.
+Msg.DTC.Aborted = The request was cancelled because data acquisition stopped.
+Msg.DTC.ReadFailed = Couldn't read trouble codes:
+Msg.DTC.ClearFailed = Couldn't clear trouble codes:
+Msg.DTC.Cleared = Trouble codes cleared.
+Msg.DTC.ClearTitle = Clear Trouble Codes
+Msg.DTC.ClearConfirm = Clearing trouble codes also erases freeze frame data and resets every emissions readiness monitor to "not ready". Until the vehicle has been driven enough for them to run again, it may fail an emissions inspection.\n\nMost vehicles only clear codes with the ignition on and the engine off.\n\nClear the trouble codes now?
+Msg.DTC.MIL = Check engine light (MIL):
+Msg.DTC.On = ON
+Msg.DTC.Off = off
+Msg.DTC.StoredCount = Stored:
+Msg.DTC.PendingCount = Pending:
+Msg.DTC.PermanentCount = Permanent:
+Msg.DTC.VIN = VIN:
+Msg.DTC.Protocol = Protocol:
+Msg.DTC.ReadAt = Read at
+Msg.DTC.DefaultPort = Default port
+Msg.DTC.Type.Stored = Stored
+Msg.DTC.Type.Pending = Pending
+Msg.DTC.Type.Permanent = Permanent
+Msg.DTC.Type.Active = Active
+Msg.DTC.NoSource = This definition has no trouble codes: add a Trouble Codes table in the ADX editor, or use a data acquisition interface that reads trouble codes (such as ELM327 for OBD2).
+Msg.DTC.LiveCount = %u active trouble codes (live).
+Msg.DTC.LiveIdle = Not receiving data: start a scan or play back a log. %u trouble codes were active in the last data received.
+Msg.DTC.NoClearCmd = The table has no clear command, so codes can't be cleared from here.
+Msg.DTC.ClearConfirmADX = Clear the trouble codes by sending the definition's "%s" command now?
+Msg.DTC.Complete = Ready
+Msg.DTC.Incomplete = Not ready
+Msg.DTC.Col.Code = Code
+Msg.DTC.Col.Type = Type
+Msg.DTC.Col.ECU = Control unit
+Msg.DTC.Col.Description = Description
+Msg.DTC.Col.Monitor = Monitor
+Msg.DTC.Col.Status = Status
+Msg.DTC.Rdy.Misfire = Misfire
+Msg.DTC.Rdy.Fuel = Fuel system
+Msg.DTC.Rdy.Components = Comprehensive components
+Msg.DTC.Rdy.Catalyst = Catalyst
+Msg.DTC.Rdy.HeatedCat = Heated catalyst
+Msg.DTC.Rdy.Evap = Evaporative system
+Msg.DTC.Rdy.SecAir = Secondary air
+Msg.DTC.Rdy.O2 = Oxygen sensor
+Msg.DTC.Rdy.O2Heater = Oxygen sensor heater
+Msg.DTC.Rdy.EGR = EGR / VVT system
+Msg.DTC.Rdy.NMHC = NMHC catalyst
+Msg.DTC.Rdy.NOx = NOx aftertreatment
+Msg.DTC.Rdy.Boost = Boost pressure
+Msg.DTC.Rdy.EGS = Exhaust gas sensor
+Msg.DTC.Rdy.PMF = Particulate filter
+
+# ==========================================================================
+# Dialog — Graph (IDD_GRAPH)
+# ==========================================================================
+Dlg.Graph.Caption = Graph
+
+# ==========================================================================
+# Messages — App Startup
+# ==========================================================================
+Msg.AlreadyOpen = TunerPro is already open
+Msg.InitError = TunerPro Initialization Error
+Msg.ClassRegError = Class Registration Error
+Msg.CantLoadRichEdit = Unable to load RICHED20.DLL. Be sure it is in your path or application directory and restart TunerPro
+Msg.CantLoadXDFEditor = Unable to load XDFEditor DLL. Be sure it is in your path or application directory and restart TunerPro
+Msg.CantGetXDFProc = Unable to get XDFEditor proc address. Makes sure XDFEditor.DLL is valid and in the correct directory.
+Msg.CantGetPropGrid = Unable to get XDFPropGrid proc address. Makes sure XDFEditor.DLL is valid and in the correct directory.
+Msg.CantLoadPromIO = Unable to load Prom I/O DLL. Be sure it is in your path or application directory and restart TunerPro
+Msg.CantGetPromProc = Unable to get Prom IO UI proc address. Makes sure PromIO.DLL is valid and in the correct directory.
+Msg.CantLoadMOL = Unable to load Moates Onboard Logger DLL. Be sure it is in your path or application directory and restart TunerPro
+Msg.CantGetMOLProc = Unable to get Moates onboard logger UI procedure. Makes sure MoatesOnboardLoggerUI.DLL is valid and in the correct directory.
+Msg.CantLoadADXEditor = Unable to ADXEditor.dll. Be sure it is in your path or application directory and restart the application
+Msg.CantGetADXProc = Unable to get ADXEditor entry point. Makes sure ADXEditor.dll is valid and in the correct directory.
+Msg.Error = Error
+
+# ==========================================================================
+# Messages — Save/Close Prompts
+# ==========================================================================
+Msg.XdfModifiedSave = XDF Modified, Save?
+Msg.SaveXdf = Save XDF?
+Msg.SaveFailed = Save Failed!
+Msg.ContactSupport = Please Contact Support
+Msg.BinModifiedSave = Bin Modified, Save?
+Msg.SaveBin = Save Bin?
+Msg.EditorModifiedCommit = Editor contents modified. Commit changes to loaded bin?
+Msg.DataChangedDiscard = Data changed. Discard them?
+Msg.AcqDefModifiedSave = Acquisition Definition Modified, Save?
+Msg.SaveAcqDef = Save Definition?
+
+# ==========================================================================
+# Messages — Editor Window Titles
+# ==========================================================================
+Msg.ReadOnlyTitleSuffix = (R/O)
+
+# ==========================================================================
+# Messages — Emulation
+# ==========================================================================
+Msg.Emu.NoBin = No Bin in memory.
+Msg.Emu.UploadImpossible = Upload Impossible
+Msg.Emu.BinTooLarge = FAILURE: Bin is larger than emulation RAM! Perhaps you meant to use bank 8?
+Msg.Emu.BinTooLargeWarn = Bin is larger than emulation RAM! Perhaps you meant to use bank 8?\nContinue at your own risk!
+Msg.Emu.NoXDF = No XDF file specified, or XDF specifies bin of 0 size
+Msg.Emu.ErrorDownloading = Error downloading bin
+Msg.Emu.VerifyImpossible = Verify Impossible
+Msg.Emu.RTFError = RTF Error
+Msg.Emu.CouldNotCreateFile = Could not create file
+Msg.Emu.AddrBackwards = Addresses backwards?
+Msg.Emu.ErrorWithAddresses = Error with addresses
+Msg.Emu.NotInitialized = Emu not Initialized
+
+# ==========================================================================
+# Messages — File Operations
+# ==========================================================================
+Msg.File.CouldNotOpenBin = Could not open Bin
+Msg.File.FailedToOpenBin = Failed to open Bin file
+Msg.File.CouldNotSaveBin = Could not save Bin
+Msg.File.CouldNotEncrypt = Could not save Bin, unable to encrypt file.
+Msg.File.CouldNotWriteLog = Could not write to change log file
+Msg.File.PleaseDropOne = Please drop one file at a time.
+Msg.File.UnknownFormat = Unknown Format: Failed to open dropped file
+Msg.File.TunerProError = TunerPro Error
+
+# ==========================================================================
+# Messages — Workspace Files (*.tpw)
+# ==========================================================================
+Msg.Workspace.Title = TunerPro Workspace
+Msg.Workspace.ChangedInstruction = Save changes to workspace "%s"?
+Msg.Workspace.ChangedDetail = The files that are open no longer match the files saved in this workspace.
+Msg.Workspace.ChangedFallback = Workspace "%s" has changed. Yes: Save, No: Do not save, Cancel: Keep working.
+Msg.Workspace.Save = &Save
+Msg.Workspace.SaveAs = Save &As...
+Msg.Workspace.DontSave = &Don't Save
+Msg.Workspace.Cancel = Cancel
+Msg.Workspace.FilterName = TunerPro Workspace Files (*.tpw)
+Msg.Workspace.FilterAll = All Files (*.*)
+Msg.Workspace.OpenTitle = Select workspace to open ...
+Msg.Workspace.SaveAsTitle = Save workspace as ...
+Msg.Workspace.OpenFailed = Could not open the workspace file:\n\n%s
+Msg.Workspace.NotAWorkspace = This is not a TunerPro workspace file:\n\n%s
+Msg.Workspace.TooNew = This workspace was saved by a newer version of TunerPro and cannot be opened by this version:\n\n%s
+Msg.Workspace.SaveFailed = Could not save the workspace file:\n\n%s
+Msg.Workspace.MissingFiles = Some files in this workspace could not be opened:\n\n%s
+Msg.Workspace.UnsavedSkipped = These files are open but have not been saved yet, so they were not recorded in the workspace:\n\n%s
+
+# ==========================================================================
+# Messages — Miscellaneous
+# ==========================================================================
+Msg.PatchFailed = Patch failed.
+Msg.PatchSuccess = Patch successful.
+Msg.PatchFromS19 = Patch from S19
+Msg.NoHardware = No supported hardware found
+Msg.NoHardwareTitle = No Hardware
+Msg.MismatchedADX = The current ADX doesn't match what's specified in the XDF
+Msg.MismatchedADXTitle = Mismatched ADX and XDF file
+Msg.ErrorOpeningXDF = Error Opening XDF
+Msg.ErrorImportingECU = Error importing ECU
+Msg.SmoothFailed = Smooth Failed. You must select at least 3 rows AND 3 cols.
+Msg.SmoothCoefficient = Modifier must be between 0 and 0.99.
+Msg.SmoothFailedTE = Smooth Failed. Double check the selection and table properties.
+Msg.SmoothCoeffTE = Coefficient must be between 0 and 0.99.
+Msg.InterpFailed = Interpolation failed.
+Msg.InterpError = Interpolation function Error!
+Msg.XDFParamChanged = XDF Parameter properties changed
+Msg.TableModifiedByOther = The data in this table has been modified by another item editor or action, but you've made changes here. Discard changes and reload?
+Msg.FlagModifiedByOther = The data in this flag has been modified by another item editor, but you've made changes. Discard changes and reload?
+Msg.ScalarModifiedByOther = The data in this scalar has been modified by another item editor, but you've made changes. Discard changes and reload?
+Msg.CompareBinLoadFail = Compare Bin Load Failure
+Msg.LaunchFailure = Launch failure
+Msg.CouldNotOpenLog = Could not open log
+Msg.LogRecordFailed = Could not create temporary log file.
+Msg.LogSaveFailed = Log save failed. Log backup saved in documents directory as "temp.xdl"
+Msg.MissingPlugin = Missing Plug-in Dependency
+Msg.ADXLoadFailure = ADX Load Failure
+Msg.DuplicateMask = Mask already defined.
+Msg.DuplicateMaskTitle = Duplicate Mask
+Msg.KeyComboInUse = Key combination is in use already.
+Msg.InvalidCombo = Invalid combo
+Msg.CSVNoFields = No fields specified for import.
+Msg.CSVNoObjType = Cannot import without Object type field specified.
+Msg.CSVImportError = CSV Import Error
+Msg.ADLNotSupported = ADL log format no longer supported
+Msg.CouldNotOpenSettings = Could not open Settings File
+Msg.ConfirmSkipPorts = Confirm Skipped Ports
+Msg.FailedSaveADXEncrypt = Failed to save ADX. Unable to encrypt.
+Msg.FailedSaveADXPath = Failed to save ADX. Check that the path exists and you have permission to write to it.
+Msg.BinStackInvalidSize = File size must match selected Bin size
+Msg.BinStackInvalidSizeTitle = Invalid file size
+Msg.BinStackSuccess = Files Stacked Successfully!
+Msg.BinStackResults = Stack Results
+Msg.BinStackOutputFail = Could not create output file
+Msg.BinStackInputFail = Could not open input file
+Msg.BinStackLayoutOpenFail = Could not open Layout
+Msg.BinStackLayoutInvalid = Layout file invalid or incorrect version
+Msg.BinStackLayoutVersion = Incompatible Layout version. Layout reset (sorry!).
+Msg.BinStackLayoutError = Bin Stacker/Splitter Layout Error
+Msg.BinStackLayoutSaveFail = Could not save Layout
+
+
+# ==========================================================================
+# XDF Editor — Dialog Strings
+# ==========================================================================
+Dlg.XDFEditor.Apply = Apply
+Dlg.XDFEditor.Close = Close
+Dlg.XDFEditor.OK = OK
+Dlg.XDFBulkEdit.Caption = XDF Item Bulk Editor
+Dlg.XDFBulkEdit.OK = OK
+Dlg.XDFBulkEdit.Cancel = Cancel
+Dlg.XDFBulkEdit.Signed = Signed
+Dlg.XDFBulkEdit.Sign = Sign
+Dlg.XDFBulkEdit.Endianness = Endianness
+Dlg.XDFBulkEdit.LSBFirst = Least Significant Byte First
+Dlg.XDFBulkEdit.AddressOffset = Address Offset
+Dlg.XDFManageLookups.Caption = Manage Value Lookup Tables
+Dlg.XDFManageLookups.New = New...
+Dlg.XDFManageLookups.Edit = Edit...
+Dlg.XDFManageLookups.Delete = Delete
+Dlg.XDFManageLookups.Close = Close
+Dlg.XDFEditLookup.Caption = Edit Value Lookup Table
+Dlg.XDFEditLookup.Add = Add
+Dlg.XDFEditLookup.Remove = Remove
+Dlg.XDFEditLookup.OK = OK
+Dlg.XDFEditLookup.Cancel = Cancel
+
+# ==========================================================================
+# XDF Editor — MessageBox Strings
+# ==========================================================================
+Msg.XDF.ApplyChanges = Apply Changes?
+Msg.XDF.SaveTitle = Save?
+Msg.XDF.AddrOutOfBounds = Address out of bounds
+Msg.XDF.InvalidSetting = Invalid Setting.
+Msg.XDF.DeleteLookupTable = Delete Lookup Table
+Msg.XDF.TooManyCols = Too many columns
+Msg.XDF.TooManyRows = Too many rows
+Msg.XDF.ChecksumPluginMissing = Missing Checksum Plug-in
+Msg.Checksum.ErrorTitle = Checksum Error
+Msg.Checksum.Failed = The checksum "%s" could not be calculated.
+Msg.Checksum.FailedUnnamed = A checksum could not be calculated.
+Msg.Checksum.PluginMissing = The checksum plug-in that it uses was not found. Place the plug-in DLL next to the XDF or in your TunerPro Files\Plugins folder.
+Msg.Checksum.NoData = There is no bin data to calculate it from.
+Msg.Checksum.HResult = Error 0x%08X: %s
+Msg.Checksum.PluginReported = The plug-in (%s) reported: %s
+Msg.Checksum.PluginReportedUnnamed = The plug-in reported: %s
+Msg.Checksum.CheckAddressing = Check the checksum's addressing and settings in the XDF.
+Msg.Checksum.MoreFailed = %u more checksum(s) also failed.
+Msg.Checksum.UploadAborted = The changes were NOT uploaded to the emulator.
+Msg.Checksum.SaveContinued = The file was saved, but one or more checksums are not up to date.
+Msg.Checksum.UploadFailedStatus = Upload canceled
+
+# ==========================================================================
+# ADX Editor — Dialog Strings
+# ==========================================================================
+Dlg.ADXEditor.Caption = ADX Editor
+Dlg.ADXEditor.Save = Save
+Dlg.ADXEditor.Cancel = Cancel
+Dlg.ADXEditor.SaveAs = Save As...
+Dlg.ADXEditor.AddNewItem = Add New Item
+Dlg.ADXEditor.Delete = Delete
+Dlg.ADXEditor.MakeLocalCopy = Make Local Copy
+Dlg.ADXHeader.Encrypt = Encrypt File
+Dlg.ADXCmdChooser.Caption = Command Type Chooser...
+Dlg.ADXCmdChooser.OK = OK
+Dlg.ADXCmdChooser.Cancel = Cancel
+
+# ==========================================================================
+# ADX Editor — MessageBox Strings
+# ==========================================================================
+Msg.ADX.DefModifiedSave = Definition modified. Save?
+Msg.ADX.Modified = ADX Modified
+Msg.ADX.InvalidItemData = Invalid Item Data!
+Msg.ADX.MaxPortsReached = Maximum number of port definitions reached.
+Msg.ADX.PortLimit = Port Limit
+
+
+# ==========================================================================
+# ADXEditor — Static Control Labels (auto-generated)
+# ==========================================================================
+# IDD_ADXBITMASKEDITOR_GEN
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenTitleStat = Title
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenDescStat = Description
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenUniqueidStat = Unique ID
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenPacketoffsetStat = Packet Offset (H | D)
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenSrcdatasizeStat = Source Data Size
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenOperationGbStat = Operation
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenDisplayontrueStat = Display on TRUE
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenDisplayonfalseStat = Display on FALSE
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenBitwiseoperationStat = Bitwise Operation
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenOperandStat = Operand
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenResulttotestStat = Result to Test
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenOperationDescStat = If DATA <operation> OPERAND equals RESULT then TRUE, else FALSE
+Dlg.ADX.AdxbitmaskeditorGen.AdxbitmaskeditorGenCmdassocStat = Command Association
+# IDD_ADXCMDLSNPACKET_GEN
+Dlg.ADX.AdxcmdlsnpacketGen.AdxcmdlsnpacketGenTitleStat = Title
+Dlg.ADX.AdxcmdlsnpacketGen.AdxcmdlsnpacketGenDescStat = Description
+Dlg.ADX.AdxcmdlsnpacketGen.AdxcmdlsnpacketGenUniqueidStat = Unique ID
+Dlg.ADX.AdxcmdlsnpacketGen.AdxcmdlsnpacketGenHeaderbytestringStat = Header Byte string (space delimited hex bytes, i.e. F0 57 29)
+Dlg.ADX.AdxcmdlsnpacketGen.AdxcmdlsnpacketGenTimeoutStat = Timeout (ms)
+Dlg.ADX.AdxcmdlsnpacketGen.AdxcmdlsnpacketGenBodysizeStat = Body Size (Dec)
+Dlg.ADX.AdxcmdlsnpacketGen.AdxcmdlsnpacketGenPayloadoffsetStat = Payload Offset (Dec)
+Dlg.ADX.AdxcmdlsnpacketGen.AdxcmdlsnpacketGenPayloadsizeStat = Payload Size (Dec)
+Dlg.ADX.AdxcmdlsnpacketGen.AdxcmdlsnpacketGenFooterbytestringStat = Footer Byte string (space delimited hex bytes, i.e. F0 57 29)
+Dlg.ADX.AdxcmdlsnpacketGen.AdxcmdlsnpacketGenPackettypeStat = Packet Type
+Dlg.ADX.AdxcmdlsnpacketGen.AdxcmdlsnpacketGenBaudStat = Baud (0 = default)
+# IDD_ADXCMDLSNSILENCE_GEN
+Dlg.ADX.AdxcmdlsnsilenceGen.AdxcmdlsnsilenceGenTitleStat = Title
+Dlg.ADX.AdxcmdlsnsilenceGen.AdxcmdlsnsilenceGenDescStat = Description
+Dlg.ADX.AdxcmdlsnsilenceGen.AdxcmdlsnsilenceGenUniqueidStat = Unique ID
+Dlg.ADX.AdxcmdlsnsilenceGen.AdxcmdlsnsilenceGenSilencelengthStat = Silence Length (ms)
+Dlg.ADX.AdxcmdlsnsilenceGen.AdxcmdlsnsilenceGenTimeoutStat = Timeout (ms)
+Dlg.ADX.AdxcmdlsnsilenceGen.AdxcmdlsnsilenceGenBaudStat = Baud (0 = default)
+# IDD_ADXCMDMACRO_GEN
+Dlg.ADX.AdxcmdmacroGen.AdxcmdmacroGenTitleStat = Title
+Dlg.ADX.AdxcmdmacroGen.AdxcmdmacroGenDescStat = Description
+Dlg.ADX.AdxcmdmacroGen.AdxcmdmacroGenUniqueidStat = Unique ID
+Dlg.ADX.AdxcmdmacroGen.AdxcmdmacroGenMacrorepeatcountStat = Macro Repeat Count
+Dlg.ADX.AdxcmdmacroGen.AdxcmdmacroGenEntryparametersGbStat = Entry Parameters
+Dlg.ADX.AdxcmdmacroGen.AdxcmdmacroGenEntryrepeatcountStat = Entry Repeat Count
+Dlg.ADX.AdxcmdmacroGen.AdxcmdmacroGenManuallysendableStat = Manually Sendable
+# IDD_ADXCMDSNDCOMMAND_GEN
+Dlg.ADX.AdxcmdsndcommandGen.AdxcmdsndcommandGenTitleStat = Title
+Dlg.ADX.AdxcmdsndcommandGen.AdxcmdsndcommandGenDescStat = Description
+Dlg.ADX.AdxcmdsndcommandGen.AdxcmdsndcommandGenUniqueidStat = Unique ID
+Dlg.ADX.AdxcmdsndcommandGen.AdxcmdsndcommandGenHexcmdstringStat = Hex cmd string (e.g. 89 0F A2)
+Dlg.ADX.AdxcmdsndcommandGen.AdxcmdsndcommandGenChecksumStat = Checksum
+Dlg.ADX.AdxcmdsndcommandGen.AdxcmdsndcommandGenBaudStat = Baud (0 = default)
+Dlg.ADX.AdxcmdsndcommandGen.AdxcmdsndcommandGenManuallysendableStat = Manually Sendable
+Dlg.ADX.AdxcmdsndcommandGen.AdxcmdsndcommandGenAsciistringStat = ASCII string
+Dlg.ADX.AdxcmdsndcommandGen.AdxcmdsndcommandGenPurgebeforesendingStat = Purge Before Sending
+# IDD_ADXCMDSCRIPT_GEN (standalone Script command)
+Dlg.ADX.AdxScriptGen.TitleStat = Title
+Dlg.ADX.AdxScriptGen.UniqueidStat = Unique ID
+Dlg.ADX.AdxScriptGen.DescStat = Description
+Dlg.ADX.AdxScriptGen.ScriptStat = Script
+Dlg.ADX.AdxScriptGen.CheckSyntax = Check Syntax
+Dlg.ADX.AdxScriptGen.RefStat = Quick reference
+# IDD_ADXCMDSNDCOMMAND_SCRIPT (on-send script tab)
+Dlg.ADX.AdxSndScript.Help = Runs before the command is sent. Use set_param("Label", value) to fill [Label] fields without prompting (macroiter is the current repeat).
+Dlg.ADX.AdxSndScript.CheckSyntax = Check Syntax
+Dlg.ADX.AdxSndScript.RefStat = Quick reference
+# IDD_ADXCMDLSNPACKET_SCRIPT (on-reply script tab)
+Dlg.ADX.AdxLsnScript.Help = Runs after a packet is received. The payload is available as the "reply" buffer (replylen bytes); append it to a named buffer.
+Dlg.ADX.AdxLsnScript.CheckSyntax = Check Syntax
+Dlg.ADX.AdxLsnScript.RefStat = Quick reference
+# IDD_ADXVALUEEDITOR_SCRIPT (display/format script tab)
+Dlg.ADX.AdxValScript.Help = Runs after this Value's equation. Build text with text_append*/dtc_format, then call set_text() to publish it (falls back to normal formatting otherwise).
+Dlg.ADX.AdxValScript.CheckSyntax = Check Syntax
+Dlg.ADX.AdxValScript.RefStat = Quick reference
+# IDD_ADXCMDTRIGGER_GEN
+Dlg.ADX.AdxcmdtriggerGen.AdxcmdtriggerGenTitleStat = Title
+Dlg.ADX.AdxcmdtriggerGen.AdxcmdtriggerGenDescStat = Description
+Dlg.ADX.AdxcmdtriggerGen.AdxcmdtriggerGenUniqueidStat = Unique ID
+Dlg.ADX.AdxcmdtriggerGen.AdxcmdtriggerGenTriggertypesStat = Trigger Types (Ctrl + Click for multi)
+# IDD_ADXDASHBOARDEDITOR_GEN
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardeditorGenTitleStat = Title
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardeditorGenDescStat = Description
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardeditorGenUniqueidStat = Unique ID
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardeditorGenLeftStat = Left
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardeditorGenGaugelocationGbStat = Gauge Location (%)
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardeditorGenTopStat = Top
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardeditorGenBottomStat = Bottom
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardeditorGenRightStat = Right
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardeditorGenGaugepropertiesGbStat = Gauge Properties
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardeditorGenBackgroundcolorStat = Background Color
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardKeepaspect = Keep aspect ratio
+Dlg.ADX.AdxdashboardeditorGen.AdxdashboardeditorGenNeedlearcStat = Needle Arc (Deg)
+# IDD_ADXHEADEREDITOR
+Dlg.ADX.Adxheadereditor.AdxheadereditorAuthorStat = Author
+Dlg.ADX.Adxheadereditor.AdxheadereditorVersionStat = Version
+Dlg.ADX.Adxheadereditor.AdxheadereditorDescStat = Description
+Dlg.ADX.Adxheadereditor.AdxheadereditorConnectioncommandStat = Connection Command
+Dlg.ADX.Adxheadereditor.AdxheadereditorMonitorcommandStat = Monitor Command
+Dlg.ADX.Adxheadereditor.AdxheadereditorDisconnectcommandStat = Disconnect Command
+Dlg.ADX.Adxheadereditor.AdxheadereditorOpenpasswordStat = Open Password (Opt.)
+Dlg.ADX.Adxheadereditor.AdxheadereditorEditpasswordStat = Edit Password (Opt.)
+Dlg.ADX.Adxheadereditor.AdxheadereditorPausecommandStat = Pause Command
+Dlg.ADX.Adxheadereditor.AdxheadereditorUnpausecommandStat = Unpause Command
+# IDD_ADXHEADEREDITORTAB2
+Dlg.ADX.Adxheadereditortab2.Adxheadereditortab2PluginsGbStat = Required and Optional Plug-Ins
+Dlg.ADX.Adxheadereditortab2.Adxheadereditortab2NewitemdefaultsGbStat = New ADX Item Defaults
+Dlg.ADX.Adxheadereditortab2.Adxheadereditortab2SizeStat = Size
+Dlg.ADX.Adxheadereditortab2.Adxheadereditortab2OutputtypeStat = Output Type
+Dlg.ADX.Adxheadereditortab2.Adxheadereditortab2SigdigitsStat = Significant Digits
+Dlg.ADX.Adxheadereditortab2.ChannelsGbStat = Data Channels
+Dlg.ADX.Adxheadereditortab2.ChannelsSelect = Select Data Channels...
+Dlg.ADX.Adxheadereditortab2.ChannelsEnable = Use data channels
+Dlg.ADX.Adxheadereditortab2.ChannelsDisabled = (disabled)
+Dlg.ADX.Adxheadereditortab2.NoChannels = No plug-in data channels are used.
+Dlg.ADX.Adxheadereditortab2.ChannelCount = %u channel(s) from %s
+Dlg.ADX.Adxheadereditortab2.ChannelsUnavailable = Data channels can only be chosen when this editor is opened from TunerPro.
+# IDD_ADXHEADEREDITOR_PORTS
+Dlg.ADX.AdxheadereditorPorts.AdxheadereditorPortsStat = Define named ports with unique serial settings. Commands can be associated with a specific port.
+
+Dlg.ADX.AdxheadereditorIncludes.IncStat = Included files (live references, re-read every time this ADX opens)
+Dlg.ADX.AdxheadereditorIncludes.MergedStat = Merged files (content copied into this ADX; remembered so merging again updates it)
+Dlg.ADX.AdxheadereditorIncludes.Add = Add New
+Dlg.ADX.AdxheadereditorIncludes.Edit = Edit Selected
+Dlg.ADX.AdxheadereditorIncludes.Delete = Delete Selected
+Dlg.ADX.AdxheadereditorIncludes.MergedForget = Forget Selected
+Dlg.ADX.AdxheadereditorIncludes.OverrideStat = Local copies (changed copies of included items that hide the included original)
+Dlg.ADX.AdxheadereditorIncludes.OverrideSelect = Select in Tree
+Dlg.ADX.AdxheadereditorIncludes.OverrideRestore = Restore Original
+
+Dlg.ADX.AdxheaderIncData.PathStat = Path
+Dlg.ADX.AdxheaderIncData.FlagsGb = Import
+Dlg.ADX.AdxheaderIncData.NoteStat = Save keeps a live reference to this file. Merge Now copies the selected content into this ADX permanently; merging the same file again updates what it added instead of duplicating it.
+Dlg.ADX.AdxheaderIncData.Browse = Browse...
+Dlg.ADX.AdxheaderIncData.FlagObjects = Items (commands, values, bitmasks, lookups, lists, dashboards, monitors, trouble codes)
+Dlg.ADX.AdxheaderIncData.FlagPluginDeps = Plug-in dependencies
+Dlg.ADX.AdxheaderIncData.FlagChannelSets = Data channel sets (for ports this ADX has no set for)
+Dlg.ADX.AdxheaderIncData.Merge = Merge Now...
+Dlg.ADX.AdxheaderIncData.Save = Save
+Dlg.ADX.AdxheaderIncData.Cancel = Cancel
+
+Dlg.ADX.AdxMergePreview.Caption = Merge Preview
+Dlg.ADX.AdxMergePreview.SelAll = Select All
+Dlg.ADX.AdxMergePreview.SelNone = Select None
+Dlg.ADX.AdxMergePreview.Merge = Merge
+Dlg.ADX.AdxMergePreview.Cancel = Cancel
+
+Msg.ADX.Inc.Title = Include
+Msg.ADX.Inc.NoPath = Please specify a file to include.
+Msg.ADX.Inc.SelectFile = Select Include File...
+Msg.ADX.Inc.Warning = Some of the files this ADX includes could not be used:\n\n%s
+Msg.ADX.ViewOnly = included from another file - view only; Make Local Copy to change it
+Msg.ADX.LocalCopyFailed = This item could not be copied, so it can't be changed here.
+Msg.ADX.Override.Title = Local Copies
+Msg.ADX.Override.LineNoCopy = %s  (no local copy)
+Msg.ADX.Override.LineNoOriginal = %s  [%s]  (original not found in the included files)
+Msg.ADX.Override.NoCopy = This ADX has no local copy with that ID.
+Msg.ADX.Override.RestoreConfirm = Replace the local copy "%s" with the original from the included file?\n\nChanges made to the copy are lost.
+Msg.ADX.Override.RestoreFailed = The included files no longer have this item, so the local copy was kept.
+Msg.ADX.CantDeleteIncluded = This item comes from an included file, so it can't be deleted here. Edit the included file instead.
+Msg.ADX.Merge.Title = Merge
+Msg.ADX.Merge.NoPath = Please specify a file to merge.
+Msg.ADX.Merge.NoContent = Select at least one kind of content to merge.
+Msg.ADX.Merge.Failed = The merge could not be completed.
+Msg.ADX.Merge.NothingToMerge = The selected file has nothing to merge for the content types you selected.
+Msg.ADX.Merge.AlsoIncluded = "%s" is also included by this ADX as a live reference. Merging it as well would duplicate its content the next time this ADX is loaded. Delete the include first, or merge a different file.\n\nMerge anyway?
+Msg.ADX.Merge.ForgetConfirm = Forget the merge history for "%s"?\n\nThe merged content stays in this ADX, but merging that file again will add everything as new items.
+Msg.ADX.Merge.LedgerLine = %s  (%u items)
+Msg.ADX.Merge.Summary = Merging %s into this ADX: %u new, %u to overwrite, %u to re-add, %u that cannot be applied. Uncheck any item to leave it alone.
+Msg.ADX.Merge.Done = Merged %s into this ADX.
+Msg.ADX.Merge.ResultLine = \n%s: %u added, %u updated, %u skipped
+Msg.ADX.Merge.Kind.Object = Items
+Msg.ADX.Merge.Kind.PluginDep = Plug-in dependencies
+Msg.ADX.Merge.Kind.ChannelSet = Data channel sets
+Msg.ADX.Merge.Col.Type = Type
+Msg.ADX.Merge.Col.Name = Name
+Msg.ADX.Merge.Col.Action = Action
+Msg.ADX.Merge.Col.Details = Details
+Msg.ADX.Merge.Action.New = Add
+Msg.ADX.Merge.Action.Overwrite = Overwrite
+Msg.ADX.Merge.Action.Restore = Re-add
+Msg.ADX.Merge.Action.Conflict = Skip
+Msg.ADX.Merge.Detail.IDInUse = ID is used by an unrelated item here; a new ID will be assigned
+Msg.ADX.Merge.Detail.Overwrite = Replaces the item merged from this file before
+Msg.ADX.Merge.Detail.Restore = Merged before, but since deleted from this ADX
+Msg.ADX.Merge.Detail.Conflict = Type differs from the item it was merged into before
+Msg.ADX.Merge.Detail.ChannelConflict = This ADX already has a channel set for the port that the merge didn't make
+# IDD_ADXHISTOEDITOR_COLS
+Dlg.ADX.AdxhistoeditorCols.AdxhistoeditorColsColcountStat = Column Count
+Dlg.ADX.AdxhistoeditorCols.AdxhistoeditorColsMinStat = Min
+Dlg.ADX.AdxhistoeditorCols.AdxhistoeditorColsMaxStat = Max
+Dlg.ADX.AdxhistoeditorCols.AdxhistoeditorColsColumnobjectStat = Column (X) Object
+# IDD_ADXHISTOEDITOR_GEN
+Dlg.ADX.AdxhistoeditorGen.AdxhistoeditorGenTitleStat = Title
+Dlg.ADX.AdxhistoeditorGen.AdxhistoeditorGenDescStat = Description
+Dlg.ADX.AdxhistoeditorGen.AdxhistoeditorGenUniqueidStat = Unique ID
+Dlg.ADX.AdxhistoeditorGen.AdxhistoeditorGenHistorysizeStat = History Size (Samples)
+Dlg.ADX.AdxhistoeditorGen.AdxhistoeditorGenCommandassociationStat = Command Association
+Dlg.ADX.AdxhistoeditorGen.AdxhistoeditorGenOutputzobjectStat = Output (Z) Object
+Dlg.ADX.AdxhistoeditorGen.AdxhistoeditorGenGatetrackerStat = Gate State Tracker
+Dlg.ADX.AdxhistoeditorGen.AdxhistoeditorGenGatestateStat = Required State
+# IDD_ADXHISTOEDITOR_ROWS
+Dlg.ADX.AdxhistoeditorRows.AdxhistoeditorRowsRowcountStat = Row Count
+Dlg.ADX.AdxhistoeditorRows.AdxhistoeditorRowsMinStat = Min
+Dlg.ADX.AdxhistoeditorRows.AdxhistoeditorRowsMaxStat = Max
+Dlg.ADX.AdxhistoeditorRows.AdxhistoeditorRowsRowobjectStat = Row (Y) Object
+# IDD_ADXLISTVIEWEDITOR_GEN
+Dlg.ADX.AdxlistvieweditorGen.AdxlistvieweditorGenTitleStat = Title
+Dlg.ADX.AdxlistvieweditorGen.AdxlistvieweditorGenDescStat = Description
+Dlg.ADX.AdxlistvieweditorGen.AdxlistvieweditorGenUniqueidStat = Unique ID
+Dlg.ADX.AdxlistvieweditorGen.AdxlistvieweditorGenSelectionpropertiesGbStat = Selection Properties
+Dlg.ADX.AdxlistvieweditorGen.AdxlistvieweditorGenTextcolorStat = Text Color
+Dlg.ADX.AdxlistvieweditorGen.AdxlistvieweditorGenSeparatortextStat = Separator Text
+# IDD_ADXTROUBLECODESEDITOR_GEN
+Dlg.ADX.TroubleCodes.Title = Title
+Dlg.ADX.TroubleCodes.UniqueID = Unique ID
+Dlg.ADX.TroubleCodes.Desc = Description
+Dlg.ADX.TroubleCodes.Source = Codes come from
+Dlg.ADX.TroubleCodes.Port = Port
+Dlg.ADX.TroubleCodes.ClearCmd = Clear command
+Dlg.ADX.TroubleCodes.AddBitmasks = Add Bitmasks...
+Dlg.ADX.TroubleCodes.AddNumber = Add Code Value...
+Dlg.ADX.TroubleCodes.AddSAE = Add SAE Value...
+Dlg.ADX.TroubleCodes.AddDesc = Add Description
+Dlg.ADX.TroubleCodes.Remove = Remove
+Dlg.ADX.TroubleCodes.Up = Move Up
+Dlg.ADX.TroubleCodes.Down = Down
+Dlg.ADX.TroubleCodes.EntryGroup = Selected Entry
+Dlg.ADX.TroubleCodes.Code = Code
+Dlg.ADX.TroubleCodes.EntryDesc = Description
+Msg.ADX.TroubleCodes.SourceADX = Data in this definition
+Msg.ADX.TroubleCodes.SourcePlugin = The port's interface (plug-in diagnostics)
+Msg.ADX.TroubleCodes.DefaultPort = (Default port)
+Msg.ADX.TroubleCodes.NoClearCmd = (None)
+Msg.ADX.TroubleCodes.ColCode = Code
+Msg.ADX.TroubleCodes.ColFormat = Kind
+Msg.ADX.TroubleCodes.ColItem = Item
+Msg.ADX.TroubleCodes.ColDesc = Description
+Msg.ADX.TroubleCodes.FormatBit = Bit
+Msg.ADX.TroubleCodes.FormatNumber = Code value
+Msg.ADX.TroubleCodes.FormatSAE = SAE value
+Msg.ADX.TroubleCodes.FormatDesc = Description
+Msg.ADX.TroubleCodes.MissingItem = <missing item>
+Msg.ADX.TroubleCodes.NoID = No ID provided. Please specify a unique ID string.
+Msg.ADX.TroubleCodes.IDNotUnique = ID is not unique. Please specify a unique ID.
+Msg.ADX.TroubleCodes.NeedsCode = Entry %u needs a code.
+Msg.ADX.TroubleCodes.NeedsItem = Entry %u refers to an item that no longer exists. Remove it, or add the item again.
+Msg.ADX.TroubleCodes.NoCodeFound = The code couldn't be read from these bitmask titles, so their code is empty; type it in under Selected Entry:
+Dlg.ADX.StateTracker.Title = Title
+Dlg.ADX.StateTracker.UniqueID = Unique ID
+Dlg.ADX.StateTracker.Desc = Description
+Dlg.ADX.StateTracker.Default = When no state matches
+Dlg.ADX.StateTracker.AddState = Add State
+Dlg.ADX.StateTracker.RemoveState = Remove State
+Dlg.ADX.StateTracker.StateUp = Move Up
+Dlg.ADX.StateTracker.StateDown = Down
+Dlg.ADX.StateTracker.StateText = State text
+Dlg.ADX.StateTracker.AddCondition = Add Condition...
+Dlg.ADX.StateTracker.RemoveCondition = Remove Condition
+Dlg.ADX.StateTracker.ConditionGroup = Selected Condition
+Dlg.ADX.StateTracker.Above = Above
+Dlg.ADX.StateTracker.OrEqual = or equal to
+Dlg.ADX.StateTracker.Below = Below
+Dlg.ADX.StateTracker.BitmaskSet = Bitmask is set
+Dlg.ADX.StateTracker.BitmaskNotSet = Bitmask is not set
+Dlg.ADX.StateTracker.TextColor = Text color
+Dlg.ADX.StateTracker.BackColor = Back color
+Msg.ADX.StateTracker.ColStateText = Output
+Msg.ADX.StateTracker.ColConditionCount = Conditions
+Msg.ADX.StateTracker.ColItem = Item
+Msg.ADX.StateTracker.ColCondition = Condition
+Msg.ADX.StateTracker.MissingItem = <missing item>
+Msg.ADX.StateTracker.IsSet = is set
+Msg.ADX.StateTracker.IsNotSet = is not set
+Msg.ADX.StateTracker.And = and
+Msg.ADX.StateTracker.AnyValue = (any value)
+Msg.ADX.StateTracker.NoID = No ID provided. Please specify a unique ID string.
+Msg.ADX.StateTracker.IDNotUnique = ID is not unique. Please specify a unique ID.
+Msg.ADX.StateTracker.NeedsItem = Condition %u of state %u refers to an item that no longer exists. Remove it, or add the item again.
+Msg.ADX.StateTracker.NeedsRange = Condition %u of state %u needs a lower or upper limit.
+Msg.ADX.StateTracker.BadRange = Condition %u of state %u has a lower limit above its upper limit.
+Msg.ADX.StateTracker.TreeRoot = State Trackers
+# IDD_ADXLOOKUPEDITOR_GEN
+Dlg.ADX.AdxlookupeditorGen.AdxlookupeditorGenTitleStat = Title
+Dlg.ADX.AdxlookupeditorGen.AdxlookupeditorGenDescStat = Description
+Dlg.ADX.AdxlookupeditorGen.AdxlookupeditorGenUniqueidStat = Unique ID
+Dlg.ADX.AdxlookupeditorGen.AdxlookupeditorGenInputtypeStat = Input Type
+Dlg.ADX.AdxlookupeditorGen.AdxlookupeditorGenOutputtypeStat = Output Type
+Dlg.ADX.AdxlookupeditorGen.AdxlookupeditorGenLookupmodeStat = Lookup mode
+Dlg.ADX.AdxlookupeditorGen.AdxlookupeditorGenInputStat = Input
+Dlg.ADX.AdxlookupeditorGen.AdxlookupeditorGenOutputStat = Output
+Dlg.ADX.AdxlookupeditorGen.AdxlookupeditorGenTableentryGbStat = Table Entry
+# IDD_ADXMONITOREDITOR_GEN
+Dlg.ADX.AdxmonitoreditorGen.AdxmonitoreditorGenTitleStat = Title
+Dlg.ADX.AdxmonitoreditorGen.AdxmonitoreditorGenDescStat = Description
+Dlg.ADX.AdxmonitoreditorGen.AdxmonitoreditorGenUniqueidStat = Unique ID
+Dlg.ADX.AdxmonitoreditorGen.AdxmonitoreditorGenItemtodisplayStat = Item To Display
+Dlg.ADX.AdxmonitoreditorGen.AdxmonitoreditorGenSelectedmonitorseriespropertiesGbStat = Selected Monitor Series Properties
+Dlg.ADX.AdxmonitoreditorGen.AdxmonitoreditorGenLinewidthStat = Line Width (Pixels)
+Dlg.ADX.AdxmonitoreditorGen.AdxmonitoreditorGenBackgroundcolorStat = Background Color
+Dlg.ADX.AdxmonitoreditorGen.AdxmonitoreditorGenPlotbackgroundcolorStat = Plot Background Color
+Dlg.ADX.AdxmonitoreditorGen.AdxmonitoreditorGenTitlecolorStat = Title Color
+Dlg.ADX.AdxmonitoreditorGen.AdxmonitoreditorGenPlotoutlinecolorStat = Plot Outline Color
+Dlg.ADX.AdxmonitoreditorGen.AdxmonitoreditorGenTimeaxiscolorStat = Time Axis Color
+# IDD_ADXVALUEEDITOR_CONV
+Dlg.ADX.AdxvalueeditorConv.AdxvalueeditorConvEquationStat = Equation
+Dlg.ADX.AdxvalueeditorConv.AdxvalueeditorConvArgumentsStat = Arguments
+Dlg.ADX.AdxvalueeditorConv.AdxvalueeditorConvArgumentparametersGbStat = Argument Parameters
+Dlg.ADX.AdxvalueeditorConv.AdxvalueeditorConvArgumenttypeStat = Argument Type
+Dlg.ADX.AdxvalueeditorConv.AdxvalueeditorConvLinkedobjectidStat = Linked Object ID
+Dlg.ADX.AdxvalueeditorConv.AdxvalueeditorConvOutputformatStat = Output Format
+Dlg.ADX.AdxvalueeditorConv.AdxvalueeditorConvOutputdigitsStat = Output Digits
+Dlg.ADX.AdxvalueeditorConv.AdxvalueeditorConvLookuptableStat = Lookup Table
+# IDD_ADXVALUEEDITOR_GEN
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenTitleStat = Title
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenDescStat = Description
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenUniqueidStat = Unique ID
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenUnitsdisplayStat = Units Display
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenPacketoffsetStat = Packet Offset (H | D)
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenSourcedatasizeStat = Source Data Size
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenRangelowStat = Range Low
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenRangehighStat = Range High
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenAlarmlowStat = Alarm Low
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenAlarmhighStat = Alarm High
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenCommandassociationStat = Command Association
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenDatatypeStat = Data Type
+Dlg.ADX.AdxvalueeditorGen.AdxvalueeditorGenStockunitsStat = Stock Units
+Dlg.ADX.AdxvalueeditorGen.DataChannelStat = Data Channel
+Dlg.ADX.AdxvalueeditorGen.ChannelNone = <None>
+# IDD_PORTDEF_EDITOR
+Dlg.ADX.PortdefEditor.PortdefEditorPortidStat = Port ID
+Dlg.ADX.PortdefEditor.PortdefEditorTitleStat = Title
+Dlg.ADX.PortdefEditor.PortdefEditorBaudrateStat = Baud Rate
+Dlg.ADX.PortdefEditor.PortdefEditorParityStat = Parity
+Dlg.ADX.PortdefEditor.PortdefEditorStopbitsStat = Stop Bits
+Dlg.ADX.PortdefEditor.PortdefEditorBytesizeStat = Byte Size (Bits)
+Dlg.ADX.PortdefEditor.PortdefEditorDefpluginStat = Default DA Plug-in
+Dlg.ADX.PortdefEditor.DefPluginNone = (None)
+Dlg.ADX.PortdefEditor.DefPluginNotInstalled = Not installed
+Dlg.ADX.PortdefEditor.PortdefEditorConnectcmdStat = Connect Command
+Dlg.ADX.PortdefEditor.PortdefEditorMonitorcmdStat = Monitor Command
+Dlg.ADX.PortdefEditor.PortdefEditorDisconnectcmdStat = Disconnect Command
+Dlg.ADX.PortdefEditor.PortdefEditorPausecmdStat = Pause Command
+Dlg.ADX.PortdefEditor.PortdefEditorUnpausecmdStat = Unpause Command
+Dlg.ADX.PortdefEditor.EventCmdUseDefault = <Use ADX Default>
+
+# ==========================================================================
+# PromIO — Static Control Labels (auto-generated)
+# ==========================================================================
+# IDD_PROM_IO
+Dlg.PromIO.PromIo.PromioSupportedchipsStat = Supported Chips
+Dlg.PromIO.PromIo.PromioChipaddrGb = Chip Addressing
+Dlg.PromIO.PromIo.PromioChipaddrStartStat = Start Address in Hex
+Dlg.PromIO.PromIo.PromioChipaddrEndStat = End Address in Hex
+Dlg.PromIO.PromIo.PromioBufaddrGb = Buffer Addressing
+Dlg.PromIO.PromIo.PromioBufaddrStartStat = Start Address in Hex
+Dlg.PromIO.PromIo.PromioBufaddrEndStat = End Address in Hex
+Dlg.PromIO.PromIo.PromioProgressStat = Progress...
+
+# ==========================================================================
+# ScannerProModule — Static Control Labels (auto-generated)
+# ==========================================================================
+# IDD_DATALOGEXPORTER
+Dlg.ScannerProModule.Datalogexporter.DatalogexporterItemsAvailableStat = Items Available to Export:
+Dlg.ScannerProModule.Datalogexporter.DatalogexporterExportItemsStat = Export These Items:
+Dlg.ScannerProModule.Datalogexporter.DatalogexporterExportFileTypeStat = Export File Type
+Dlg.ScannerProModule.Datalogexporter.DatalogexporterLogToExportStat = Log to Export:
+# IDD_HISTOGRAMS
+Dlg.ScannerProModule.Histograms.HistogramsHistorytableStat = History Table
+Dlg.ScannerProModule.Histograms.HistogramsViewStat = View
+
+# ==========================================================================
+# TunerPro — Static Control Labels (auto-generated)
+# ==========================================================================
+# IDD_PORT_ASSIGNMENT
+Dlg.PortAssignment.PortAssignmentStat = Select a port above to assign a plugin and COM port. Leave plugin or COM port unassigned to skip the port for this session.
+
+# ==========================================================================
+# XDFEditor — Static Control Labels (auto-generated)
+# ==========================================================================
+# IDD_XDF_BULK_EDIT
+Dlg.XDF.XdfBulkEdit.XdfBulkEditStat = Apply the following changes to all items in the XDF:
+Dlg.XDF.XdfBulkEdit.XdfBulkEditOffsetStat = +/- decimal integers allowed
+# IDD_XDF_CONST_ED_ALDL
+Dlg.XDF.XdfConstEdAldl.XdfConstEdAldlCurrdaStat = Currently Linked DA Item:
+Dlg.XDF.XdfConstEdAldl.XdfConstEdAldlLinkmodeStat = Link Mode
+# IDD_XDF_CONST_ED_GEN
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenVislvlStat = Visibility Level
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenCatcStat = Category C
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenTitleStat = Title
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenDescStat = Description
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenSizeStat = Size
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenAddrStat = Address (Hex)
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenOuttypeStat = Output Type
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenCataStat = Category A
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenCatbStat = Category B
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenDtypeStat = Data Type
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenUnitsStat = Stock Units
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenUnitsovrdStat = Units Override
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenFileaddrStat = File Address
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenFinestepStat = Fine Step
+Dlg.XDF.XdfConstEdGen.XdfConstEdGenCoarsestepStat = Coarse Step
+# IDD_XDF_CONST_ED_VALUELOOKUP
+Dlg.XDF.XdfConstEdValuelookup.XdfConstEdValuelookupValueStat = Value:
+Dlg.XDF.XdfConstEdValuelookup.XdfConstEdValuelookupStringStat = String:
+Dlg.XDF.XdfConstEdValuelookup.XdfConstEdValuelookupGlobalStat = Global Lookup:
+# IDD_XDF_EDIT_LOOKUP
+Dlg.XDF.XdfEditLookup.XdfEditLookupNameStat = Name:
+Dlg.XDF.XdfEditLookup.XdfEditLookupValueStat = Value:
+Dlg.XDF.XdfEditLookup.XdfEditLookupStringStat = String:
+# IDD_XDF_ED_GEN_CONV
+Dlg.XDF.XdfEdGenConv.XdfEdGenConvExprStat = Expression
+Dlg.XDF.XdfEdGenConv.XdfEdGenConvVardefGb = Variable Definition
+Dlg.XDF.XdfEdGenConv.XdfEdGenConvVardefVariablesStat = Variables
+Dlg.XDF.XdfEdGenConv.XdfEdGenConvVardefVartypeStat = Variable Type
+Dlg.XDF.XdfEdGenConv.XdfEdGenConvVardefAddressStat = Address
+Dlg.XDF.XdfEdGenConv.XdfEdGenConvVardefLinkeditemStat = Linked Item
+Dlg.XDF.XdfEdGenConv.XdfEdGenConvVardefRowStat = Row
+Dlg.XDF.XdfEdGenConv.XdfEdGenConvVardefColumnStat = Column
+# IDD_XDF_FLAG_ED_ALDL
+Dlg.XDF.XdfFlagEdAldl.XdfFlagEdAldlDaassocStat = DA Association (Not Implemented Yet)
+# IDD_XDF_FLAG_ED_GEN
+Dlg.XDF.XdfFlagEdGen.XdfFlagEdGenTitleStat = Title
+Dlg.XDF.XdfFlagEdGen.XdfFlagEdGenDescStat = Description
+Dlg.XDF.XdfFlagEdGen.XdfFlagEdGenAddrStat = Address (Hex)
+Dlg.XDF.XdfFlagEdGen.XdfFlagEdGenBitnumStat = Bit Number
+Dlg.XDF.XdfFlagEdGen.XdfFlagEdGenVislvlStat = Visibility Level
+Dlg.XDF.XdfFlagEdGen.XdfFlagEdGenCataStat = Category A
+Dlg.XDF.XdfFlagEdGen.XdfFlagEdGenCatbStat = Category B
+Dlg.XDF.XdfFlagEdGen.XdfFlagEdGenSrcdatasizeStat = Src Data Size
+Dlg.XDF.XdfFlagEdGen.XdfFlagEdGenCatcStat = Category C
+Dlg.XDF.XdfFlagEdGen.XdfFlagEdGenFileaddrStat = File Address
+# IDD_XDF_FUNC_ED_GEN
+Dlg.XDF.XdfFuncEdGen.XdfFuncEdGenTitleStat = Title
+Dlg.XDF.XdfFuncEdGen.XdfFuncEdGenDescStat = Description
+Dlg.XDF.XdfFuncEdGen.XdfFuncEdGenNumpointsStat = Number of Points
+Dlg.XDF.XdfFuncEdGen.XdfFuncEdGenCataStat = Category A
+Dlg.XDF.XdfFuncEdGen.XdfFuncEdGenCatbStat = Category B
+Dlg.XDF.XdfFuncEdGen.XdfFuncEdGenVislvlStat = Visibility Level
+Dlg.XDF.XdfFuncEdGen.XdfFuncEdGenCatcStat = Category C
+# IDD_XDF_FUNC_ED_X
+Dlg.XDF.XdfFuncEdX.XdfFuncEdXXaddrStat = X Address
+Dlg.XDF.XdfFuncEdX.XdfFuncEdXAddrstepStat = Address Step
+Dlg.XDF.XdfFuncEdX.XdfFuncEdXXunitsStat = X Units
+Dlg.XDF.XdfFuncEdX.XdfFuncEdXDatasizeStat = X Data Size
+Dlg.XDF.XdfFuncEdX.XdfFuncEdXSigdigitsStat = Significant Digits
+Dlg.XDF.XdfFuncEdX.XdfFuncEdXOuttypeStat = Output Type
+Dlg.XDF.XdfFuncEdX.XdfFuncEdXFileaddrStat = X File Address
+Dlg.XDF.XdfFuncEdX.XdfFuncEdXFinestepStat = Fine Step
+Dlg.XDF.XdfFuncEdX.XdfFuncEdXCoarsestepStat = Coarse Step
+# IDD_XDF_FUNC_ED_Y
+Dlg.XDF.XdfFuncEdY.XdfFuncEdYYaddrStat = Y Address
+Dlg.XDF.XdfFuncEdY.XdfFuncEdYAddrstepStat = Address Step
+Dlg.XDF.XdfFuncEdY.XdfFuncEdYYunitsStat = Y Units
+Dlg.XDF.XdfFuncEdY.XdfFuncEdYDatasizeStat = Y Data Size
+Dlg.XDF.XdfFuncEdY.XdfFuncEdYSigdigitsStat = Significant Digits
+Dlg.XDF.XdfFuncEdY.XdfFuncEdYOuttypeStat = Output Type
+Dlg.XDF.XdfFuncEdY.XdfFuncEdYFileaddrStat = Y File Address
+Dlg.XDF.XdfFuncEdY.XdfFuncEdYFinestepStat = Fine Step
+Dlg.XDF.XdfFuncEdY.XdfFuncEdYCoarsestepStat = Coarse Step
+# IDD_XDF_HEADER_ED_ALDL
+Dlg.XDF.XdfHeaderEdAldl.XdfHeaderEdAldlDadefStat = DA Definition File to link explicitly to this XDF
+Dlg.XDF.XdfHeaderEdAldl.XdfHeaderEdAldlImplicitStat = ADX and XDF linking can be implicit or explicit. Implicit ADX links are resolved by matching the data type and stock units for each ADX and XDF item.
+Dlg.XDF.XdfHeaderEdAldl.XdfHeaderEdAldlExplicitStat = Specify an explicit ADX link for this XDF to ensure explicitly linked ADX && XDF items are resolved.
+# IDD_XDF_HEADER_ED_CS_DATA
+Dlg.XDF.XdfHeaderEdCsData.XdfHeaderEdCsDataTitleStat = Title
+Dlg.XDF.XdfHeaderEdCsData.XdfHeaderEdCsDataDatastartStat = Data Start Address
+Dlg.XDF.XdfHeaderEdCsData.XdfHeaderEdCsDataDataendStat = Data End Address
+Dlg.XDF.XdfHeaderEdCsData.XdfHeaderEdCsDataStoreaddrStat = Store Address
+Dlg.XDF.XdfHeaderEdCsData.XdfHeaderEdCsDataStoresizeStat = Store Size
+Dlg.XDF.XdfHeaderEdCsData.XdfHeaderEdCsDataCalcStat = Calculator
+Dlg.XDF.XdfHeaderEdCsData.XdfHeaderEdCsDataDatasizeStat = Data Size
+Dlg.XDF.XdfHeaderEdCsData.XdfHeaderEdCsDataPluginStat = Plug-in Module
+# IDD_XDF_HEADER_ED_GEN
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenTitleStat = Title
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenDescStat = Description
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenAuthorStat = Author
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenVersionStat = XDF Version
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenBinsizeStat = Bin Size (Hex)
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenBaseoffsetStat = Base Offset (Hex)
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenNewitemdefGb = New XDF Item Defaults
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenSizeStat = Size
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenOutputtypeStat = Output Type
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenSigdigitsStat = Significant Digits
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenOpenpassStat = Open Password (Optional)
+Dlg.XDF.XdfHeaderEdGen.XdfHeaderEdGenEditpassStat = XDF Edit Password (Optional)
+# IDD_XDF_HEADER_ED_SYNCGROUPS
+Dlg.XDF.XdfHeaderEdSyncgroups.XdfHeaderEdSyncgroupsGroupitemsGb = Group Items
+Dlg.XDF.XdfHeaderEdSyncgroups.XdfHeaderEdSyncgroupsGroupnameStat = Group Name
+
+Dlg.XDF.XdfHeaderEdIncData.XdfHeaderEdIncDataPathStat = Path
+Dlg.XDF.XdfHeaderEdIncData.XdfHeaderEdIncDataFlagsGb = Import
+Dlg.XDF.XdfHeaderEdIncData.XdfHeaderEdIncDataNoteStat = Save keeps a live reference to this file. Merge Now copies the selected content into this XDF permanently; merging the same file again updates what it added instead of duplicating it.
+Dlg.XDF.XdfHeaderEdIncData.XdfHeaderEdIncDataMerge = Merge Now...
+# IDD_XDF_HEADER_ED_INCLUDES
+Dlg.XDF.XdfHeaderEdIncludes.XdfHeaderEdIncludesIncStat = Included files (live references, re-read every time this XDF opens)
+Dlg.XDF.XdfHeaderEdIncludes.XdfHeaderEdIncludesMergedStat = Merged files (content copied into this XDF; remembered so merging again updates it)
+Dlg.XDF.XdfHeaderEdIncludes.XdfHeaderEdIncludesAdd = Add New
+Dlg.XDF.XdfHeaderEdIncludes.XdfHeaderEdIncludesEdit = Edit Selected
+Dlg.XDF.XdfHeaderEdIncludes.XdfHeaderEdIncludesDelete = Delete Selected
+Dlg.XDF.XdfHeaderEdIncludes.XdfHeaderEdIncludesMergedForget = Forget Selected
+# IDD_XDF_MERGE_PREVIEW
+Dlg.XDF.XdfMergePreview.Caption = Merge Preview
+Dlg.XDF.XdfMergePreview.SelAll = Select All
+Dlg.XDF.XdfMergePreview.SelNone = Select None
+Dlg.XDF.XdfMergePreview.Merge = Merge
+Dlg.XDF.XdfMergePreview.Cancel = Cancel
+# XDF merge messages
+Msg.XDF.Merge.Title = Merge
+Msg.XDF.Merge.NoPath = Please specify a file to merge.
+Msg.XDF.Merge.NoContent = Select at least one kind of content to merge.
+Msg.XDF.Include.Title = Included Item
+Msg.XDF.Include.MakeLocalCopyOne = This item comes from an included XDF, so it can't be changed as it is.\n\nMake a local copy of it in this XDF? The copy is saved with this XDF and replaces the included item here; the included file is not changed.
+Msg.XDF.Include.MakeLocalCopyMany = %u of these items come from included XDFs, so they can't be changed as they are.\n\nMake local copies of them in this XDF? The copies are saved with this XDF and replace the included items here; the included files are not changed.
+Msg.XDF.Include.CantDelete = This item comes from an included XDF, so it can't be deleted here.\n\nMake a local copy of it first (Edit Item) to change it, or remove the include in the XDF header.
+Msg.XDF.Include.BulkEdit = %u items come from included XDFs, so changes to them would not be saved.\n\nYes: make local copies of them and edit those too.\nNo: edit only this XDF's own items.\nCancel: don't edit anything.
+Msg.XDF.Override.Title = Local Copies
+Msg.XDF.Override.LineNoCopy = %s  (no local copy)
+Msg.XDF.Override.NotFound = not found in the included file
+Msg.XDF.Override.RestoreConfirm = Replace the local copy "%s" with the original from the included file?\n\nChanges made to the copy are lost.
+Msg.XDF.Override.RestoreFailed = The included file no longer has this item, so the local copy was kept.
+Dlg.XDF.XdfHeaderEdIncludes.XdfHeaderEdIncludesOverrideStat = Local copies (items from included files that were changed; the included original is hidden)
+Dlg.XDF.XdfHeaderEdIncludes.XdfHeaderEdIncludesOverrideSelect = Select in Tree
+Dlg.XDF.XdfHeaderEdIncludes.XdfHeaderEdIncludesOverrideRestore = Restore Original
+Msg.XDF.Merge.ReadOnly = This definition is read-only, so content cannot be merged into it.
+Msg.XDF.Merge.Failed = The merge could not be completed.
+Msg.XDF.Merge.NothingToMerge = The selected file has nothing to merge for the content types you selected.
+Msg.XDF.Merge.AlsoIncluded = "%s" is also included by this XDF as a live reference. Merging it as well would duplicate its content the next time this XDF is loaded. Delete the include first, or merge a different file.\n\nMerge anyway?
+Msg.XDF.Merge.ForgetConfirm = Forget the merge history for "%s"?\n\nThe merged content stays in this XDF, but merging that file again will add everything as new items instead of updating the ones it added before.
+Msg.XDF.Merge.LedgerLine = %s  (%u items)
+Msg.XDF.Merge.Summary = Merging %s into this XDF: %u new, %u to overwrite, %u to re-add, %u that cannot be applied. Categories are matched by name (%u in the file). Uncheck any item to leave it alone.
+Msg.XDF.Merge.Done = Merged %s into this XDF.
+Msg.XDF.Merge.ResultLine = \n%s: %u added, %u updated, %u skipped
+Msg.XDF.Merge.ResultCategories = \nCategories: %u added
+Msg.XDF.Merge.Kind.Object = Objects
+Msg.XDF.Merge.Kind.ValueLookup = Value lookups
+Msg.XDF.Merge.Kind.Region = Regions
+Msg.XDF.Merge.Kind.SyncGroup = Sync groups
+Msg.XDF.Merge.Col.Type = Type
+Msg.XDF.Merge.Col.Name = Name
+Msg.XDF.Merge.Col.Action = Action
+Msg.XDF.Merge.Col.Details = Details
+Msg.XDF.Merge.Action.New = Add
+Msg.XDF.Merge.Action.Overwrite = Overwrite
+Msg.XDF.Merge.Action.Restore = Re-add
+Msg.XDF.Merge.Action.Conflict = Skip
+Msg.XDF.Merge.Detail.IDInUse = ID is used by an unrelated item here; a new ID will be assigned
+Msg.XDF.Merge.Detail.NameInUse = Name is used by an unrelated item here; it will be renamed
+Msg.XDF.Merge.Detail.Overwrite = Replaces the item merged from this file before
+Msg.XDF.Merge.Detail.Restore = Merged before, but since deleted from this XDF
+Msg.XDF.Merge.Detail.Conflict = Type differs from the item it was merged into before
+# IDD_XDF_PATCH_ED_GEN
+Dlg.XDF.XdfPatchEdGen.XdfPatchEdGenVislvlStat = Visibility Level
+Dlg.XDF.XdfPatchEdGen.XdfPatchEdGenTitleStat = Title
+Dlg.XDF.XdfPatchEdGen.XdfPatchEdGenDescStat = Description
+Dlg.XDF.XdfPatchEdGen.XdfPatchEdGenCataStat = Category A
+Dlg.XDF.XdfPatchEdGen.XdfPatchEdGenCatbStat = Category B
+Dlg.XDF.XdfPatchEdGen.XdfPatchEdGenEntriesStat = Patch Entries:
+Dlg.XDF.XdfPatchEdGen.XdfPatchEdGenCatcStat = Category C
+# IDD_XDF_TABLE_ED_ALDL
+Dlg.XDF.XdfTableEdAldl.XdfTableEdAldlXdaStat = X Axis DA Link
+Dlg.XDF.XdfTableEdAldl.XdfTableEdAldlYdaStat = Y Axis DA Link
+Dlg.XDF.XdfTableEdAldl.XdfTableEdAldlXLinkmodeStat = Link Mode
+Dlg.XDF.XdfTableEdAldl.XdfTableEdAldlYLinkmodeStat = Link Mode
+# IDD_XDF_TABLE_ED_COL
+Dlg.XDF.XdfTableEdCol.XdfTableEdColNumcolsStat = Number of Columns
+Dlg.XDF.XdfTableEdCol.XdfTableEdColColunitsStat = Column Units
+Dlg.XDF.XdfTableEdCol.XdfTableEdColCollabeltypeStat = Column Label Type
+Dlg.XDF.XdfTableEdCol.XdfTableEdColPureintaxisGb = Pure Internal Axis Label Parameters
+Dlg.XDF.XdfTableEdCol.XdfTableEdColAddressStat = Address (Hex)
+Dlg.XDF.XdfTableEdCol.XdfTableEdColAddrstepStat = Address Step
+Dlg.XDF.XdfTableEdCol.XdfTableEdColDatasizeStat = Data Size
+Dlg.XDF.XdfTableEdCol.XdfTableEdColSigdigitsStat = Significant Digits
+Dlg.XDF.XdfTableEdCol.XdfTableEdColLabelsourceStat = Label Source
+Dlg.XDF.XdfTableEdCol.XdfTableEdColConversionStat = Conversion
+Dlg.XDF.XdfTableEdCol.XdfTableEdColScaleNormalizerGb = Scale/Normalizer Link
+Dlg.XDF.XdfTableEdCol.XdfTableEdColDatatypeStat = Data Type
+Dlg.XDF.XdfTableEdCol.XdfTableEdColStockunitsStat = Stock Units
+# IDD_XDF_TABLE_ED_GEN
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenVislvlStat = Visibility Level
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenTitleStat = Title
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenDescStat = Description
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenCelldatasizeStat = Cell Data Size
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenOutputtypeStat = Output Type
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenMajororderStat = Major Order
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenCellunitsStat = Cell Units
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenAddressStat = Address (Hex)
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenCataStat = Category A
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenCatbStat = Category B
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenMajorstrideStat = Major Stride (Bytes)
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenMinorstrideStat = Minor Stride (Bytes)
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenCatcStat = Category C
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenFileaddressStat = File Address
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenFinestepStat = Fine Step
+Dlg.XDF.XdfTableEdGen.XdfTableEdGenCoarsestepStat = Coarse Step
+# IDD_XDF_TABLE_ED_ROW
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowNumrowsStat = Number of Rows
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowRowunitsStat = Row Units
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowRowlabeltypeStat = Row Label Type
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowPureintaxisGb = Pure Internal Axis Label Parameters
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowLabelsourceStat = Label Source
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowAddressStat = Address (Hex)
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowAddrstepStat = Address Step
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowDatasizeStat = Data Size
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowSigdigitsStat = Significant Digits
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowConversionStat = Conversion
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowScaleNormalizerGb = Scale/Normalizer Link
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowDatatypeStat = Data Type
+Dlg.XDF.XdfTableEdRow.XdfTableEdRowStockunitsStat = Stock Units
+
+# ==========================================================================
+# ScannerProModule — Static Control Labels (additional)
+# ==========================================================================
+# IDD_MON_TOOLBAR
+Dlg.ScannerProModule.MonToolbar.MonToolbarTimerangeStat = Time Range
+
+# ==========================================================================
+# TPMoatesEmulatorPlugin — Static Control Labels
+# ==========================================================================
+# IDD_DATAACQ_CONFIG
+Dlg.TPMoatesEmulatorPlugin.DataacqConfig.DataacqConfigPorttypeStat = Port Type
+Dlg.TPMoatesEmulatorPlugin.DataacqConfig.DataacqConfigFallbackportStat = Fallback Port
+
+# IDD_ADXCMDSNDCOMMAND_PARAMS
+Dlg.ADX.AdxcmdsndcommandParams.AdxcmdsndcommandParamsHelpStat = Define values prompted from the user at send time. Place each one in the Hex cmd string (General tab) using its [Label] token, e.g. 80 40 [FuelFlow] 23
+Dlg.ADX.AdxcmdsndcommandParams.Add = Add...
+Dlg.ADX.AdxcmdsndcommandParams.Edit = Edit...
+Dlg.ADX.AdxcmdsndcommandParams.Remove = Remove
+
+# IDD_ADXSP_EDIT
+Dlg.ADX.AdxspEdit.Caption = Send Parameter
+Dlg.ADX.AdxspEdit.LabelStat = Label
+Dlg.ADX.AdxspEdit.SizeStat = Size (bits)
+Dlg.ADX.AdxspEdit.ByteorderGbStat = Byte order / sign
+Dlg.ADX.AdxspEdit.Lsbfirst = LSB first
+Dlg.ADX.AdxspEdit.Signed = Signed
+Dlg.ADX.AdxspEdit.EquationStat = Formula (raw = X)
+Dlg.ADX.AdxspEdit.UnitsStat = Units
+Dlg.ADX.AdxspEdit.DecimalsStat = Decimals
+Dlg.ADX.AdxspEdit.RangelowStat = Range low
+Dlg.ADX.AdxspEdit.RangehighStat = Range high
+Dlg.ADX.AdxspEdit.DefaultStat = Default value
+Dlg.ADX.AdxspEdit.OK = OK
+Dlg.ADX.AdxspEdit.Cancel = Cancel
+
+# --- Data Acquisition: prompted SendCommand values ---
+Dlg.DAPromptValues.Caption = Enter Command Values
+Dlg.DAPromptValues.Instruct = Enter values to send with this command:
+Dlg.DAPromptValues.OK = OK
+Dlg.DAPromptValues.Cancel = Cancel
+
+Dlg.TagProps.Caption = Tag Properties
+Dlg.TagProps.DescLbl = Description:
+Dlg.TagProps.StartLbl = First record:
+Dlg.TagProps.EndLbl = Last record:
+Dlg.TagProps.ColorLbl = Color:
+Dlg.TagProps.DefaultColor = Use default color
+Dlg.TagProps.ItemLbl = Applies to:
+Dlg.TagProps.NoItem = (Whole log - not tied to an item)
+Dlg.TagProps.OK = OK
+Dlg.TagProps.Cancel = Cancel
+
+Dlg.Tags.Caption = Log Tags
+Dlg.Tags.Add = Add...
+Dlg.Tags.Edit = Edit...
+Dlg.Tags.Delete = Delete
+Dlg.Tags.GoTo = Go To
+Dlg.Tags.Close = Close
+Dlg.Tags.ColNum = #
+Dlg.Tags.ColFirst = First
+Dlg.Tags.ColLast = Last
+Dlg.Tags.ColStartTime = Start
+Dlg.Tags.ColLength = Length
+Dlg.Tags.ColItem = Item
+Dlg.Tags.ColDesc = Description
+
+Msg.Tag.Started = Tag started
+Msg.Tag.Ended = Tag ended
+Msg.Tag.StatusRecording = Log Recording - TAG
+Msg.TE.Func.Offset = Offset (+/-)
+Msg.TE.Func.Multiply = Multiply
+Msg.TE.Func.Divide = Divide
+Msg.TE.Func.ScalePercent = Scale by %
+Msg.TE.Func.CopyFromCompare = Copy From Compare
+Msg.TE.Func.FillValue = Fill w/ Value
+Msg.TE.Func.Smooth = Smooth
+Msg.TE.Func.InterpX = Interpolate X
+Msg.TE.Func.InterpY = Interpolate Y
+Msg.TE.Func.InterpXY = Interpolate XY
+Msg.TE.Address = Address:
+Msg.TE.SelRange = Sel Range:
+Msg.TE.SelCount = Sel Count:
+Msg.TE.Min = Min:
+Msg.TE.Max = Max:
+Msg.TE.Avg = Avg:
+Msg.TE.Tip.Undo = Undo (Ctrl+Z)
+Msg.TE.Tip.Redo = Redo (Ctrl+Y)
+Menu.SC.RevertFromDisk = Revert From Disk
+Menu.SC.RevertTableFromDisk = Revert Table from Disk
+Menu.SC.RevertFunctionFromDisk = Revert Function from Disk
+Msg.Revert.Title = Revert From Disk
+Msg.Revert.Confirm = Revert "%s" to what is in the bin file on disk?\n\nYour changes to it will be discarded.
+Dock.ParamTree = Parameter Tree
+Dock.ParamSummary = Parameter Summary
+Dock.ParamComments = Parameter Comments
+Dock.DebugOutput = Debug Output
+Dock.Graph = Graph
+Dock.XdfProperties = XDF Properties
+Dock.Dashboards = Dashboards
+Dock.Lists = Lists
+Dock.HistoryTables = History Tables
+Dock.Monitors = Monitors
+Msg.Summary.Col.ItemName = Item Name
+Msg.Summary.Col.Location = Location
+Msg.Summary.Col.Hex = Hex
+Msg.Summary.Col.Calculated = Calculated
+Msg.Summary.Col.Adjust = Adjust
+Msg.Diff.Col.Address = Address
+Msg.Diff.Col.ItemTitle = Item Title
+Msg.Tag.StatusInTag = [Tag: %s]
+Msg.Tag.StatusInTagNoDesc = [Tag]
+Msg.Tag.TimeFmt = From %s to %s (%s)
+Msg.Tag.RangeInvalid = The first record must not be after the last record, and both must be within the log.
+Msg.Tag.ConfirmDelete = Delete the selected tag?
+Msg.Tag.SaveFailed = The tags could not be saved to the log file. The file may be open in another program.
+Msg.Toolbar.PrevTag = Previous Tag
+Msg.Toolbar.NextTag = Next Tag
+
+# ==========================================================================
+# Hex Editor - Menus (menu bar, context menus, status bar popups)
+# ==========================================================================
+Hex.Menu.File = &File
+Hex.Menu.Edit = &Edit
+Hex.Menu.Search = &Search
+Hex.Menu.View = &View
+Hex.Menu.Tools = &Tools
+Hex.Menu.View.Structures = Structures
+Hex.Menu.View.Bookmarks = &Bookmarks
+Hex.Ctx.HighlightAll = Highlight All &Occurrences
+Hex.Ctx.Bookmark = &Bookmark\tCtrl+B
+Hex.Ctx.DefineStructure = Define Structure Here\tCtrl+D
+Hex.Ctx.SelectAll = &Select All
+Hex.Menu.Edit.Copy = &Copy\tCtrl+C
+Hex.Menu.Edit.CopyAs = Copy &As...
+Hex.Menu.Edit.Cut = C&ut\tCtrl+X
+Hex.Menu.Edit.Delete = &Delete\tDel
+Hex.Menu.Edit.Paste = &Paste\tCtrl+V
+Hex.Menu.Edit.PasteSpecial = Paste &Special...
+Hex.Menu.Edit.Redo = &Redo\tCtrl+Y
+Hex.Menu.Edit.SelectAll = Select All\tCtrl+A
+Hex.Menu.Edit.SelectRange = Select &Range...
+Hex.Menu.Edit.Undo = &Undo\tCtrl+Z
+Hex.Menu.File.Close = &Close
+Hex.Menu.File.Revert = &Revert
+Hex.Menu.Search.Find = &Find...\tCtrl+F
+Hex.Menu.Search.FindNext = Find &Next\tF3
+Hex.Menu.Search.FindPrev = Find &Previous\tShift+F3
+Hex.Menu.Search.Goto = &Goto Offset...\tCtrl+G
+Hex.Menu.Search.RepeatGoto = Repeat G&oto\tF4
+Hex.Menu.Search.Replace = &Replace...\tCtrl+H
+Hex.Menu.Tools.Checksum = &Checksum...
+Hex.Menu.Tools.Compare = Com&pare...
+Hex.Menu.Tools.Fill = &Fill...\tCtrl+I
+Hex.Menu.Tools.Options = &Options...
+Hex.Menu.Tools.Reverse = &Reverse...
+Hex.Menu.Tools.Strings = &Strings...
+Hex.Menu.Tools.Transform = &Transform...
+Hex.Menu.View.Binary = &Binary
+Hex.Menu.View.Bookmarks.Add = Add &Bookmark\tCtrl+B
+Hex.Menu.View.Bookmarks.Remove = &Remove Bookmark
+Hex.Menu.View.Bookmarks.RemoveAll = Remove &All Highlights
+Hex.Menu.View.Bookmarks.ShowWindow = &Show Highlight Window
+Hex.Menu.View.Decimal = &Decimal
+Hex.Menu.View.Group16 = &16 Bit Word
+Hex.Menu.View.Group32 = &32 Bit Dword
+Hex.Menu.View.Group8 = &8 Bit Byte
+Hex.Menu.View.Hexadecimal = &Hexadecimal
+Hex.Menu.View.Octal = &Octal
+Hex.Menu.View.Structures.Define = Define Structure Here\tCtrl+D
+Hex.Menu.View.Structures.New = New Structure
+Hex.Menu.View.Structures.ShowAllTypes = Show AllTypes
+Hex.Menu.View.Structures.ShowTypeView = Show TypeView\tF6
+Hex.Menu.View.Toolbar = &Toolbar
+Hex.ModeMenu.Insert = &Insert
+Hex.ModeMenu.Overwrite = &Overwrite
+Hex.ModeMenu.ReadOnly = &Readonly
+Hex.StatusMenu.Decimal = &Decimal
+Hex.StatusMenu.Hexadecimal = &Hexadecimal
+Hex.TypeCtx.BigEndian = &Big Endian
+Hex.TypeCtx.HexDisplay = &Hexadecimal Display
+Hex.TypeCtx.Locate = &Locate in Source...
+Hex.TypeCtx.Properties = &Properties...
+Hex.ValueMenu.BigEndian = Big &Endian
+Hex.ValueMenu.Byte = &8 Bit Byte
+Hex.ValueMenu.Double = Double (64bit IEEE)
+Hex.ValueMenu.Dword = &32 Bit Dword
+Hex.ValueMenu.Float = &Float (32bit IEEE)
+Hex.ValueMenu.Hexadecimal = &Hexadecimal
+Hex.ValueMenu.Qword = &64 Bit Qword
+Hex.ValueMenu.Signed = &Signed
+Hex.ValueMenu.Word = &16 Bit Word
+
+# ==========================================================================
+# Hex Editor - Window, panels, toolbar, status bar
+# ==========================================================================
+Hex.Window.Title = Hex Editor - TunerPro
+Hex.Window.TitleFmt = Hex Editor - %s
+Hex.Window.BufferTab = (Buffer)
+Hex.Dock.Toolbar = Toolbar
+Hex.Dock.TypeView = TypeView
+Hex.Dock.AllTypes = All Types
+Hex.Dock.Bookmarks = Bookmarks
+Hex.Dock.Strings = Strings
+Hex.Toolbar.New = New
+Hex.Toolbar.Open = Open
+Hex.Toolbar.Save = Save
+Hex.Toolbar.Cut = Cut
+Hex.Toolbar.Copy = Copy
+Hex.Toolbar.Paste = Paste
+Hex.Toolbar.Undo = Undo
+Hex.Toolbar.Redo = Redo
+Hex.Toolbar.Find = Find
+Hex.Toolbar.Types = Types
+Hex.Toolbar.Marks = Marks
+Hex.Toolbar.Spawn = Spawn
+Hex.Toolbar.TypeViewButton = TypeView
+Hex.Toolbar.BookmarksButton = Bookmarks
+Hex.Status.Value =  Value: %s
+Hex.Status.CursorHex =  Cursor: %08I64X
+Hex.Status.CursorDec =  Cursor: %I64u
+Hex.Status.SelectionHex =  Selection: %08I64X - %08I64X
+Hex.Status.SelectionDec =  Selection: %I64u - %I64u
+Hex.Status.SizeHex =  0x%I64X bytes
+Hex.Status.SizeDec =  %I64u bytes
+Hex.Status.ModeRead = READ
+Hex.Status.ModeIns = INS
+Hex.Status.ModeOvr = OVR
+
+# ==========================================================================
+# Hex Editor - Messages
+# ==========================================================================
+Hex.Msg.Caption = Hex Editor
+Hex.Msg.Title = Hex Editor
+Hex.Msg.NoBinData = No bin data is currently loaded.
+Hex.Msg.NoDataToFill = No data to fill
+Hex.Msg.NoMoreData = Could not find any more data
+Hex.Msg.InvalidSearchData = Invalid search data - select Data Type
+Hex.Msg.ReplaceSameLength = Replace data must be same length in Overwrite mode
+Hex.Msg.Error = Error
+Hex.Msg.PreviewError = error
+Hex.Msg.Searching = Searching:
+Hex.Msg.SearchingShort = Searching
+Hex.Msg.ClipboardImportFailed = Clipboard data could not be imported\n
+Hex.Msg.TransformFailed = File contents could not be transformed\n
+Hex.Msg.TypeFileChanged = %s\n\nThis file has changed outside of the TypeView editor.\nDo you want to reload the changes?
+Hex.Msg.ClipboardLarge = There is currently %dkb of data on the Clipboard.\nWould you like to leave this data for other applications?
+Hex.Bookmark.DefaultTitle = Enter Bookmark
+Hex.Bookmark.DefaultText = Descriptive text here
+Hex.Options.Caption = Options
+Hex.Options.TabColors = Colors
+Hex.Options.TabSettings = Settings
+Hex.Options.SampleText = Sample Text
+
+# ==========================================================================
+# Hex Editor - Lists and column headers (looked up by English text)
+# ==========================================================================
+Hex.Str.8bitByte = 8bit  Byte
+Hex.Str.16bitWord = 16bit Word
+Hex.Str.32bitDword = 32bit Dword
+Hex.Str.64bitQword = 64bit Qword
+Hex.Str.Float32bitIEEE = Float (32bit IEEE)
+Hex.Str.Double64bitIEEE = Double (64bit IEEE)
+Hex.Str.AsciiString = Ascii String
+Hex.Str.UnicodeUTF8 = Unicode (UTF-8)
+Hex.Str.UnicodeUTF16 = Unicode (UTF-16)
+Hex.Str.UnicodeUTF32 = Unicode (UTF-32)
+Hex.Str.HexBytes = Hex Bytes
+Hex.Str.byte = byte
+Hex.Str.word = word
+Hex.Str.dword = dword
+Hex.Str.qword = qword
+Hex.Str.signedbyte = signed byte
+Hex.Str.signedword = signed word
+Hex.Str.signeddword = signed dword
+Hex.Str.signedqword = signed qword
+Hex.Str.float = float
+Hex.Str.double = double
+Hex.Str.ByteSwapEndianChange = Byte Swap (Endian Change)
+Hex.Str.BitFlip = Bit Flip
+Hex.Str.ShiftLeft = Shift Left
+Hex.Str.ShiftRight = Shift Right
+Hex.Str.Add = Add
+Hex.Str.Subtract = Subtract
+Hex.Str.Multiply = Multiply
+Hex.Str.Divide = Divide
+Hex.Str.Modulus = Modulus
+Hex.Str.BitwiseAND = Bitwise AND
+Hex.Str.BitwiseOR = Bitwise OR
+Hex.Str.BitwiseXOR = Bitwise XOR
+Hex.Str.Nogrouping = No grouping
+Hex.Str.Byte = Byte
+Hex.Str.Word = Word
+Hex.Str.Dword = Dword
+Hex.Str.Float = Float
+Hex.Str.Double = Double
+Hex.Str.Text = Text
+Hex.Str.RawHexBytes = Raw Hex Bytes
+Hex.Str.HTML = HTML
+Hex.Str.CCSource = C/C++ Source
+Hex.Str.Assembler = Assembler
+Hex.Str.IntelHexRecords = Intel Hex-Records
+Hex.Str.MotorolaSRecords = Motorola S-Records
+Hex.Str.Base64 = Base64
+Hex.Str.UUEncode = UUEncode
+Hex.Str.Checksum8bit = Checksum (8bit)
+Hex.Str.Checksum16bit = Checksum (16bit)
+Hex.Str.Checksum32bit = Checksum (32bit)
+Hex.Str.Checksum64bit = Checksum (64bit)
+Hex.Str.CustomCRC = Custom CRC
+Hex.Str.Ascii = Ascii
+Hex.Str.Unicode = Unicode
+Hex.Str.AsciiANDUnicode = Ascii AND Unicode
+Hex.Str.Background = Background
+Hex.Str.AddressColumn = Address Column
+Hex.Str.HexOddColumns = Hex Odd Columns
+Hex.Str.HexEvenColumns = Hex Even Columns
+Hex.Str.AsciiColumn = Ascii Column
+Hex.Str.Selection = Selection
+Hex.Str.InactiveSelection = Inactive Selection
+Hex.Str.ModifiedBytes = Modified Bytes
+Hex.Str.Bookmarks = Bookmarks
+Hex.Str.MatchedPattern = Matched Pattern
+Hex.Str.Automatic = Automatic
+Hex.Str.Black = Black
+Hex.Str.White = White
+Hex.Str.Maroon = Maroon
+Hex.Str.DarkGreen = Dark Green
+Hex.Str.Olive = Olive
+Hex.Str.DarkBlue = Dark Blue
+Hex.Str.Purple = Purple
+Hex.Str.Aquamarine = Aquamarine
+Hex.Str.LightGrey = Light Grey
+Hex.Str.DarkGrey = Dark Grey
+Hex.Str.Red = Red
+Hex.Str.Green = Green
+Hex.Str.Yellow = Yellow
+Hex.Str.Blue = Blue
+Hex.Str.Magenta = Magenta
+Hex.Str.Cyan = Cyan
+Hex.Str.Dontinterpretpasteasrawdata = Don't interpret (paste as raw data)
+Hex.Str.FullHexDump = Full Hex Dump
+Hex.Str.SingleHexBytes = Single Hex Bytes
+Hex.Str.Name = Name
+Hex.Str.Offset = Offset
+Hex.Str.Annotation = Annotation
+Hex.Str.String = String
+Hex.Str.Length = Length
+Hex.Str.Value = Value
+Hex.Str.Comment = Comment
+Hex.Str.Type = Type
+Hex.Str.Hex = Hex
+Hex.Str.Numbers = Numbers
+Hex.Str.Replace = Replace
+Hex.Str.RawFormats = Raw Formats
+Hex.Str.TextFormats = Text Formats
+# ==========================================================================
+# Hex Editor - Dialogs
+# ==========================================================================
+Dlg.Hex.Common.OK = OK
+Dlg.Hex.Common.Cancel = Cancel
+
+# IDD_COPYAS
+Dlg.Hex.CopyAs.Caption = Copy As
+Dlg.Hex.CopyAs.CopyAs = &Copy As:
+Dlg.Hex.CopyAs.DataType = &Data Type:
+Dlg.Hex.CopyAs.BigEndian = Big &Endian
+Dlg.Hex.CopyAs.Copy = &Copy
+Dlg.Hex.CopyAs.InsertLineBreaks = Insert line &breaks
+
+# IDD_GOTO
+Dlg.Hex.Goto.Caption = Goto
+Dlg.Hex.Goto.Offset = &Offset:
+Dlg.Hex.Goto.RelativeTo = &Relative to
+Dlg.Hex.Goto.BeginningOfFile = &Beginning of File
+Dlg.Hex.Goto.CursorPosition = &Cursor Position
+Dlg.Hex.Goto.EndOfFile = &End of File
+Dlg.Hex.Goto.Goto = &Goto
+Dlg.Hex.Goto.HexOffset = &Hex Offset
+Dlg.Hex.Goto.BookmarkedPositions = Bookmarked Positions:
+
+# IDD_INSERT
+Dlg.Hex.Fill.Caption = Fill Data
+Dlg.Hex.Fill.NumberOfBytes = &Number of bytes:
+Dlg.Hex.Fill.Hex = &Hex
+Dlg.Hex.Fill.FillSpaceWith = &Fill Space With:
+Dlg.Hex.Fill.DataType = &Data Type:
+Dlg.Hex.Fill.BigEndian = &Big Endian
+Dlg.Hex.Fill.Fill = &Fill
+
+# IDD_PASTESPECIAL
+Dlg.Hex.PasteSpecial.Caption = Paste Special
+Dlg.Hex.PasteSpecial.SelectAClipboard = Select a &clipboard format:
+Dlg.Hex.PasteSpecial.InterpretClipboardData = &Interpret clipboard data as: (CF_TEXT only)
+Dlg.Hex.PasteSpecial.UseAddressInformation = Use &address information when pasting data
+Dlg.Hex.PasteSpecial.MaskUsingSelection = Mask using selection
+Dlg.Hex.PasteSpecial.Paste = &Paste
+Dlg.Hex.PasteSpecial.BigEndian = Big &Endian
+
+# IDD_DIALOG3
+
+# IDD_REVERSE
+Dlg.Hex.Reverse.Caption = Reverse (Endian Change)
+Dlg.Hex.Reverse.ElementWidth = &Element Width:
+Dlg.Hex.Reverse.Reverse = &Reverse
+
+# IDD_SELECTRANGE
+Dlg.Hex.SelectRange.Caption = Select Range
+Dlg.Hex.SelectRange.SelectionLength = Selection &Length:
+Dlg.Hex.SelectRange.Method = &Method
+Dlg.Hex.SelectRange.SelectionLength2 = Selection &Length
+Dlg.Hex.SelectRange.SelectionEnd = Selection &End
+Dlg.Hex.SelectRange.HexValue = &Hex Value
+
+# IDD_SEARCH
+Dlg.Hex.Find.Caption = Find
+Dlg.Hex.Find.Find = &Find
+Dlg.Hex.Find.Replace = &Replace
+Dlg.Hex.Find.ReplaceAll = Replace &All
+
+# IDD_FINDHEX
+Dlg.Hex.FindHex.FindWhat = Find &What:
+Dlg.Hex.FindHex.Scope = Scope
+Dlg.Hex.FindHex.FromCursor = From &Cursor
+Dlg.Hex.FindHex.Selection = &Selection
+Dlg.Hex.FindHex.SearchBackwards = Search &Backwards
+Dlg.Hex.FindHex.BigEndian = &Big Endian
+
+# IDD_FINDASC
+Dlg.Hex.FindText.FindWhat = Find &What:
+Dlg.Hex.FindText.DataType = &Data Type:
+Dlg.Hex.FindText.Scope = Scope
+Dlg.Hex.FindText.FromCursor = From &Cursor
+Dlg.Hex.FindText.Selection = &Selection
+Dlg.Hex.FindText.SearchBackwards = Search &Backwards
+Dlg.Hex.FindText.BigEndian = &Big Endian
+Dlg.Hex.FindText.MatchCase = &Match Case
+
+# IDD_FINDNUM
+Dlg.Hex.FindNum.FindWhat = Find &What:
+Dlg.Hex.FindNum.DataType = &Data Type:
+Dlg.Hex.FindNum.Scope = Scope
+Dlg.Hex.FindNum.FromCursor = From &Cursor
+Dlg.Hex.FindNum.Selection = &Selection
+Dlg.Hex.FindNum.SearchBackwards = Search &Backwards
+Dlg.Hex.FindNum.BigEndian = &Big Endian
+
+# IDD_FINDREPLACE
+Dlg.Hex.FindReplace.FindWhat = Find &What:
+Dlg.Hex.FindReplace.Replace = &Replace:
+Dlg.Hex.FindReplace.DataType = &Data Type:
+Dlg.Hex.FindReplace.Scope = Scope
+Dlg.Hex.FindReplace.FromCursor = From &Cursor
+Dlg.Hex.FindReplace.Selection = &Selection
+Dlg.Hex.FindReplace.SearchBackwards = Search &Backwards
+Dlg.Hex.FindReplace.BigEndian = &Big Endian
+Dlg.Hex.FindReplace.MatchCase = &Match Case
+
+# IDD_TRANSFORM
+Dlg.Hex.Transform.Caption = Transform
+Dlg.Hex.Transform.Operation = &Operation:
+Dlg.Hex.Transform.Operand = Oper&and:
+Dlg.Hex.Transform.Hex = &Hex
+Dlg.Hex.Transform.DataType = &Data Type:
+Dlg.Hex.Transform.BigEndian = &Big Endian
+Dlg.Hex.Transform.Transform = &Transform
+
+# IDD_HIGHLIGHT
+Dlg.Hex.Bookmark.Caption = Bookmark
+Dlg.Hex.Bookmark.Name = &Name:
+Dlg.Hex.Bookmark.Offset = &Offset:
+Dlg.Hex.Bookmark.Length = &Length:
+Dlg.Hex.Bookmark.Foreground = &Foreground:
+Dlg.Hex.Bookmark.Background = &Background:
+Dlg.Hex.Bookmark.Annotation = &Annotation:
+
+# IDD_TYPEDLG
+Dlg.Hex.TypeProps.Caption = Type Properties
+Dlg.Hex.TypeProps.Name = &Name:
+Dlg.Hex.TypeProps.Type = Type:
+Dlg.Hex.TypeProps.Elements = &Elements:
+Dlg.Hex.TypeProps.Alignment = &Alignment:
+
+# IDD_CHECKSUM
+Dlg.Hex.Checksum.Caption = Generate Checksum
+Dlg.Hex.Checksum.Generate = &Generate
+Dlg.Hex.Checksum.SelectAlgorithms = Select &Algorithms:
+
+# IDD_STRINGS
+Dlg.Hex.Strings.Caption = Find Strings
+Dlg.Hex.Strings.MinCharacters = &Min Characters:
+Dlg.Hex.Strings.3To128 = (3 to 128)
+Dlg.Hex.Strings.IncludeTrailingNull = Include trailing &Null
+Dlg.Hex.Strings.Find = &Find
+Dlg.Hex.Strings.StringType = String Type:
+
+# IDD_COMPARE
+Dlg.Hex.Compare.Caption = Compare Files
+Dlg.Hex.Compare.Compare = &Compare
+Dlg.Hex.Compare.FirstFileTo = &First file to compare:
+Dlg.Hex.Compare.SecondFileTo = &Second file to compare:
+
+# IDD_PROPERTY_MISC
+Dlg.Hex.OptSettings.General = General
+Dlg.Hex.OptSettings.TypingReplacesSelection = &Typing replaces selection
+Dlg.Hex.OptSettings.OverstrikeModeOn = &Overstrike mode on startup
+Dlg.Hex.OptSettings.DragAndDrop = &Drag and drop editing
+
+# IDD_PROPERTY_LAYOUT
+Dlg.Hex.OptLayout.ColumnFormat = Column Format
+Dlg.Hex.OptLayout.BytesPerRow = Bytes per Row:
+Dlg.Hex.OptLayout.Address = Address
+Dlg.Hex.OptLayout.DecimalAddress = &Decimal Address
+Dlg.Hex.OptLayout.HexadecimalAddress = &Hexadecimal Address
+Dlg.Hex.OptLayout.FitToWindow = &Fit to window
+Dlg.Hex.OptLayout.ShowVerticalResizing = &Show vertical resizing lines
+Dlg.Hex.OptLayout.HexColumnFormat = Hex column format:
+Dlg.Hex.OptLayout.ColumnGrouping = Column grouping:
+Dlg.Hex.OptLayout.StatusBar = Status Bar
+Dlg.Hex.OptLayout.ValueFormat = Value format:
+Dlg.Hex.OptLayout.LowercaseHexDigits = &Lowercase Hex digits
+
+# IDD_PROPERTY_FONT
+Dlg.Hex.OptColors.FontBoldType = Font (bold type indicates fixed-width font):
+Dlg.Hex.OptColors.Size = &Size:
+Dlg.Hex.OptColors.DisplayElements = &Display elements:
+Dlg.Hex.OptColors.ItemForeground = Item &foreground:
+Dlg.Hex.OptColors.Custom = Custom...
+Dlg.Hex.OptColors.ItemBackground = Item &background:
+Dlg.Hex.OptColors.Custom2 = Custom...
+Dlg.Hex.OptColors.Bold = &Bold
+Dlg.Hex.OptColors.Sample = Sample:
+Dlg.Hex.OptColors.HighlightModifiedBytes = &Highlight Modified Bytes
+Dlg.Hex.OptColors.ShowActiveSelection = Show Active Selection
+Dlg.Hex.OptColors.ResetToDefaults = Reset to Defaults
+
+# IDD_PROPERTY_TYPE
+Dlg.Hex.OptTypeView.AlwaysShowTypeView = &Always show TypeView on file open
+Dlg.Hex.OptTypeView.UpdateHexSelection = Update Hex Selection
+Dlg.Hex.OptTypeView.CurrentStructureBackground = Current structure background:
+Dlg.Hex.OptTypeView.SelectedItemColor = Selected item color:

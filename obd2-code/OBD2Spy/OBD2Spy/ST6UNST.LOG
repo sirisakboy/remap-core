@@ -1,0 +1,191 @@
+ %% PLEASE DO NOT MODIFY OR DELETE THIS FILE! %% 
+ %% This file contains information about the installation of an application. %% 
+ %% It will be used to automatically remove all application components from your computer if you choose to do so. %% 
+
+
+NOTE: Beginning of the bootstrapper section
+
+*** ERROR: Unable to create a directory named 'C:'
+*** DURING THIS ACTION: CreateDir: "C:"
+
+CONFIG: Title: "OBD2Spy V2.05"
+
+ACTION: RegKey: "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion", "SharedDLLs"
+
+ACTION: SystemFile: "C:\WINDOWS\SYSTEM32\MSVCRT40.DLL"
+(File currently on disk was already up to date)
+
+*** ERROR: Unable to create a directory named 'C:'
+*** DURING THIS ACTION: CreateDir: "C:"
+
+*** ERROR: Unable to create a directory named 'C:'
+*** DURING THIS ACTION: CreateDir: "C:"
+
+ACTION: SystemFile: "C:\Windows\System32\VB6STKIT.DLL"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SystemFile: "C:\WINDOWS\SYSTEM32\COMCAT.DLL"
+(File currently on disk was already up to date)
+
+ACTION: SystemFile: "C:\WINDOWS\SYSTEM32\STDOLE2.TLB"
+(File currently on disk was already up to date)
+
+ACTION: SystemFile: "C:\WINDOWS\SYSTEM32\ASYCFILT.DLL"
+(File currently on disk was already up to date)
+
+ACTION: SystemFile: "C:\WINDOWS\SYSTEM32\OLEPRO32.DLL"
+(File currently on disk was already up to date)
+
+ACTION: SystemFile: "C:\WINDOWS\SYSTEM32\OLEAUT32.DLL"
+(File currently on disk was already up to date)
+
+ACTION: SystemFile: "C:\WINDOWS\SYSTEM32\msvbvm60.dll"
+(File currently on disk was already up to date)
+
+ACTION: DllSelfRegister: "C:\WINDOWS\SYSTEM32\COMCAT.DLL"
+
+ACTION: TLBRegister: "C:\WINDOWS\SYSTEM32\STDOLE2.TLB"
+
+ACTION: DllSelfRegister: "C:\WINDOWS\SYSTEM32\OLEPRO32.DLL"
+
+ACTION: DllSelfRegister: "C:\WINDOWS\SYSTEM32\OLEAUT32.DLL"
+
+ACTION: DllSelfRegister: "C:\WINDOWS\SYSTEM32\msvbvm60.dll"
+
+NOTE: End of the bootstrapper section
+
+NOTE: Now spawning the main Setup program 'Setup1.exe'....
+
+ACTION: CreateDir: "C:\Program Files (x86)\OBD2Spy"
+
+ACTION: CreateDir: "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\OBD2Spy"
+
+ACTION: PrivateFile: "C:\Program Files (x86)\OBD2Spy\Support.dbf"
+(File was not found or was an older version -- new file copied)
+
+ACTION: PrivateFile: "C:\Program Files (x86)\OBD2Spy\Vehicles.dbf"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SystemFile: "C:\Windows\system32\msxbse35.dll"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SharedFile: "C:\Windows\system32\VB5DB.dll"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SystemFile: "C:\Windows\system32\msrepl35.dll"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SystemFile: "C:\Windows\system32\msrd2x35.dll"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SystemFile: "C:\Windows\system32\expsrv.dll"
+(File currently on disk was already up to date)
+
+ACTION: SystemFile: "C:\Windows\system32\vbajet32.dll"
+(File currently on disk was already up to date)
+
+ACTION: SystemFile: "C:\Windows\system32\msjint35.dll"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SystemFile: "C:\Windows\system32\msjter35.dll"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SystemFile: "C:\Windows\system32\msjet35.dll"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SharedFile: "C:\Program Files (x86)\Common Files\Microsoft Shared\DAO\DAO350.DLL"
+(File was not found or was an older version -- new file copied)
+
+ACTION: PrivateFile: "C:\Program Files (x86)\OBD2Spy\Codes.dbf"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SharedFile: "C:\Windows\system32\dao360.dll"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SharedFile: "C:\Windows\system32\MSCOMCTL.OCX"
+(File currently on disk was already up to date)
+
+ACTION: SharedFile: "C:\Windows\system32\HyperLabel.ocx"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SharedFile: "C:\Windows\system32\MSINET.OCX"
+(File currently on disk was already up to date)
+
+ACTION: SharedFile: "C:\Windows\system32\sGraph2.ocx"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SharedFile: "C:\Windows\system32\MSFLXGRD.OCX"
+(File currently on disk was already up to date)
+
+ACTION: SharedFile: "C:\Windows\system32\tabctl32.ocx"
+(File currently on disk was already up to date)
+
+ACTION: SharedFile: "C:\Windows\system32\MSCOMM32.OCX"
+(File currently on disk was already up to date)
+
+ACTION: SharedFile: "C:\Windows\system32\comctl32.ocx"
+(File currently on disk was already up to date)
+
+ACTION: SharedFile: "C:\Windows\system32\MSSTDFMT.DLL"
+(File currently on disk was already up to date)
+
+ACTION: SharedFile: "C:\Windows\system32\MSBIND.DLL"
+(File currently on disk was already up to date)
+
+ACTION: SharedFile: "C:\Windows\system32\wbemdisp.tlb"
+(File was not found or was an older version -- new file copied)
+
+ACTION: SharedFile: "C:\Windows\system32\MSDBRPTR.DLL"
+(File currently on disk was already up to date)
+
+ACTION: SharedFile: "C:\Windows\system32\MSRDO20.DLL"
+(File currently on disk was already up to date)
+
+ACTION: SharedFile: "C:\Program Files (x86)\Common Files\Designer\MSCDRUN.DLL"
+(File currently on disk was already up to date)
+
+ACTION: PrivateFile: "C:\Program Files (x86)\OBD2Spy\OBD2Spy.exe"
+(File was not found or was an older version -- new file copied)
+
+ACTION: DllSelfRegister: "C:\Windows\system32\msxbse35.dll"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\msrd2x35.dll"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\msjet35.dll"
+
+ACTION: DllSelfRegister: "C:\Program Files (x86)\Common Files\Microsoft Shared\DAO\DAO350.DLL"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\dao360.dll"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\MSCOMCTL.OCX"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\HyperLabel.ocx"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\MSINET.OCX"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\sGraph2.ocx"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\MSFLXGRD.OCX"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\tabctl32.ocx"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\MSCOMM32.OCX"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\comctl32.ocx"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\MSSTDFMT.DLL"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\MSBIND.DLL"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\MSDBRPTR.DLL"
+
+ACTION: DllSelfRegister: "C:\Windows\system32\MSRDO20.DLL"
+
+ACTION: DllSelfRegister: "C:\Program Files (x86)\Common Files\Designer\MSCDRUN.DLL"
+
+ACTION: ShellLink: "OBD2Spy", "OBD2Spy"
+
+ACTION: RegKey: "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion", "App Paths\OBD2Spy.exe"
+
+ACTION: RegValue: "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\OBD2Spy.exe", ""
+
