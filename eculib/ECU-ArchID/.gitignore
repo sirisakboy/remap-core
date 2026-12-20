@@ -1,0 +1,23 @@
+bin/
+obj/
+artifacts/
+publish/
+dist/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# Firmware files never belong in this repository
+*.bin
+*.ori
+*.fls
+*.FLS
+*.hex
+*.s19
+*.mot
+*.srec
+*.kp
+*.ols
+*.gpr
+*.rep/

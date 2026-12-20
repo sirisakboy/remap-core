@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>EcuArchId.App</RootNamespace>
+    <AssemblyName>ECU-ArchID</AssemblyName>
+    <Version>1.0.0</Version>
+    <Product>ECU ArchID</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EcuArchId.Core\EcuArchId.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\tools\ghidra\ArchCheck.java" Link="ghidra_scripts\ArchCheck.java">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EcuArchId.Core/EcuArchId.Core.csproj" />
+    <Project Path="src/EcuArchId/EcuArchId.csproj" />
+    <Project Path="src/EcuArchId.Cli/EcuArchId.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/EcuArchId.Tools/EcuArchId.Tools.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EcuArchId.Tests/EcuArchId.Tests.csproj" />
+  </Folder>
+</Solution>

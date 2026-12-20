@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>EcuArchId</RootNamespace>
+    <AssemblyName>EcuArchId.Core</AssemblyName>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Signatures\signatures.json" LogicalName="EcuArchId.signatures.json" />
+    <EmbeddedResource Include="Signatures\calibration.json" LogicalName="EcuArchId.calibration.json" Condition="Exists('Signatures\calibration.json')" />
+  </ItemGroup>
+
+</Project>
