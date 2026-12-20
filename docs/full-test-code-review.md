@@ -42,6 +42,14 @@ Returns JSON with a reference-only sensor-circuit meaning, marked `not_establish
 6. **Repository hygiene/security:** Earlier inspection found credential-related/XDF-protected filenames tracked by Git in the repository. This review did not print or copy secret values. Before publishing, separately assess whether those existing assets and their history are appropriate for the intended audience; deleting a working-tree copy alone does not remove Git history. The Drive trading-account PDF credential exposure is unrelated to this code review and still warrants password rotation.
 7. **Coverage limits:** No configured project-wide linter/type checker or CI workflow was found in the inspected SDK paths. Tests and compile checks are not a security audit or a substitute for independent vehicle validation.
 
+## Follow-up dependency-security check in the next sandbox session
+
+- GitHub's Dependabot alerts endpoint returned `403 Resource not accessible by integration`; the endpoint requested `vulnerability_alerts:read`. The three previously reported open alerts remain unidentified/unresolved from this workspace. No speculative dependency upgrade was made.
+- `npm audit` for `map-bin-xdf-code/XDFKIT-TH/app/frontend` reported 0 known vulnerabilities across 125 dependencies.
+- `pip-audit` against the constraints in `ecu_tuner_core_pack/dependencies/ble-serial-3.0.0/requirements.txt` reported no known vulnerabilities for the resolved environment. This is not an exact lockfile audit and does not cover Go/Rust.
+- Go/Rust toolchains and `govulncheck`/`cargo-audit` were absent; Go and Cargo dependency manifests/locks remain unaudited here.
+- Handoff and owner actions are documented in [`handoff-sandbox-limitations-th.md`](handoff-sandbox-limitations-th.md).
+
 ## Files changed in this review pass
 
 - `motorboy-sdk/transport/elm327_cheap.py` — stricter serial parameters and complete positive handshake validation.
