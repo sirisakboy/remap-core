@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remap-core.invalid/schema/profile-v1.schema.json",
+  "title": "Remap Core ECU Profile v1",
+  "description": "Descriptive, evidence-bearing profile metadata. This schema grants no hardware capability.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "profile_id", "status", "target", "match_fields", "provenance", "operations", "maps"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "profile_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{1,127}$"},
+    "status": {"enum": ["reference_only", "candidate", "offline_format_verified"]},
+    "target": {
+      "type": "object", "additionalProperties": false,
+      "required": ["make", "model", "module"],
+      "properties": {
+        "make": {"type": "string", "minLength": 1}, "model": {"type": "string", "minLength": 1},
+        "module": {"type": "string", "minLength": 1}, "year": {"type": "string", "minLength": 1},
+        "region": {"type": "string", "minLength": 1}
+      }
+    },
+    "match_fields": {
+      "type": "object", "additionalProperties": false,
+      "required": ["ecu_part_number"],
+      "properties": {
+        "ecu_part_number": {"type": "string", "minLength": 1}, "hardware_id": {"type": "string", "minLength": 1},
+        "software_id": {"type": "string", "minLength": 1}, "calibration_id": {"type": "string", "minLength": 1}
+      }
+    },
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source", "license", "content_sha256"],
+      "properties": {
+        "source": {"type": "string", "minLength": 1}, "license": {"type": "string", "minLength": 1},
+        "content_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "operations": {"type": "array", "uniqueItems": true, "items": {"enum": ["identify", "read_live_data", "read_dtc", "read_calibration", "edit_offline", "verify_checksum"]}},
+    "maps": {"type": "array", "items": {"type": "object", "required": ["id"], "properties": {"id": {"type": "string", "minLength": 1}}}}
+  },
+  "allOf": [
+    {"if": {"properties": {"status": {"enum": ["reference_only", "candidate"]}}},
+     "then": {"properties": {"operations": {"items": {"const": "identify"}}}}},
+    {"if": {"properties": {"status": {"const": "offline_format_verified"}}},
+     "then": {"properties": {"operations": {"items": {"enum": ["identify", "edit_offline"]}}}}}
+  ]
+}
