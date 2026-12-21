@@ -3,6 +3,18 @@ import assert from 'node:assert/strict';
 import { decodeDtcRecord, decodePidRecord } from './node_core.mjs';
 import { run } from './node_cli.mjs';
 import { decodeHondaDtcPayload } from './honda_dtc_core.mjs';
+import { readFileSync } from 'node:fs';
+
+const lockedVersion = readFileSync(new URL('../VERSION', import.meta.url), 'utf8').trim();
+const lockedEdition = readFileSync(new URL('../EDITION', import.meta.url), 'utf8').trim();
+
+test('Node CLI reports the locked repository version from VERSION', () => {
+  const result = run(['version']);
+  assert.equal(result.exitCode, 0);
+  assert.equal(result.payload.version, lockedVersion);
+  assert.equal(result.payload.edition, lockedEdition);
+  assert.equal(result.payload.display_version, `remap-core v${lockedVersion} (edition ${lockedEdition})`);
+});
 
 test('Node decoder matches generic SAE PID formula vectors', () => {
   const cases = [

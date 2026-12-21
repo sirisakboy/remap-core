@@ -23,8 +23,9 @@ import (
 	"go.nyet.org/xdfkit/model"
 )
 
-// AppVersion is the desktop app's own version; the engine reports api.Version.
-var AppVersion = "0.3.1"
+// AppVersion and AppEdition are set from the repository lock by build scripts.
+var AppVersion = "4.5.002"
+var AppEdition = "2026-12"
 
 // maxFile is the largest file the app reads: definitions and flash images
 // are far smaller, so anything bigger was picked by mistake.
@@ -348,12 +349,13 @@ func (a *App) InspectMany(paths []string) []FileInfo {
 
 // Versions are the app's and the engine's versions.
 type Versions struct {
-	App    string `json:"app"`
-	Engine string `json:"engine"`
+	App     string `json:"app"`
+	Engine  string `json:"engine"`
+	Edition string `json:"edition"`
 }
 
-// Version reports the app and engine versions.
-func (a *App) Version() Versions { return Versions{AppVersion, api.Version} }
+// Version reports the locked app and engine versions with the edition stamp.
+func (a *App) Version() Versions { return Versions{AppVersion, api.Version, AppEdition} }
 
 // StartupFiles are the files named on the command line ("Open with").
 func (a *App) StartupFiles() []string {

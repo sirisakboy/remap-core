@@ -62,7 +62,7 @@ fn main() {
     // sessions), so when that fails at the start the window is opened again with OpenGL.
     let mut tried: Vec<(Drawing, String)> = vec![];
     for drawing in report::drawing_order(asked) {
-        let mut viewport = egui::ViewportBuilder::default().with_title(app::TITLE).with_inner_size([1241.0, 779.0]).with_min_inner_size([640.0, 400.0]);
+        let mut viewport = egui::ViewportBuilder::default().with_title(app::title()).with_inner_size([1241.0, 779.0]).with_min_inner_size([640.0, 400.0]);
         if let Some(icon) = icon.clone() {
             viewport = viewport.with_icon(icon);
         }

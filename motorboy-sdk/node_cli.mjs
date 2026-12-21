@@ -3,8 +3,11 @@ import { decodeDtcRecord, decodePidRecord, OBDDecodeError } from './node_core.mj
 import { decodeHondaDtcPayload, HondaDtcPayloadError } from './honda_dtc_core.mjs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { readFileSync } from 'node:fs';
 
-const help = 'Usage: node motorboy-sdk/node_cli.mjs obd2 decode-pid --pid HEX --response "41 PID DATA..."\n       node motorboy-sdk/node_cli.mjs obd2 decode-dtc --response "43 DTC..."\n       node motorboy-sdk/node_cli.mjs honda-kline decode-dtc --status current|past --payload HEX';
+const VERSION = readFileSync(new URL('../VERSION', import.meta.url), 'utf8').trim();
+const EDITION = readFileSync(new URL('../EDITION', import.meta.url), 'utf8').trim();
+const help = 'Usage: node motorboy-sdk/node_cli.mjs version\n       node motorboy-sdk/node_cli.mjs obd2 decode-pid --pid HEX --response "41 PID DATA..."\n       node motorboy-sdk/node_cli.mjs obd2 decode-dtc --response "43 DTC..."\n       node motorboy-sdk/node_cli.mjs honda-kline decode-dtc --status current|past --payload HEX';
 
 function parseFlags(args, allowed) {
   const out = {};
@@ -23,6 +26,10 @@ export function run(argv) {
   try {
     if (argv.length === 1 && (argv[0] === '--help' || argv[0] === '-h')) {
       return { payload: { ok: true, help }, exitCode: 0 };
+    }
+    if (argv.length === 1 && (argv[0] === 'version' || argv[0] === '--version')) {
+      return { payload: { ok: true, product: 'remap-core', version: VERSION, edition: EDITION,
+        display_version: `remap-core v${VERSION} (edition ${EDITION})` }, exitCode: 0 };
     }
     if (argv[0] === 'honda-kline' && argv[1] === 'decode-dtc') {
       const flags = parseFlags(argv.slice(2), ['--status', '--payload']);

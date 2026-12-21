@@ -145,6 +145,12 @@ async fn handle(request: Value) -> Value {
         return error_response(id, -32602, "params must be an object");
     }
     match method {
+        "remap.version" => success_response(id, json!({
+            "product": "remap-core",
+            "version": include_str!("../../../../VERSION").trim(),
+            "edition": include_str!("../../../../EDITION").trim(),
+            "display_version": format!("remap-core v{} (edition {})", include_str!("../../../../VERSION").trim(), include_str!("../../../../EDITION").trim())
+        })),
         "ble.adapters.list" => {
             if !params.as_object().is_some_and(|p| p.is_empty()) {
                 return error_response(id, -32602, "ble.adapters.list takes no parameters");

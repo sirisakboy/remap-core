@@ -1,6 +1,6 @@
 [package]
 name = "ecu-tuner-ble-scan-sidecar"
-version = "0.1.0"
+version = "4.5.2"
 edition = "2024"
 
 [dependencies]

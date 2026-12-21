@@ -18,6 +18,14 @@ class JsonCliTests(unittest.TestCase):
             code = motorboy_cli.main(list(args))
         return code, json.loads(output.getvalue())
 
+    def test_version_reads_repository_lock(self):
+        code, payload = self.invoke("version")
+        self.assertEqual(code, 0)
+        self.assertEqual(payload["version"], (ROOT.parent / "VERSION").read_text().strip())
+        self.assertEqual(payload["edition"], (ROOT.parent / "EDITION").read_text().strip())
+        self.assertEqual(payload["display_version"],
+                         f"remap-core v{payload['version']} (edition {payload['edition']})")
+
     def test_profile_list_uses_existing_sources_and_unknown_target(self):
         code, payload = self.invoke("profile", "list")
         self.assertEqual(code, 0)
