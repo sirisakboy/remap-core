@@ -1378,7 +1378,7 @@ impl App {
             Modal::About => {
                 self.win("About ALS", 380.0).show(ctx, |ui| {
                     ui.heading("ALS");
-                    ui.label(crate::app::TITLE);
+                    ui.label(crate::app::title());
                     ui.label(format!("Language: {LANGUAGE_NAME}"));
                     ui.label("An editor for calibration data: projects, versions, maps, comparing and general checksums.");
                     ui.label("It does not read from or write to an ECU.");

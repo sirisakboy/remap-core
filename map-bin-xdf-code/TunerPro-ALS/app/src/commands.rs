@@ -1601,8 +1601,8 @@ impl App {
             }
         }
         let title = match self.current_project() {
-            Some(p) => format!("{} - {} ({}) as {}", crate::app::TITLE, p.map_title_name(), p.version_name(), p.element_label()),
-            None => crate::app::TITLE.to_string(),
+            Some(p) => format!("{} - {} ({}) as {}", crate::app::title(), p.map_title_name(), p.version_name(), p.element_label()),
+            None => crate::app::title(),
         };
         if title != self.last_title {
             ctx.send_viewport_cmd(egui::ViewportCommand::Title(title.clone()));

@@ -27,8 +27,9 @@ import (
 	"go.nyet.org/xdfkit/xdf"
 )
 
-// Version is set from git describe by the Makefile. Do not edit it here.
+// Version and Edition are set from the repository root by the Makefile.
 var Version = "dev"
+var Edition = "unknown"
 
 // Formats. CSV is output only. YAML is the model JSON in YAML syntax.
 const (
@@ -656,6 +657,7 @@ func Fix(in []byte, req FixRequest) ([]byte, FixResponse, error) {
 // VersionResponse is the xdfkit version.
 type VersionResponse struct {
 	Version string `json:"version"`
+	Edition string `json:"edition"`
 }
 
 // errorResponse is Call's response when the method fails.
@@ -705,7 +707,7 @@ func Call(method string, request, input []byte) (out, response []byte) {
 		}
 	case "version":
 		if err = decode(request, &struct{}{}); err == nil {
-			resp = VersionResponse{Version}
+			resp = VersionResponse{Version, Edition}
 		}
 	default:
 		err = fmt.Errorf("unknown method %q", method)

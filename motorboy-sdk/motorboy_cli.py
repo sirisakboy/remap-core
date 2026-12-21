@@ -45,6 +45,9 @@ def _build_parser() -> JsonArgumentParser:
     parser.add_argument("-h", "--help", action=JsonHelpAction, nargs=0)
     commands = parser.add_subparsers(dest="command", required=True, parser_class=JsonArgumentParser)
 
+    version_cmd = commands.add_parser("version", add_help=False)
+    version_cmd.add_argument("-h", "--help", action=JsonHelpAction, nargs=0)
+
     profile = commands.add_parser("profile", add_help=False)
     profile.add_argument("-h", "--help", action=JsonHelpAction, nargs=0)
     profile_commands = profile.add_subparsers(dest="profile_command", required=True,
@@ -103,6 +106,12 @@ def _build_parser() -> JsonArgumentParser:
 
 
 def _run(args: argparse.Namespace) -> tuple[dict[str, Any], int]:
+    if args.command == "version":
+        version = (REPO_ROOT / "VERSION").read_text(encoding="ascii").strip()
+        edition = (REPO_ROOT / "EDITION").read_text(encoding="ascii").strip()
+        return {"ok": True, "product": "remap-core", "version": version,
+                "edition": edition, "display_version": f"remap-core v{version} (edition {edition})"}, 0
+
     if args.command == "profile":
         try:
             if args.profile_command == "list":

@@ -47,6 +47,8 @@ def build_parser() -> argparse.ArgumentParser:
     )
     commands = parser.add_subparsers(dest="command", required=True)
 
+    commands.add_parser("version", help="show the locked remap-core release version")
+
     package = commands.add_parser("package", help="create or verify an offline map-definition package")
     package_commands = package.add_subparsers(dest="package_command", required=True)
     create = package_commands.add_parser("create", help="create deterministic .remappack; definitions only")
@@ -82,6 +84,14 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def run(args: argparse.Namespace) -> int:
+    if args.command == "version":
+        root = Path(__file__).resolve().parents[1]
+        version = (root / "VERSION").read_text(encoding="ascii").strip()
+        edition = (root / "EDITION").read_text(encoding="ascii").strip()
+        _json_dump({"ok": True, "product": "remap-core", "version": version,
+                    "edition": edition, "display_version": f"remap-core v{version} (edition {edition})"})
+        return 0
+
     if args.command == "package" and args.package_command == "create":
         path = build_package(
             args.files, args.output, package_id=args.package_id,

@@ -124,6 +124,10 @@ def write_catalog(rows: list[dict[str, str | int]], csv_path: Path, json_path: P
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    version = (ROOT / "VERSION").read_text(encoding="ascii").strip()
+    edition = (ROOT / "EDITION").read_text(encoding="ascii").strip()
+    parser.add_argument("--version", action="version",
+                        version=f"remap-core v{version} (edition {edition})")
     parser.add_argument("--csv", default="FILE_CATALOG.csv", help="CSV output path relative to repository root")
     parser.add_argument("--json", default="FILE_CATALOG.json", help="JSON output path relative to repository root")
     args = parser.parse_args()

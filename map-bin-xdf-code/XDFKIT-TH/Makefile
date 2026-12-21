@@ -14,11 +14,19 @@
 #   make corpus           fetch the corpus submodule at its pinned commit (needs access)
 #   make corpus-bump      move the corpus submodule to the ecu-corpus head (commit it yourself)
 #
-# Version comes from git tags only. Do not edit a version by hand.
+# First-party release version comes from the repository root; explicit VERSION overrides remain available for reproducible builds.
 
 SHELL := /bin/bash
 
-VERSION ?= $(patsubst v%,%,$(shell git describe --tags --match 'v[0-9]*' --dirty --always 2>/dev/null))
+VERSION_FILE := ../../VERSION
+EDITION_FILE := ../../EDITION
+VERSION ?= $(shell \
+	if [[ -f "$(VERSION_FILE)" ]]; then \
+		tr -d '\r\n' < "$(VERSION_FILE)"; \
+	else \
+		git describe --tags --match 'v[0-9]*' --dirty --always 2>/dev/null | sed 's/^v//'; \
+	fi)
+EDITION ?= $(shell if [[ -f "$(EDITION_FILE)" ]]; then tr -d '\r\n' < "$(EDITION_FILE)"; else date -u +%Y-%m; fi)
 STATICCHECK := honnef.co/go/tools/cmd/staticcheck@v0.8.2
 
 .PHONY: all lint test build check-links install uninstall schema version package corpus bump corpus-bump clean help
@@ -52,7 +60,7 @@ schema:
 # build replaces build/xdfkit only when it changed, so a caller that
 # checks the binary's mtime rebuilds only after a real change.
 build:
-	scripts/build $(VERSION) $(ALIASES)
+	scripts/build $(VERSION) $(EDITION) $(ALIASES)
 
 check-links: build
 	scripts/check-links
@@ -66,7 +74,7 @@ uninstall:
 	DESTDIR='$(DESTDIR)' LIBDIR='$(LIBDIR)' BINDIR='$(BINDIR)' scripts/uninstall $(ALIASES)
 
 version:
-	@echo $(VERSION)
+	@echo "remap-core v$(VERSION) (edition $(EDITION))"
 
 # Each archive is xdfkit, its aliases, README.md, COPYING and COPYING.LESSER.
 package:

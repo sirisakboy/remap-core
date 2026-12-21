@@ -1,5 +1,7 @@
 # MotorBoy SDK (prototype, read-oriented)
 
+Repository release version: [`remap-core v4.5`](../docs/remap-core-v4.5.md); the canonical value is maintained in the repository-root [`VERSION`](../VERSION) file and shown by `python motorboy-sdk/motorboy_cli.py version`. Run `python3 tools/versioning.py` to check synchronized tool metadata.
+
 For the deeper, read-only review of the motorcycle BIN/XDF/MT05 evidence repository, its inventory inconsistencies, and unresolved map/offset/checksum validation, see [`MOTORCYCLE_ECU_EVIDENCE_REVIEW_TH.md`](../MOTORCYCLE_ECU_EVIDENCE_REVIEW_TH.md). That data repository is evidence for offline research, not proof that this SDK supports those ECUs.
 
 MotorBoy is currently a small Python prototype, not a verified vehicle-wide OBD-II diagnostic product. `core/ecu.py` now decodes a limited set of generic SAE Mode 01 PIDs and Mode 03 generic DTCs. `transport/elm327_cheap.py` separates ELM AT control from OBD requests, requires a positive `0100` → `41 00` handshake, reports typed transport errors, uses monotonic timing and supports `close()`.

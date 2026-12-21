@@ -42,6 +42,12 @@ Returns JSON with a reference-only sensor-circuit meaning, marked `not_establish
 6. **Repository hygiene/security:** Earlier inspection found credential-related/XDF-protected filenames tracked by Git in the repository. This review did not print or copy secret values. Before publishing, separately assess whether those existing assets and their history are appropriate for the intended audience; deleting a working-tree copy alone does not remove Git history. The Drive trading-account PDF credential exposure is unrelated to this code review and still warrants password rotation.
 7. **Coverage limits:** No configured project-wide linter/type checker or CI workflow was found in the inspected SDK paths. Tests and compile checks are not a security audit or a substitute for independent vehicle validation.
 
+## Latest tool-version synchronization (2026-12 UTC)
+
+The repository lock is now `remap-core v4.5.002`; `EDITION = 2026-12`. First-party CLI/UI version surfaces and supported package manifests were synchronized. SemVer-only Cargo/npm manifests use the numeric projection `4.5.2` while their product-facing surfaces read the zero-padded root lock. After synchronization, the shared checks passed: **55 MotorBoy Python tests, 36 Remap SDK Python tests, 7 repository-tool Python tests, and 5 Node tests**. `python3 tools/versioning.py`, CLI version smoke checks, JSON manifest parsing, and `git diff --check` also passed. Go and Rust native builds/tests were not run because those toolchains are unavailable in this sandbox; do not describe those components as build-verified.
+
+For future tool changes, follow the test/stamp/increment policy in [`remap-core-v4.5.md`](remap-core-v4.5.md): advance the three-digit patch and `EDITION` only after the required tests pass; if a required toolchain is unavailable, record that verification as blocked.
+
 ## Follow-up dependency-security check in the next sandbox session
 
 - GitHub's Dependabot alerts endpoint returned `403 Resource not accessible by integration`; the endpoint requested `vulnerability_alerts:read`. The three previously reported open alerts remain unidentified/unresolved from this workspace. No speculative dependency upgrade was made.

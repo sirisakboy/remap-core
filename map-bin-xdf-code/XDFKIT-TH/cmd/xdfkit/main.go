@@ -133,7 +133,7 @@ func main() {
 		}
 	}
 	if len(args) == 1 && (args[0] == "version" || args[0] == "--version") {
-		fmt.Println(api.Version)
+		fmt.Printf("remap-core v%s (edition %s)\n", api.Version, api.Edition)
 		return
 	}
 	cmds := map[string]func([]string) error{

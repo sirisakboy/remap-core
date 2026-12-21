@@ -136,7 +136,11 @@ pub struct App {
 }
 
 /// What the title bar says, in front of the open project.
-pub const TITLE: &str = "TunerPro Plugin ALS By AlexDev-TH";
+pub fn title() -> String {
+    let version = include_str!("../../../../VERSION").trim();
+    let edition = include_str!("../../../../EDITION").trim();
+    format!("TunerPro Plugin ALS By AlexDev-TH — remap-core v{version} (edition {edition})")
+}
 
 impl App {
     pub fn new(screenshot: Option<PathBuf>, demo: Option<String>) -> App {

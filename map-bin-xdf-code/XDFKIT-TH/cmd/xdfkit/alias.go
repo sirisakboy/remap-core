@@ -69,7 +69,7 @@ func runAlias(name string, args []string) int {
 		fs.Usage()
 		return 2
 	case *version:
-		fmt.Println(api.Version)
+		fmt.Printf("remap-core v%s (edition %s)\n", api.Version, api.Edition)
 		return 0
 	case len(files) == 0:
 		fs.Usage()

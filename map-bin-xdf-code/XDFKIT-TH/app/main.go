@@ -5,6 +5,7 @@ package main
 
 import (
 	"embed"
+	"fmt"
 
 	"github.com/wailsapp/wails/v2"
 	"github.com/wailsapp/wails/v2/pkg/options"
@@ -19,7 +20,7 @@ func main() {
 	app := NewApp()
 
 	err := wails.Run(&options.App{
-		Title:     "XDFKIT-TH",
+		Title:     fmt.Sprintf("XDFKIT-TH — remap-core v%s (edition %s)", AppVersion, AppEdition),
 		Width:     1360,
 		Height:    880,
 		MinWidth:  1080,

@@ -37,6 +37,16 @@ def profile_data(profile_id: str = "synthetic-profile") -> dict:
 
 
 class CliTests(unittest.TestCase):
+    def test_version_reads_repository_lock(self) -> None:
+        result = run_cli("version")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        payload = json.loads(result.stdout)
+        version = (ROOT / "VERSION").read_text(encoding="ascii").strip()
+        self.assertEqual(payload["version"], version)
+        edition = (ROOT / "EDITION").read_text(encoding="ascii").strip()
+        self.assertEqual(payload["edition"], edition)
+        self.assertEqual(payload["display_version"], f"remap-core v{version} (edition {edition})")
+
     def test_help_and_obd_decode_commands(self) -> None:
         help_result = run_cli("--help")
         self.assertEqual(help_result.returncode, 0)

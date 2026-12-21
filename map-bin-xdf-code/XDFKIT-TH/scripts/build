@@ -6,10 +6,11 @@ set -euo pipefail
 cd "$root"
 
 version=${1:?version}
-shift
+edition=${2:?edition}
+shift 2
 
 mkdir -p build
-go build -ldflags "$(ldflags "$version")" -o build/xdfkit.new ./cmd/xdfkit
+go build -ldflags "$(ldflags "$version" "$edition")" -o build/xdfkit.new ./cmd/xdfkit
 if cmp -s build/xdfkit.new build/xdfkit; then
 	rm build/xdfkit.new
 else
