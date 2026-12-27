@@ -198,6 +198,10 @@ p {
 .nav-item svg {
   flex: none;
 }
+a.nav-item {
+  text-decoration: none;
+  cursor: pointer;
+}
 .nav-item:hover {
   color: var(--fg);
   background: var(--hover);
