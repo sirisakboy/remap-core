@@ -35,6 +35,10 @@ export function Sidebar({ versions, onAbout }: { versions: Versions | null; onAb
             {p.id === 'explore' && def && <span className="nav-badge">{count(def.objects)}</span>}
           </button>
         ))}
+        <a className="nav-item" href="flash.html" title="ตรวจ checksum แบบออฟไลน์">
+          <Fingerprint size={17} aria-hidden="true" />
+          <span className="ellipsis">Checksum review</span>
+        </a>
       </nav>
       <div className="sidebar-foot">
         <div className="setting">

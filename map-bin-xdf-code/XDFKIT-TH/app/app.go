@@ -24,7 +24,7 @@ import (
 )
 
 // AppVersion and AppEdition are set from the repository lock by build scripts.
-var AppVersion = "4.5.002"
+var AppVersion = "4.5.004"
 var AppEdition = "2026-12"
 
 // maxFile is the largest file the app reads: definitions and flash images
