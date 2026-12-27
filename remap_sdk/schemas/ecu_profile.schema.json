@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remap-core.invalid/schema/ecu_profile_v1.schema.json",
+  "title": "remap-core ECU profile candidate schema v1",
+  "description": "Descriptive/offline ECU metadata only. Schema validation grants no hardware or programming capability.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "profile_id", "status", "target", "ecu", "transport", "live_tables", "checksum_blocks", "provenance"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "profile_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{1,127}$"},
+    "status": {"enum": ["reference_only", "candidate", "offline_format_verified"]},
+    "target": {
+      "type": "object", "additionalProperties": false,
+      "required": ["make", "model", "year", "market", "module"],
+      "properties": {
+        "make": {"type": "string", "minLength": 1},
+        "model": {"type": "string", "minLength": 1},
+        "year": {"type": "string", "minLength": 1},
+        "market": {"type": "string", "minLength": 1},
+        "module": {"type": "string", "enum": ["engine_ecu", "abs", "tcu", "instrument_cluster", "bms_motor_controller", "other"]}
+      }
+    },
+    "ecu": {
+      "type": "object", "additionalProperties": false,
+      "required": ["manufacturer", "family", "part_number", "mcu_id", "hardware_id", "software_id", "calibration_id", "rom_size_bytes"],
+      "properties": {
+        "manufacturer": {"type": "string", "minLength": 1},
+        "family": {"type": "string", "minLength": 1},
+        "part_number": {"type": "string", "minLength": 1},
+        "part_number_evidence": {"enum": ["manufacturer_document", "label_photo", "filename_only", "unknown"]},
+        "mcu_id": {"type": ["string", "null"]},
+        "hardware_id": {"type": ["string", "null"]},
+        "software_id": {"type": ["string", "null"]},
+        "calibration_id": {"type": ["string", "null"]},
+        "rom_size_bytes": {"type": ["integer", "null"], "minimum": 1, "maximum": 16777216}
+      }
+    },
+    "transport": {
+      "type": "object", "additionalProperties": false,
+      "required": ["protocol", "interface", "baudrate", "wakeup"],
+      "properties": {
+        "protocol": {"enum": ["iso9141", "iso14230_kwp", "can_raw", "can_isotp", "unknown"]},
+        "interface": {"enum": ["serial_kline_transceiver", "j2534", "can_adapter", "ble_bridge", "wifi_bridge", "unknown"]},
+        "baudrate": {"type": ["integer", "null"], "minimum": 1, "maximum": 1000000},
+        "wakeup": {
+          "type": "object", "additionalProperties": false,
+          "required": ["method", "request_bytes_hex", "evidence_status"],
+          "properties": {
+            "method": {"enum": ["none", "five_baud", "fast_init", "profile_specific", "unknown"]},
+            "request_bytes_hex": {"type": ["string", "null"], "pattern": "^(?:[0-9A-Fa-f]{2})*$"},
+            "evidence_status": {"enum": ["unverified", "documented", "bench_verified"]},
+            "source": {"type": "string"}
+          }
+        }
+      }
+    },
+    "live_tables": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "request_hex", "decoder_id", "evidence_status"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "request_hex": {"type": "string", "pattern": "^(?:[0-9A-Fa-f]{2})+$"},
+          "decoder_id": {"type": "string", "minLength": 1},
+          "evidence_status": {"enum": ["unverified", "synthetic_vector", "documented", "bench_verified"]},
+          "source": {"type": "string"}
+        }
+      }
+    },
+    "checksum_blocks": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "range_start", "range_end_exclusive", "checksum_offset", "width_bytes", "algorithm", "endian", "evidence_status"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "range_start": {"type": "integer", "minimum": 0},
+          "range_end_exclusive": {"type": "integer", "minimum": 1},
+          "checksum_offset": {"type": "integer", "minimum": 0},
+          "width_bytes": {"enum": [1, 2, 4]},
+          "algorithm": {"enum": ["sum-complement", "byte-sum-complement", "unknown"]},
+          "endian": {"enum": ["little", "big", "not_applicable"]},
+          "evidence_status": {"enum": ["unverified", "synthetic_vector", "documented", "bench_verified"]},
+          "source": {"type": "string"},
+          "test_vector_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_note", "license", "content_sha256", "evidence_status"],
+      "properties": {
+        "source_note": {"type": "string", "minLength": 1},
+        "license": {"type": "string", "minLength": 1},
+        "content_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "evidence_status": {"enum": ["user_supplied_unverified", "public_reference", "manufacturer_document", "bench_captured"]}
+      }
+    },
+    "notes": {"type": "array", "items": {"type": "string"}}
+  }
+}

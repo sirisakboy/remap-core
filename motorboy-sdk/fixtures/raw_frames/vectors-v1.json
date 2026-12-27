@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "evidence_class": "synthetic_only",
+  "warning": "These bytes are fabricated test vectors. They are not captured from, or asserted compatible with, any real ECU, vehicle, adapter, or firmware.",
+  "vectors": [
+    {
+      "id": "synthetic-sae-mode01-rpm",
+      "protocol": "sae_obd2_payload",
+      "input_hex": "41 0C 1A F8",
+      "expected": {"name": "rpm", "value": 1726.0, "unit": "rpm"}
+    },
+    {
+      "id": "synthetic-sae-mode03-dtc",
+      "protocol": "sae_obd2_payload",
+      "input_hex": "43 01 33 00 00",
+      "expected": {"codes": ["P0133"]}
+    },
+    {
+      "id": "synthetic-honda-kline-table-11-frame",
+      "protocol": "honda_kline_example_frame_shape",
+      "request_hex": "72 05 71 11 07",
+      "input_hex": "02 07 71 11 01 02 72",
+      "expected": {"service": 113, "table_id": 17, "payload_hex": "01 02", "sum_mod_256": 0},
+      "note": "Fabricated checksum-valid shape for parser tests only; not a verified Honda ECU table response."
+    },
+    {
+      "id": "synthetic-honda-dtc-payload",
+      "protocol": "honda_kline_extracted_response_data",
+      "input_hex": "00 00 00 13 01 00 00 00 00",
+      "expected": {"numeric_pairs": [[19, 1]]},
+      "note": "Layout test based on legacy eculib slot offsets; not a target-specific code meaning."
+    },
+    {
+      "id": "synthetic-checksum-repair-block",
+      "protocol": "offline_sum_complement_fixture",
+      "input_hex": "01 00 02 00 00 00",
+      "parameters": {"range_start": 0, "range_end_exclusive": 4, "checksum_offset": 4, "width_bytes": 2, "algorithm": "sum-complement", "endian": "little"},
+      "expected": {"checksum_before_hex": "00 00", "checksum_after_hex": "FD FF", "full_output_hex": "01 00 02 00 FD FF"},
+      "note": "Synthetic bytes; demonstrates arithmetic only, not any ECU checksum profile."
+    }
+  ]
+}

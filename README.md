@@ -13,6 +13,8 @@
 | ประเมินความพร้อมซอฟต์แวร์และช่องว่างแยกตามค่าย/ตระกูล ECU | [`docs/vendor-readiness-th.md`](docs/vendor-readiness-th.md) |
 | เลือกสิ่งที่ควรต่อยอดใน ECU Tuner pack | [`ecu_tuner_core_pack/START_HERE_TH.md`](ecu_tuner_core_pack/START_HERE_TH.md) |
 | ใช้ MotorBoy CLI แบบ sandbox/fake | [`motorboy-sdk/README.md`](motorboy-sdk/README.md) |
+| ดู Core SDK contracts, profile schema, byte codecs และ test vectors | [`motorboy-sdk/CORE_CONTRACTS_TH.md`](motorboy-sdk/CORE_CONTRACTS_TH.md) |
+| ติดตั้ง/ทดสอบ SDK additions | [`README_ADDITIONS.md`](README_ADDITIONS.md) |
 | ใช้ Remap SDK แบบ offline | [`remap_sdk/README_TH.md`](remap_sdk/README_TH.md) |
 | เข้าใจ release/version/edition | [`docs/remap-core-v4.5.md`](docs/remap-core-v4.5.md) |
 | ตรวจ checksum offline ด้วย definitions ที่กำหนดเอง | [`tools/honda_checksum.py`](tools/honda_checksum.py), [`docs/honda-checksum-protocol-th.md`](docs/honda-checksum-protocol-th.md) |

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "profile_id": "honda-msx125-k26-b02-64k-candidate",
+  "status": "candidate",
+  "target": {
+    "make": "Honda",
+    "model": "MSX125i / MSX SF (source folder labels; exact fitment unverified)",
+    "year": "2017 (directory label only; unverified)",
+    "market": "unknown",
+    "module": "engine_ecu"
+  },
+  "ecu": {
+    "manufacturer": "unknown (Honda Keihin family label is unverified)",
+    "family": "Keihin? candidate label only",
+    "part_number": "38770-K26-B02",
+    "part_number_evidence": "filename_only",
+    "mcu_id": null,
+    "hardware_id": null,
+    "software_id": null,
+    "calibration_id": null,
+    "rom_size_bytes": 65536
+  },
+  "transport": {
+    "protocol": "unknown",
+    "interface": "unknown",
+    "baudrate": null,
+    "wakeup": {
+      "method": "unknown",
+      "request_bytes_hex": null,
+      "evidence_status": "unverified",
+      "source": "No target-specific protocol evidence attached"
+    }
+  },
+  "live_tables": [],
+  "checksum_blocks": [],
+  "provenance": {
+    "source_note": "Candidate sourced only from repository labels: ECU/Honda KLine/Bin-Xdf/XDF THAI/64kb/38770-K26-B02 - MSX125i.xdf and ECU/Honda KLine/Bin-Xdf/ไฟล์เดิมโรงงาน/MSX-38770-K26-B02(2017)/MSX_SF-38770-K26-B02-Original.bin. The part number/model/year are filename/directory labels, not independently verified OEM identity. SHA256 below is for the listed BIN only.",
+    "license": "unknown; rights review required before redistribution/use",
+    "content_sha256": "9ef359abdfac83d2f2b0bbfe285d745167ffda54c1e4952cf81ab123aaf37b88",
+    "evidence_status": "user_supplied_unverified"
+  },
+  "notes": [
+    "The 64 KiB size is the measured byte count of the candidate BIN, not proof that any other 64 KiB image fits.",
+    "No ECU hardware identity, MCU, protocol baud, wake sequence, live table request, or checksum algorithm/offset is asserted.",
+    "This metadata cannot enable live communication, checksum auto-correction, write, erase, recovery, or flash.",
+    "The XDF file is cataloged as binary/unknown, so it has not been parsed or paired semantically with the BIN."
+  ]
+}

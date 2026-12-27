@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remap-core.invalid/schema/transport_contract_legacy_alias.schema.json",
+  "$ref": "transport_contract.json",
+  "description": "Compatibility alias. Canonical v1 contract is transport_contract.json."
+}

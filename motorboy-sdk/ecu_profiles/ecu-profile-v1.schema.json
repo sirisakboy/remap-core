@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remap-core.invalid/schema/motorboy-ecu-profile-v1-alias.schema.json",
+  "$ref": "../../remap_sdk/schemas/ecu_profile.schema.json",
+  "description": "Compatibility alias. The canonical profile schema is remap_sdk/schemas/ecu_profile.schema.json."
+}
