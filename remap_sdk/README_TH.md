@@ -1,5 +1,7 @@
 # Remap SDK CLI — เริ่มทดสอบแบบ offline
 
+สำหรับ ECU profile schema additions, Honda candidate และคำสั่ง validator offline ดู [`../README_ADDITIONS.md`](../README_ADDITIONS.md). ตัวอย่างนี้เป็น `candidate` จาก filename label เท่านั้น; validation ไม่ใช่การยืนยัน fitment หรือ hardware support.
+
 ทุกคำสั่งด้านล่างทำงานกับไฟล์/ข้อความที่ผู้ใช้ป้อนเท่านั้น **ไม่เชื่อมต่อรถหรืออะแดปเตอร์**.
 
 รันจาก repository root ได้เลยโดยไม่ต้องติดตั้งแพ็กเกจ:

@@ -73,6 +73,10 @@ PYTHONPATH=motorboy-sdk python -m unittest discover -s motorboy-sdk -p 'test_*.p
 node --test motorboy-sdk/test_node_core.mjs
 ```
 
+## Core contracts for future clients
+
+See [`CORE_CONTRACTS_TH.md`](CORE_CONTRACTS_TH.md) for the draft cross-platform frame transport interface, ECU profile schema, pure byte codecs, and clearly labeled synthetic raw-frame vectors. This adds contracts and tests, not a verified FTDI/Wi-Fi/Bluetooth backend or real ECU support.
+
 ## Current support and limits
 
 - Implemented generic Mode 01 decoders: PID 05 coolant temperature, 0B MAP, 0C RPM, 11 throttle position, 42 control-module voltage. Values are decoded with SAE formulas; unsupported or malformed replies raise typed errors.

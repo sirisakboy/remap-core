@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "evidence_class": "synthetic_only",
+  "warning": "All byte strings below are fabricated test vectors. None is captured from, verified against, or safe to transmit to a real ECU.",
+  "vectors": [
+    {
+      "id": "synthetic-table-11",
+      "operation": "read_table_frame_shape",
+      "request_hex": "72 05 71 11 07",
+      "response_hex": "02 07 71 11 01 02 72",
+      "expected": {"table_id": 17, "data_hex": "01 02", "sum_mod_256": 0},
+      "evidence": "synthetic framing/checksum arithmetic only; table semantics and ECU applicability unknown"
+    },
+    {
+      "id": "synthetic-table-17",
+      "operation": "read_table_frame_shape",
+      "request_hex": "72 05 71 17 01",
+      "response_hex": "02 07 71 17 03 04 68",
+      "expected": {"table_id": 23, "data_hex": "03 04", "sum_mod_256": 0},
+      "evidence": "synthetic framing/checksum arithmetic only; table semantics and ECU applicability unknown"
+    },
+    {
+      "id": "synthetic-honda-dtc-extracted-payload",
+      "operation": "decode_honda_dtc_payload",
+      "payload_hex": "00 00 00 13 01 00 00 00 00",
+      "expected": {"numeric_pairs": [[19, 1]]},
+      "evidence": "synthetic payload exercising legacy slot offsets; not a whole frame and not model-specific"
+    },
+    {
+      "id": "synthetic-sae-mode03-dtc",
+      "operation": "decode_generic_sae_mode03",
+      "response_hex": "43 01 33 00 00",
+      "expected": {"codes": ["P0133"]},
+      "evidence": "generic SAE diagnostic response shape; not Honda K-Line"
+    },
+    {
+      "id": "clear-dtc-not-specified",
+      "operation": "clear_dtc",
+      "request_hex": null,
+      "expected": {"supported": false},
+      "evidence": "No verified target-specific clear-DTC command is supplied; intentionally no transmit bytes are fabricated."
+    },
+    {
+      "id": "synthetic-checksum-before-after",
+      "operation": "offline_checksum_arithmetic_only",
+      "input_hex": "01 00 02 00 00 00",
+      "parameters": {"range_start": 0, "range_end_exclusive": 4, "checksum_offset": 4, "width_bytes": 2, "algorithm": "sum-complement", "endian": "little"},
+      "expected": {"checksum_before_hex": "00 00", "checksum_after_hex": "FD FF", "output_hex": "01 00 02 00 FD FF"},
+      "evidence": "synthetic arithmetic vector; does not assert any ECU checksum profile"
+    }
+  ]
+}
